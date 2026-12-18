@@ -33,13 +33,13 @@ conceitos: [Framework, ITIL (Information Technology Infrastructure Library), Ges
 
 ## Mapa da aula
 
-| ⏱ | Assunto | Prova |
-|---|---|---|
-| `00:00` | Introdução à ITIL 4 | ▪ |
-| `04:40` | Origem ITIL e foco serviço | ▪▪ |
-| `09:20` | ITIL V3, V3 2011, ITIL 4 | ▪▪▪ |
-| `13:20` | Por que gerenciar serviços TI | ▪▪ |
-| `17:40` | Serviço, cocriação, produto, relação | ▪▪▪ |
+| Assunto | Prova |
+|---|---|
+| Introdução à ITIL 4 | ▪ |
+| Origem ITIL e foco serviço | ▪▪ |
+| ITIL V3, V3 2011, ITIL 4 | ▪▪▪ |
+| Por que gerenciar serviços TI | ▪▪ |
+| Serviço, cocriação, produto, relação | ▪▪▪ |
 
 > [!nota] `▪▪▪` a aula disse que cai · `▪▪` dá para cobrar · `▪` contexto
 
@@ -94,183 +94,235 @@ Cocriação de valor é um acordo entre a área de tecnologia da informação e 
 
 ## Conteúdo
 
-`⏱ 00:00`
+### Sobre este conteúdo
 
-Olá, concurseiros de plantão. Aqui quem vos fala é o professor Gabriel Pacheco. Sejam muito bem-vindos ao nosso conteúdo sobre Gestão de Serviços de TI, de acordo com a nossa queridíssima `ITIL 4`.
+Esta nota introduz a **Gestão de Serviços de TI** segundo a `ITIL 4`, com base nas aulas do professor Gabriel Pacheco. O tema é cobrado em concursos públicos já a partir de 2020, quando as bancas começaram a intensificar as cobranças.
 
-Eu serei o responsável por trabalharmos com este conteúdo, que tem sido cobrado em provas de concursos públicos já a partir de 2020, quando as bancas começaram a intensificar as cobranças.
+### Fontes oficiais e material de estudo
 
-### Fontes Oficiais e Material de Estudo
+A fonte bibliográfica é o primeiro ponto a considerar: para estudar a `ITIL 4`, ela precisa ser **oficial**.
 
-O primeiro ponto a ser considerado diz respeito justamente à fonte bibliográfica: a fonte que vocês vão utilizar para trabalhar com a `ITIL 4` precisa ser oficial.
+O curso é extremamente completo, e gerar o conteúdo mais completo possível é papel do professor. O aluno, mesmo o mais cético, que quer ter acesso ao material original, não precisa assumir esse trabalho de pesquisa.
 
-O curso é extremamente completo. Sei que sempre tem aquele aluno mais cético, que quer ter acesso ao material original, que quer ficar fazendo pesquisas. Isso não é papel de vocês, alunos — é papel nosso, como professor, gerar para vocês o conteúdo mais completo possível.
+Para quem ainda assim deseja consultar a fonte oficial, os endereços são:
 
-Caso vocês desejem trabalhar com o nosso conteúdo de `ITIL` a partir da fonte oficial, os endereços são: o site da `pmgacademy.com` ou o site da `Axelos`, atualmente a detentora dos direitos da `ITIL`.
+- o site da `pmgacademy.com`;
+- o site da `Axelos`, atualmente a detentora dos direitos da `ITIL`.
 
-> [!atenção] O glossário ITIL 4 em português não pode faltar na sua biblioteca.
-> As bancas de concurso público, de forma geral, retiram questões do glossário — isso é histórico e vem se repetindo.
+> [!atenção] O glossário ITIL 4 em português não pode faltar na sua biblioteca
+> As bancas de concurso público, de forma geral, retiram questões do glossário. Isso é histórico e vem se repetindo.
 
-Como eu sempre trabalho com vocês em todos os frameworks que temos aqui, o primeiro passo a ser seguido para que vocês tenham o entendimento perfeito do framework é:
-- Compreender para que serve aquele framework.
+### Como estudar um framework
 
-É assim que eu tenho trabalhado com vocês, e tem dado certo.
+Um método simples, em três passos, serve para dominar qualquer framework. É o método usado em todos os frameworks do curso, e tem dado certo.
 
-### O Conceito de Framework
+1. **Propósito:** compreenda perfeitamente para que serve o framework.
+2. **Conceitos:** entenda perfeitamente as principais definições aplicadas à disciplina que é foco do framework.
+3. **Estrutura:** entenda como o framework é organizado.
 
-Um **framework** nasce assim: as pessoas começam a experimentar diversas ferramentas dentro de um certo tipo de disciplina, de uma área específica. Elas experimentam e detectam que determinadas ferramentas, técnicas, passos, processos e tópicos acabam funcionando muito bem em situações específicas.
+```mermaid
+flowchart LR
+    A["1. Propósito"] --> B["2. Principais conceitos"]
+    B --> C["3. Estrutura"]
+    C --> D["Domínio do framework"]
+```
 
-E resolvem padronizar. Resolvem pegar aquilo que deu certo e colocar em jogo, justamente para que aquilo vire um padrão de boas práticas.
+Esta nota começa pelo propósito e depois passa às definições essenciais.
 
-Não é um padrão de práticas obrigatórias — é um padrão de boas práticas.
+### O conceito de framework
+
+Um framework reúne o que já se mostrou eficaz em uma área, para que possa ser reaproveitado como referência.
 
 > [!definicao] Framework
-> Um padrão de boas práticas focado em uma área específica, e não um conjunto de práticas obrigatórias.
+> Um **framework** é um padrão de boas práticas focado em uma área específica, e não um conjunto de práticas obrigatórias.
 
-Pense nisso aplicado à gestão de serviços de tecnologia da informação: isso é a `ITIL`. Foi daí que a `ITIL` surgiu, no Reino Unido.
+Ele nasce da experiência. As pessoas experimentam diversas ferramentas dentro de uma disciplina e detectam que determinadas ferramentas, técnicas, passos, processos e tópicos funcionam muito bem em situações específicas. Resolvem, então, padronizar o que deu certo.
 
-`⏱ 04:40`
+```mermaid
+flowchart LR
+    A["Experimentar ferramentas em uma área"] --> B["Detectar o que funciona bem"]
+    B --> C["Padronizar o que deu certo"]
+    C --> D["Framework: padrão de boas práticas"]
+```
 
-A **ITIL** surgiu no Reino Unido, aproximadamente entre 1988 e 1989, com o enfoque principal de trabalhar com a gestão de serviços de tecnologia da informação. Até então, havia sido detectado que as pessoas tinham uma preocupação muito grande com a tecnologia da informação, e sempre tiveram.
+> [!atenção] Boas práticas não são práticas obrigatórias
+> O framework é um padrão de **boas** práticas, não de práticas **obrigatórias**.
 
-Isso porque a tecnologia da informação existe para entregar algo às pessoas e às organizações. No entanto, foi detectada uma peculiaridade: as pessoas se preocupavam mais com o que era entregue como produto.
+Essa ideia, aplicada à gestão de serviços de tecnologia da informação, é a `ITIL`.
 
-Ou seja, estavam mais preocupadas com uma estrutura de redes de computadores, com o computador utilizado, com o sistema de segurança da operação ou com o sistema de armazenamento de dados, do que efetivamente com o **serviço**.
+### A origem da ITIL: do produto ao serviço
+
+A **ITIL** é um framework cujo enfoque principal é a gestão de serviços de tecnologia da informação. Surgiu no Reino Unido, aproximadamente entre 1988 e 1989.
+
+#### O problema detectado
+
+A tecnologia da informação existe para entregar algo às pessoas e às organizações, e sempre houve uma preocupação muito grande com ela. Foi detectada, porém, uma peculiaridade: as pessoas se preocupavam mais com o que era entregue como **produto** do que com o **serviço**.
+
+A atenção ia para itens como:
+
+- a estrutura de redes de computadores;
+- o computador utilizado;
+- o sistema de segurança da operação;
+- o sistema de armazenamento de dados.
 
 > [!definicao] Serviço
 > O que realmente agrega valor para o cliente.
 
-> [!exemplo] Produto vs. Serviço
-> No Uber, o acelerador é um recurso, um produto. Ele é utilizado para que você tenha um serviço: o ganho de velocidade.
->
-> Em casa, o sistema de ar-condicionado é um recurso, um produto. Ele é utilizado para que você tenha um serviço: a climatização do ambiente.
+#### Produto e serviço na prática
 
-Quando começaram a pensar no lançamento da ITIL no Reino Unido, a atenção era maior para o sistema de ar-condicionado do que para a climatização que ele oferece. Havia mais preocupação com o acelerador do carro do que com o ganho de velocidade. A partir de então, a preocupação passou a ser com o serviço prestado por esses respectivos recursos.
+> [!exemplo] Produto vs. serviço
+> | Situação | Recurso (produto) | Serviço |
+> |---|---|---|
+> | No Uber | Acelerador | Ganho de velocidade |
+> | Em casa | Sistema de ar-condicionado | Climatização do ambiente |
+>
+> Nos dois casos, o produto é utilizado para que você tenha o serviço.
+
+Quando se começou a pensar no lançamento da ITIL no Reino Unido, a atenção era maior para o ar-condicionado do que para a climatização, e maior para o acelerador do que para o ganho de velocidade. A partir de então, a preocupação passou a ser com o serviço prestado por esses recursos.
 
 ### Histórico da ITIL
 
-A ITIL surge em um formato histórico que acompanha todas as suas divulgações.
+A história da ITIL acompanha todas as suas divulgações e mostra como o framework chegou ao formato atual.
+
+#### Do projeto inicial à ITIL v2
 
 | Ano | Evento | Detalhes |
 |---|---|---|
 | 1983 | Início do projeto | Criação de um framework para melhor uso da tecnologia da informação, coordenado pela `CCTA` (Central Computer and Telecommunications Agency). |
 | 1986 | Surgimento do `GITIMM` | `Government IT Infrastructure Management Method`, com foco no suporte e entrega de serviços. |
 | 1989 | Lançamento da ITIL v1 | A biblioteca desenvolvida desde 1983 e 1986 ganha o nome **ITIL** (versão 1). |
-| 1991 | Criação do `ITIMF` | `IT Infrastructure Management Forum`, um fórum responsável pela discussão aplicada sobre a melhoria do uso da tecnologia da informação nas organizações. |
+| 1991 | Criação do `ITIMF` | `IT Infrastructure Management Forum`, fórum responsável pela discussão aplicada sobre a melhoria do uso da tecnologia da informação nas organizações. |
 | 1997 | Transformação do `ITIMF` | O `ITIMF` se transforma em `itSMF` (`IT Service Management Forum`). |
-| 2000 | Publicação da ITIL v2 | O `itSMF` publica a ITIL V2, com a visão de suporte de serviço. Ela era composta por sete livros, que eram guias divididos dentro de um ciclo de vida de serviços de tecnologia da informação |
+| 2000 | Publicação da ITIL v2 | O `itSMF` publica a ITIL V2, com a visão de suporte de serviço. Era composta por sete livros, guias divididos dentro de um ciclo de vida de serviços de tecnologia da informação. |
 
-`⏱ 09:20`
+Com o tempo, percebeu-se que esses livros estavam muito volumosos e que não havia necessidade de trabalhar com dois deles.
 
-Eles viram que esses livros estavam muito volumosos e que não havia necessidade de trabalhar com dois dos respectivos livros.
+#### Por que existem a ITIL V3 e a ITIL V3 2011
 
-Em 2007, a `ITIL V3` foi publicada. No entanto, muitos conhecem a `ITIL V3 2011`. Por que essa diferença?
+A `ITIL V3` foi publicada em 2007, mas muitos conhecem a `ITIL V3 2011`. A diferença está na qualidade do lançamento.
 
-A `ITIL V3` foi lançada às pressas, no desespero. Essa versão, que veio em 2007/2008, estava cheia de erros e diversos problemas de padronização, tanto de nomenclatura quanto de estrutura. Havia inconsistências: algo era citado de uma forma em um tópico e, depois, de outra forma em outro tópico, corrigindo o erro, mas sem ajustar o que estava antes.
+A versão de 2007/2008 foi lançada às pressas, cheia de erros e com diversos problemas de padronização, tanto de nomenclatura quanto de estrutura. Um item era citado de uma forma em um tópico e de outra em um tópico posterior: corrigia-se o erro, mas sem ajustar o que estava antes.
 
-Reconhecendo os problemas, em 2011, eles lançam a `ITIL V3 2011`, já ajustada e com uma orientação muito forte.
+Reconhecidos os problemas, a `ITIL V3 2011` foi lançada em 2011, já ajustada e com uma orientação muito forte. Seus cinco livros correspondiam às cinco etapas do ciclo de vida de serviços.
 
-Na `ITIL V3 2011`, cinco livros específicos trabalhavam com as etapas de um ciclo de vida de serviço. Eram cinco livros que correspondiam a cinco etapas no ciclo de vida de serviços.
+#### Evolução das versões
 
-### Evolução das Versões da ITIL
-
-| Versão | Ano | Características Principais |
-| :----- | :-- | :------------------------- |
+| Versão | Ano | Características principais |
+|:---|:---|:---|
 | ITIL V2 | 2000 | 7 livros, visão de suporte de serviço. |
 | ITIL V3 | 2007 | Lançada às pressas, com erros de padronização e estrutura. |
 | ITIL V3 2011 | 2011 | Versão ajustada da V3; 5 livros que abordavam as 5 etapas do ciclo de vida de serviço. |
 | ITIL 4 | 2019 | Abordagem de ciclo de vida de serviços removida; introdução da cadeia de valor de serviços. |
 
-### ITIL 4 e a Cadeia de Valor de Serviços
+### ITIL 4 e a cadeia de valor de serviços
 
-Em 2019, com o lançamento da **ITIL 4**, a abordagem de ciclo de vida de serviços foi retirada. Não há mais um ciclo de vida de serviços na `ITIL 4`.
+A **ITIL 4**, lançada em 2019, trabalha com uma **cadeia de valor de serviços**, voltada a oferecer valor à organização e ao cliente final. Ela substitui a abordagem de ciclo de vida de serviços, que deixou de existir nessa versão.
 
-> [!atenção]
-> A remoção do ciclo de vida de serviços na ITIL 4 é um ponto importante e é questão de prova.
+> [!atenção] Questão de prova
+> Não há mais ciclo de vida de serviços na `ITIL 4`. Essa remoção é um ponto importante e é questão de prova.
 
-Na `ITIL 4`, o trabalho passa a ser com uma **cadeia de valor de serviços**. Essa modificação foi significativa porque, ao falar do ciclo de vida de serviços, havia um foco excessivo na evolução dos ciclos para tornar o serviço "mais implementado" ou "mais cabuloso".
+#### Por que a mudança foi significativa
 
-Isso levava a um esquecimento da motivação real para um serviço.
+No ciclo de vida de serviços, havia um foco excessivo na evolução dos ciclos, para tornar o serviço "mais implementado" ou "mais cabuloso". Isso levava ao esquecimento da motivação real para um serviço: gerar valor.
 
-> [!definicao] Geração de Valor
-> A ideia de ter um serviço é que a organização, ou a pessoa que o utiliza, possa ter vantagens agregadas através dos produtos e recursos de tecnologia da informação.
+> [!definicao] Geração de valor
+> A **geração de valor** é a ideia de que a organização, ou a pessoa que utiliza o serviço, possa ter vantagens agregadas através dos produtos e recursos de tecnologia da informação.
 
-A retirada do ciclo de vida de serviço e a introdução da cadeia de valor em 2019 tiveram um foco específico: a cadeia de valor, sem nunca deixar de lado a ideia do **gerenciamento de serviços**.
+```mermaid
+flowchart LR
+    A["ITIL V3 2011: ciclo de vida de serviços"] --> B["Foco excessivo na evolução dos ciclos"]
+    B --> C["Esquecimento da motivação real do serviço"]
+    C --> D["ITIL 4: cadeia de valor de serviços"]
+    D --> E["Foco na geração de valor"]
+```
 
-O foco principal de um gerenciamento de serviços de TI adequado, executado em uma organização ou em uma consultoria, é a **geração de valor**. Não haveria razão para trabalhar com gerenciamento de serviços de tecnologia da informação se não fosse para focar especificamente na geração de valor.
+O foco passou à cadeia de valor, sem nunca deixar de lado a ideia do **gerenciamento de serviços**.
 
-`⏱ 13:20`
+### Gerenciamento de serviços de TI
 
-A geração de valor é o foco principal.
+O **gerenciamento de serviços** é um conjunto de práticas que devem ser seguidas diariamente pela organização de serviços de tecnologia da informação, sempre com uma visão mais estratégica.
 
-Vamos a algumas definições. Independentemente do tamanho da empresa, as atividades de TI precisam ser organizadas, pois incidentes, problemas e o aumento da demanda tornarão o trabalho sempre mais complexo.
+Seu foco principal, seja em uma organização ou em uma consultoria, é a geração de valor. Sem isso, não haveria razão para trabalhar com ele.
 
-Por que gerenciar o serviço de TI e não simplesmente entregar e instalar um recurso de tecnologia da informação, abandonando o esquema? Porque incidentes acontecem e a tecnologia da informação evolui.
+#### Por que gerenciar, e não apenas entregar
+
+Por que não simplesmente entregar e instalar um recurso de TI e depois abandoná-lo? Porque incidentes acontecem e a tecnologia da informação evolui.
+
+Independentemente do tamanho da empresa, as atividades de TI precisam ser organizadas, pois incidentes, problemas e o aumento da demanda tornarão o trabalho sempre mais complexo.
 
 > [!exemplo] A importância do gerenciamento de serviços
-> Se você não gerencia o serviço, que é o valor agregado, pode perder o foco do que realmente importa.
-> >
-> Por exemplo, se você tem um ótimo produto de conectividade com a internet, o que você realmente deseja é um ótimo serviço de rede, ou seja, acesso externo à sua rede de computadores.
-> >
-> Da mesma forma, com um ótimo produto de armazenamento de dados, o que se busca é armazenamento seguro, um serviço de backup eficiente e um serviço de storage perfeito.
-> >
+> Quem não gerencia o serviço, que é o valor agregado, pode perder o foco do que realmente importa.
+>
+> | Você tem um ótimo produto de... | O que você realmente deseja |
+> |---|---|
+> | Conectividade com a internet | Um ótimo serviço de rede, ou seja, acesso externo à sua rede de computadores |
+> | Armazenamento de dados | Armazenamento seguro, um serviço de backup eficiente e um serviço de storage perfeito |
+>
 > Sem o gerenciamento adequado, devido a incidentes e à evolução tecnológica, o recurso de TI pode deixar de atender às suas necessidades.
 
-Essa visão precisa ser feita sempre de forma mais estratégica, o que torna o gerenciamento de serviços um conjunto de práticas que devem ser seguidas diariamente pela organização de serviços de tecnologia da informação.
+### Definições essenciais
 
-O gerenciamento de serviços representa uma transição da visão cíclica da ITIL para uma cadeia de valor de serviços, visando oferecer valor à organização e ao cliente final.
+Entendido o propósito, o segundo passo é dominar os conceitos. Algumas das definições a seguir diferem das da `ITIL V3` de 2011 e são específicas da `ITIL 4`.
 
-### Como Estudar um Framework
+#### Ativo
 
-Para avançar, o segundo passo no estudo de qualquer framework é entender as principais definições. Para isso, siga estes passos:
-
-- Estude e compreenda perfeitamente o propósito do framework.
-- Entenda perfeitamente os principais conceitos aplicados àquela disciplina, foco do respectivo framework com o qual você está trabalhando.
-- Entenda a estrutura do framework.
-
-Assim, você dominará o framework.
-
-### Definições Essenciais
-
-Vamos a algumas definições. Algumas delas, inclusive, diferem das definições da `ITIL V3` de 2011, sendo específicas para a `ITIL 4`.
+O conceito de ativo identifica tudo aquilo que, tendo valor financeiro, contribui para a TI funcionar.
 
 > [!definicao] Ativo
-> Qualquer componente com valor financeiro que possa contribuir para a entrega de um produto ou serviço de TI.
+> Um **ativo** é qualquer componente com valor financeiro que possa contribuir para a entrega de um produto ou serviço de TI.
 
-Um **ativo** na visão de tecnologia da informação é qualquer coisa que você tenha na informática ou na infraestrutura da sua organização que, de alguma maneira, agregue valor e tenha valor financeiro, para que a tecnologia da informação seja funcional na sua organização.
+Na visão de tecnologia da informação, é qualquer coisa na informática ou na infraestrutura da organização que, de alguma maneira, agregue valor e tenha valor financeiro, para que a TI seja funcional. Assim, todo produto e todo recurso de TI utilizado será considerado um ativo da organização.
 
-Todo produto e todo recurso de tecnologia da informação que você for utilizar será considerado um ativo na sua organização.
+#### Produto
 
-Para que isso fique muito claro, vamos definir o que é o serviço e o que é o produto.
+O produto é a base a partir da qual a organização oferece algo de valor aos clientes.
 
-> [!definicao] Serviço
-> É um meio de permitir a cocriação de valor.
+> [!definicao] Produto
+> O **produto** são configurações de recursos que a organização cria e que potencialmente serão valiosos para seus clientes.
 
-`⏱ 17:40`
+#### Serviço
+
+Na `ITIL 4`, a definição de serviço ganha um elemento central: a cocriação.
 
 > [!definicao] Serviço
 > É um meio de permitir a **cocriação** de valor, facilitando os resultados que os clientes desejam alcançar, sem precisar gerenciar custos e riscos específicos.
-> O cliente busca o benefício e o valor do serviço prestado, sem a necessidade de gerenciar os custos e riscos específicos, que são direcionados à tecnologia da informação.
 
-### Cocriação de Valor
+O cliente busca o benefício e o valor do serviço prestado. Os custos e riscos específicos não são gerenciados por ele: são direcionados à tecnologia da informação.
 
-> [!definicao] Cocriação de Valor
-> Nas versões anteriores da `ITIL`, a área de tecnologia da informação era responsável por gerar valor na prestação de um serviço para a área cliente.
-> Atualmente, o serviço não pode depender exclusivamente da área de tecnologia da informação para a geração de valor. Se a responsabilidade for apenas da TI, informações úteis podem ser perdidas, sendo que parte delas pode ser responsabilidade da área cliente.
-> A cocriação do serviço é um acordo entre a área de tecnologia da informação e a área cliente para que se tenha um serviço cocriado com um valor específico desejado.
+#### Cocriação de valor
 
-### Produto e Relacionamento de Serviço
+A cocriação explica quem participa da geração de valor: não só a TI, mas também a área cliente.
 
-O **produto** são configurações de recursos que a organização cria e que potencialmente serão valiosos para seus clientes.
+> [!definicao] Cocriação de valor
+> A **cocriação de valor** é um acordo entre a área de tecnologia da informação e a área cliente para que se tenha um serviço cocriado com um valor específico desejado.
 
-**Relacionamentos de serviço** são estabelecidos entre duas ou mais organizações para cocriar valor.
+| | Versões anteriores da `ITIL` | Atualmente |
+|---|---|---|
+| **Quem gera o valor** | A área de TI, na prestação de um serviço para a área cliente | A área de TI e a área cliente, em conjunto |
 
-### Exemplo de Cocriação
+O serviço não pode depender exclusivamente da TI para gerar valor. Se a responsabilidade for apenas dela, informações úteis podem ser perdidas, sendo que parte delas pode ser responsabilidade da área cliente.
 
-> [!exemplo] Cocriação na Telefonia Móvel
-> Considere a rede de telefonia móvel e fixa de uma cidade. A comunicação é feita via rede telefônica.
-> No Distrito Federal, por exemplo, empresas como Oi, Claro e Vivo utilizam as mesmas torres para a distribuição do sinal.
-> Não faria sentido cada empresa de telefonia ter sua própria torre. A empresa que possui a torre realiza uma cocriação de valor específica para a prestação do serviço de telefonia móvel.
+```mermaid
+flowchart LR
+    A["Área de TI"] --> C["Acordo"]
+    B["Área cliente"] --> C
+    C --> D["Serviço cocriado"]
+    D --> E["Valor específico desejado"]
+```
+
+#### Relacionamento de serviço
+
+A cocriação também pode envolver organizações diferentes, e é aí que entram os relacionamentos de serviço.
+
+> [!definicao] Relacionamentos de serviço
+> **Relacionamentos de serviço** são estabelecidos entre duas ou mais organizações para cocriar valor.
+
+> [!exemplo] Cocriação na telefonia móvel
+> Considere a rede de telefonia móvel e fixa de uma cidade, em que a comunicação é feita via rede telefônica.
+>
+> No Distrito Federal, por exemplo, empresas como Oi, Claro e Vivo utilizam as mesmas torres para a distribuição do sinal. Não faria sentido cada empresa de telefonia ter sua própria torre.
+>
+> A empresa que possui a torre realiza uma cocriação de valor específica para a prestação do serviço de telefonia móvel.
 
 ---
 

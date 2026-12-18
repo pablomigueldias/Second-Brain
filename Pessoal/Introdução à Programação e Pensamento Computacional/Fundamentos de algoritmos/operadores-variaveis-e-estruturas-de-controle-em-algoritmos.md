@@ -32,92 +32,136 @@ conceitos: [Operadores, Variáveis, Constantes, Instruções, Ordem de Prioridad
 
 ## Conteúdo
 
-`⏱ 00:00`
+### Instruções primitivas
 
-Muito bom. Vamos falar agora sobre instruções primitivas.
+As **instruções primitivas** determinam as ações que executamos sobre os dados, geralmente cálculos matemáticos.
 
-As instruções determinam as ações que iremos executar em cima dos nossos dados, geralmente cálculos matemáticos. Para isso, nós utilizamos os operadores. Dentro desse cálculo matemático, o que vamos utilizar como informação, como `input`, são as variáveis e as constantes.
+Para realizar esses cálculos, combinamos dois elementos:
 
-Os operadores podem ser tanto binários quanto unários. Nesta tabela, temos uma série de operadores que estão classificados como unário ou binário.
+- os **operadores**, que indicam a operação a ser feita;
+- as **variáveis** e as **constantes**, que são a informação usada como entrada (`input`) do cálculo.
 
-#### Operadores
+#### Definição de instrução
 
-*   **Operador de manutenção de sinais:** Este operador é usado para manter o sinal que está sendo carregado junto com o número. Ou seja, se ele é negativo, ele continua sendo negativo. Se ele é positivo, continua sendo positivo. Ele é um operador unário.
-*   **Inversão de sinal:** Também é um operador unário. Quando colocamos um sinal de menos na frente do nosso número, seja ele positivo ou negativo, realizamos a inversão do sinal.
-*   **Exponenciação:** É uma operação binária, pois precisamos de dois números.
+> [!definicao] Instrução
+> Executa um determinado tipo de ação para manipular o dado. As instruções são um vocabulário, uma linguagem de palavras-chave de uma determinada programação, que tem por finalidade comandar um computador que irá tratar os dados.
 
-#### Ordem de Prioridade dos Operadores
+Em outras palavras, são as instruções que determinam as ações que vão processar e tratar os dados.
 
-A ordem de prioridade é crucial:
+### Operadores
 
-1.  A exponenciação tem prioridade 2, ou seja, vem em segundo lugar na ordem de prioridade.
-2.  Em seguida, temos a divisão.
-3.  A multiplicação e a divisão de um real vêm em terceiro.
-4.  A divisão de um inteiro vem em quarto.
-5.  A multiplicação de um inteiro ou real vem em terceiro.
-6.  Portanto, a divisão e a multiplicação têm o mesmo nível de prioridade.
-7.  Adição, subtração e divisão por inteiro possuem também o mesmo nível de prioridade, nível 4.
+Os operadores realizam os cálculos dentro das instruções. Eles podem ser **unários** ou **binários**: a exponenciação, por exemplo, é binária porque precisa de dois números.
 
-**Exemplo:**
-Vamos supor um exemplo para ilustrar o conceito de operadores: a área de um parque, que é igual a $\pi \times raio^2$.
+| Operador | Tipo | O que faz |
+|---|---|---|
+| **Manutenção de sinal** | Unário | Mantém o sinal que acompanha o número: se é negativo, continua negativo; se é positivo, continua positivo. |
+| **Inversão de sinal** | Unário | Um sinal de menos na frente do número, seja ele positivo ou negativo, inverte o seu sinal. |
+| **Exponenciação** | Binário | Eleva um número a outro; por isso precisa de dois números. |
 
-Neste caso, temos:
-*   A constante $\pi$.
-*   A variável `raio` elevada ao quadrado.
-*   E a variável `área`.
+#### Ordem de prioridade dos operadores
 
-#### Definição de Instrução
+A **ordem de prioridade** define qual operação vem antes das outras em um cálculo, e por isso é crucial.
 
-Qual seria a definição formal de uma instrução?
+| Prioridade | Operações |
+|---|---|
+| 2 | Exponenciação |
+| 3 | Multiplicação de um inteiro ou real; divisão de um real |
+| 4 | Adição; subtração; divisão de um inteiro (divisão por inteiro) |
 
-A instrução vai executar um determinado tipo de ação para manipular o dado. As instruções são um vocabulário, uma linguagem de palavra-chave de uma determinada programação que tem por finalidade comandar um computador que irá tratar os dados. As instruções determinam as ações que irão processar e tratar esses dados.
+Assim, a exponenciação vem em segundo lugar na ordem de prioridade e, em seguida, vem a divisão.
 
-#### Sintaxe e Linguagens
+> [!atenção] Operações no mesmo nível
+> - A divisão e a multiplicação têm o mesmo nível de prioridade (na tabela, a divisão de um real e a multiplicação ficam no nível 3).
+> - A adição, a subtração e a divisão por inteiro também compartilham o mesmo nível, o nível 4.
 
-Por exemplo, vamos supor que eu tenho, dentro da minha linguagem de programação, o objeto "janela". Eu tenho diferentes formas, diferentes notações e linguagens distintas para um mesmo objeto.
+#### Operadores em uso
 
-*   Em português, eu falo "janela".
-*   Em inglês, eu falo `window`.
-*   Em espanhol, falo `ventana`.
+> [!exemplo] Área de um parque
+> A área é dada por:
+>
+> $\pi \times raio^2$
+>
+> Nessa expressão, temos:
+> - a constante $\pi$;
+> - a variável `raio`, elevada ao quadrado;
+> - a variável `área`, que é igual ao resultado da expressão.
 
-O mesmo objeto, o mesmo conceito, possui sintaxes distintas quando levamos para o negócio de programação. Assim, as funções primitivas dentro de cada linguagem de programação possuem uma sintaxe particular. Essa notação também está relacionada aos operadores.
+### Sintaxe e linguagens
 
-#### Entrada, Processamento e Saída de Dados
+A **sintaxe** é a notação particular com que cada linguagem expressa um conceito. O mesmo objeto pode, portanto, ser escrito de formas diferentes em linguagens distintas.
 
-Outros conceitos que podemos elevar dentro dessa parte de instruções primitivas são a entrada, o processamento e a saída de dados dentro de um algoritmo.
+> [!exemplo] O objeto "janela"
+> Vamos supor que exista, dentro da linguagem de programação, o objeto "janela". O conceito é um só, mas a palavra muda:
+>
+> | Idioma | Como se diz |
+> |---|---|
+> | Português | "janela" |
+> | Inglês | `window` |
+> | Espanhol | `ventana` |
 
-Esses dados são importados de algum lugar — seja de um arquivo, ou de um diretório, enfim — e levados a um ambiente computacional para serem processados e depois imprimidos de alguma forma, seja em tela ou em algum outro dispositivo de saída.
+Na programação acontece o mesmo: as funções primitivas possuem uma sintaxe particular em cada linguagem. Essa notação também está relacionada aos operadores.
 
-**Exemplo:**
-Vamos supor o exemplo de média escolar. Eu tenho o início do meu programa. Aqui, estou usando apenas uma estruturação para que vocês possam estar olhando.
+### Entrada, processamento e saída de dados
 
-`⏱ 05:00`
+Entrada, processamento e saída são outros conceitos ligados às instruções primitivas: descrevem o caminho dos dados dentro de um algoritmo.
 
-Entendendo que a estruturação do algoritmo independe de sintaxe e independe de técnica de representação de algoritmos.
+1. **Entrada:** os dados são importados de algum lugar, como um arquivo ou um diretório.
+2. **Processamento:** os dados são levados a um ambiente computacional, onde são processados.
+3. **Saída:** os dados são impressos de alguma forma, seja em tela ou em outro dispositivo de saída.
 
-### Exemplo de Execução e Inicialização de Variáveis
+```mermaid
+flowchart LR
+    A["Entrada"] --> B["Processamento"]
+    B --> C["Saída"]
+```
 
-Temos aqui: `nota1` é igual a 5, `nota2` é igual a 8, e o resultado está zero. Por que o resultado está zero?
+#### Exemplo: média escolar
 
-Nesse caso, o valor zero significa que estamos inicializando a variável. É como se estivéssemos dizendo: "Olha, naquele espacinho de memória que você vai alocar no computador para essa variável específica, você vai atribuir o valor zero."
+O cálculo de uma média escolar mostra essas etapas em um programa completo.
 
-O resultado será calculado como: `(nota1 + nota2) / 2`. O `nota2` seria aquele valor que está lá em cima.
+> [!atenção] Estrutura não é sintaxe
+> O exemplo usa apenas uma estruturação. A estruturação do algoritmo independe de sintaxe e independe da técnica de representação de algoritmos.
 
-A próxima instrução é: `escreva o resultado`. Fim do programa.
+```text
+início
+nota1 = 5
+nota2 = 8
+resultado = 0
+resultado = (nota1 + nota2) / 2
+escreva resultado
+fim
+```
 
-Nesse exemplo, nossa saída seria 6.5.
+O cálculo usa os valores de `nota1` e `nota2` definidos no começo do programa. A instrução seguinte escreve o resultado, e o programa termina.
 
-### Componentes da Estrutura Algorítmica
+**Saída:** `6.5`
 
-Nós temos as variáveis, as constantes, as instruções e os dados de entrada e de saída. Essa seria uma estrutura sequencial.
+#### Por que o resultado começa em zero?
 
-Repare que há uma ordenação, e as ações são realizadas, cada uma no seu tempo.
+O valor zero significa que estamos inicializando a variável.
 
-### Estruturas Condicionais
+> [!definicao] Inicialização de variável
+> É a atribuição de um valor inicial à variável. É como dizer ao computador: "Naquele espacinho de memória que você vai alocar para essa variável específica, atribua o valor zero."
 
-Se quisermos verificar se o aluno foi aprovado ou não, como fazemos isso?
+### Componentes da estrutura algorítmica
 
-Nesse caso, entramos na parte de estruturas condicionais e operadores.
+O exemplo da média reúne os componentes de um algoritmo:
+
+- as variáveis;
+- as constantes;
+- as instruções;
+- os dados de entrada e de saída.
+
+Organizados dessa forma, eles compõem uma estrutura sequencial.
+
+> [!definicao] Estrutura sequencial
+> Estrutura em que há uma ordenação: as ações são realizadas cada uma no seu tempo.
+
+### Estruturas condicionais
+
+E se quisermos verificar se o aluno foi aprovado ou não, como fazemos isso?
+
+Nesse caso, entramos na parte de **estruturas condicionais** e operadores.
 
 ## Relacionado
 

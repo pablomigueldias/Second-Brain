@@ -11,53 +11,91 @@ tags: [estudo, ia, agentes-de-ia, n8n, caso-pratico]
 
 > Em uma frase: o agente recebe um e-mail desestruturado e devolve, sozinho, um risco totalmente estruturado e registrado.
 
-## 👋 Vamos começar
-Depois do teste interno, hora do **teste real, em produção**. O instrutor envia um
-e-mail de verdade e acompanha o fluxo respondendo ao vivo.
+## 👋 Do teste interno ao teste real
+
+O **teste real, em produção**, é a etapa que vem depois do teste interno e serve para verificar o agente em uso de verdade. O instrutor envia um e-mail real e acompanha, ao vivo, o fluxo respondendo.
+
+Dois conceitos ajudam a entender o que está sendo avaliado:
+
+> [!definicao] Produção (ambiente)
+> **[[Produção (ambiente)]]** é o uso "pra valer", com dados reais.
+
+> [!definicao] Dado estruturado
+> **[[Dado estruturado]]** é a informação organizada em campos, em oposição ao texto solto.
+
+O teste mostra justamente a passagem de um para o outro: entra texto solto, sai informação organizada em campos.
 
 ## 🛠️ O teste, passo a passo
-1. **Enviou um e-mail real** para o endereço monitorado, com assunto **"RISK"** e
-   conteúdo **solto**: *"Estou preocupado com atrasos na entrega de turbinas devido
-   a interrupções no transporte marítimo global por causa da guerra no Oriente
-   Médio."* — sem dizer probabilidade, impacto ou resposta.
-2. **O fluxo capturou o e-mail**, acionou a OpenAI e consultou a base histórica de
-   100 riscos.
-3. **A IA estruturou tudo:** avaliou probabilidade (ex.: 4 — alta) e impacto, e
-   montou a estratégia de resposta.
-4. **Gravou uma nova linha no registro de riscos** automaticamente.
-5. **Respondeu ao remetente** com a confirmação: risco, probabilidade, impacto e
-   estratégia de resposta — tudo estruturado.
 
-> 💡 **Guarde isto:** entrou texto **desestruturado**, saiu um risco **estruturado,
-> registrado e respondido** — sem intervenção humana. Para um **time distribuído**,
-> isso é transformador.
+O fluxo é a sequência automática que transforma um e-mail comum em um risco registrado e respondido.
 
-> [!TIP] Flexível por natureza
-> O canal poderia ser WhatsApp ou Telegram em vez de e-mail. O e-mail foi só a
-> forma mais simples de demonstrar. O mesmo fluxo serve de tarefas simples a
-> processos muito complexos.
+```mermaid
+flowchart LR
+    A["E-mail real com assunto RISK"] --> B["Fluxo captura o e-mail"]
+    B --> C["OpenAI + base histórica de 100 riscos"]
+    C --> D["IA estrutura o risco"]
+    D --> E["Nova linha no registro de riscos"]
+    E --> F["Resposta ao remetente"]
+```
 
----
+### 1. A entrada: um e-mail solto
+
+O instrutor enviou um e-mail real para o endereço monitorado, com o assunto **"RISK"** e conteúdo **solto**, sem dizer probabilidade, impacto ou resposta.
+
+> [!exemplo] O texto enviado
+> *"Estou preocupado com atrasos na entrega de turbinas devido a interrupções no transporte marítimo global por causa da guerra no Oriente Médio."*
+
+### 2. O processamento: captura, consulta e análise
+
+1. **Captura e consulta:** o fluxo capturou o e-mail, acionou a OpenAI e consultou a base histórica de 100 riscos.
+2. **Estruturação:** a IA avaliou a probabilidade (ex.: 4 — alta) e o impacto, e montou a estratégia de resposta.
+
+### 3. A saída: registro e confirmação
+
+1. **Registro:** o fluxo gravou automaticamente uma nova linha no registro de riscos.
+2. **Resposta:** o remetente recebeu a confirmação com risco, probabilidade, impacto e estratégia de resposta, tudo estruturado.
+
+### Antes e depois
+
+| Aspecto | O que entrou | O que saiu |
+|---|---|---|
+| Forma | Texto desestruturado | Risco estruturado |
+| Probabilidade | Não informada | Avaliada pela IA (ex.: 4 — alta) |
+| Impacto | Não informado | Avaliado pela IA |
+| Estratégia de resposta | Não informada | Montada pela IA |
+| Registro | Nenhum | Nova linha no registro de riscos |
+| Retorno ao remetente | Nenhum | E-mail de confirmação |
+
+> [!tip] 💡 Guarde isto
+> Entrou texto **desestruturado**, saiu um risco **estruturado, registrado e respondido**, sem intervenção humana. Para um **time distribuído**, isso é transformador.
+
+## 🔄 Flexível por natureza
+
+O canal é a porta de entrada do fluxo, e ele pode ser trocado. O e-mail foi só a forma mais simples de demonstrar: o canal poderia ser WhatsApp ou Telegram.
+
+A flexibilidade também vale para a complexidade: o mesmo fluxo serve de tarefas simples a processos muito complexos.
 
 ## 🧠 Por que isso importa pra você
-É o agente fazendo o trabalho de um **analista de riscos especializado**, 24×7 e
-de forma padronizada. Mostra na prática a "gestão proativa de riscos" da aula 05.
+
+O agente faz o trabalho de um **analista de riscos especializado**, 24×7 e de forma padronizada. É a demonstração prática da "gestão proativa de riscos" da aula 05.
 
 ## 📌 Resumo pra fixar
+
 - Entrada desestruturada → saída estruturada, registrada e respondida.
 - Tudo automático, ideal para equipes distribuídas.
 - O canal (e-mail/WhatsApp/Telegram) é intercambiável.
 
-## 🗝️ Palavras novas (do jeito simples)
-- **[[Produção (ambiente)]]** — o uso "pra valer", com dados reais.
-- **[[Dado estruturado]]** — informação organizada em campos (vs. texto solto).
-
 ## ✅ Teste-se (pra enraizar)
-1. **P:** O que o usuário precisou informar no e-mail? → **R:** Só o texto solto do risco — nem probabilidade, nem impacto.
-2. **P:** O que o agente devolveu? → **R:** Risco estruturado, registrado na planilha e um e-mail de confirmação.
-3. **P:** Por que isso é ótimo para times distribuídos? → **R:** Qualquer pessoa manda um e-mail e o risco é capturado/registrado automaticamente, 24×7.
+
+1. **P:** O que o usuário precisou informar no e-mail?
+   **R:** Só o texto solto do risco — nem probabilidade, nem impacto.
+2. **P:** O que o agente devolveu?
+   **R:** Risco estruturado, registrado na planilha e um e-mail de confirmação.
+3. **P:** Por que isso é ótimo para times distribuídos?
+   **R:** Qualquer pessoa manda um e-mail e o risco é capturado/registrado automaticamente, 24×7.
 
 ## 🔗 Para continuar
+
 - [[12 - Caso n8n - Ajustando com Apoio de IA]]
 - [[14 - Caso Claude - Dados Caóticos]]
 - [[_Índice Como Criar Agentes de IA]]

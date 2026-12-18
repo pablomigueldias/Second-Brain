@@ -1,22 +1,73 @@
+Os relacionamentos estruturais de um diagrama de classes mostram como as classes se ligam entre si. São três, e a diferença entre eles está em duas perguntas: existe uma relação de "parte de um todo"? E, se existe, a Parte sobrevive sem o Todo?
 
+```mermaid
+flowchart LR
+    A["Duas classes se relacionam"] --> B{"Uma é parte da outra?"}
+    B -->|"Não"| C["Associação"]
+    B -->|"Sim"| D{"A Parte existe sem o Todo?"}
+    D -->|"Sim"| E["Agregação"]
+    D -->|"Não"| F["Composição"]
+```
 
 ## Associação (Relação Estrutural Simples)
 
-É o relacionamento mais básico. Indica que duas classes se conhecem e se comunicam, mas não existe uma relação de "parte de um todo". Elas são independentes.
-Um `Leitor` está associado a um `Livro` (ele pega emprestado). Se o Leitor deixar de existir(cancelar o cadastro), o Livro Continua existindo. Se o Livro for descartado, o Leitor continua existindo.
-Uma linha simples conectando as classes
+A associação é o relacionamento mais básico: serve para indicar que duas classes se conhecem e se comunicam.
 
-## Agregação(Relação Todo-Parte "Fraca")
+> [!definicao] Associação
+> **Associação** é a relação em que duas classes se conhecem e se comunicam, mas sem que uma seja "parte de um todo". Elas são independentes.
 
-É um tipo especial de associação. Representa uma relação onde uma classe "maior" (o Todo) é formada por classes "menores" (as Partes). A palavra-chave é **fraca**, o que significa **independência de ciclo da vida**. A Parte pode existir sem o Todo.
-Uma `Biblioteca` agrega `Livros`. Os livros fazem parte do acervo de biblioteca. Porém, se a Biblioteca falir e o prédio for demolido, os Livros podem ser doados e continuarão existindo em outro lugar.
-**Visual**: Uma linha com um **losango vazado(em branco)** do lado da classe que representa o "Todo".
+Como não há Todo nem Parte, o fim de um dos lados não afeta a existência do outro.
+
+> [!exemplo] Leitor e Livro
+> Um `Leitor` está associado a um `Livro`: ele o pega emprestado.
+> - Se o Leitor deixar de existir (cancelar o cadastro), o Livro continua existindo.
+> - Se o Livro for descartado, o Leitor continua existindo.
+
+**Visual**: uma linha simples conectando as classes.
+
+## Agregação (Relação Todo-Parte "Fraca")
+
+A agregação é um tipo especial de associação: serve para representar que uma classe "maior" é formada por classes "menores".
+
+> [!definicao] Agregação
+> **Agregação** é a relação em que uma classe "maior" (o **Todo**) é formada por classes "menores" (as **Partes**), com uma ligação **fraca** entre elas.
+
+A palavra-chave é **fraca**, que aqui significa **independência de ciclo de vida**: a Parte pode existir sem o Todo.
+
+> [!exemplo] Biblioteca e Livros
+> Uma `Biblioteca` agrega `Livros`, que fazem parte do seu acervo. Porém, se a Biblioteca falir e o prédio for demolido, os Livros podem ser doados e continuarão existindo em outro lugar.
+
+**Visual**: uma linha com um **losango vazado (em branco)** do lado da classe que representa o "Todo".
 
 ## Composição (Relação Todo-Parte "Forte")
 
-É a forma mais restrita de agregação. Também representa uma relação "Todo-Parte", mas com uma ligação existencial **forte**. Há um **ciclo de vida compartilhado**: as Partes não fazem sentido e não podem existir sem o Todo. se o Todo for destruído. as Partes são destruídas junto com ele
-Um `Livro` é composto por `Capítulos` ou `Páginas`. Uma página não tem existência lógica no sistema fora libro ao qual ela pertence. Se o resgistro do Livro for apagado do sistema, os Capítulos daquele livro devem ser apagados obrigatoriamente
-**Visual**: Uma linha com um **losango preenchido (escuro)** do lado da classe que representa o "Todo"
+A composição é a forma mais restrita de agregação: serve para representar um Todo cujas Partes dependem dele para existir.
+
+> [!definicao] Composição
+> **Composição** é a relação "Todo-Parte" com uma ligação existencial **forte**: as Partes não fazem sentido e não podem existir sem o Todo.
+
+Enquanto na agregação os ciclos de vida são independentes, aqui há um **ciclo de vida compartilhado**: se o Todo for destruído, as Partes são destruídas junto com ele.
+
+> [!exemplo] Livro e suas Páginas
+> Um `Livro` é composto por `Capítulos` ou `Páginas`. Uma página não tem existência lógica no sistema fora do livro ao qual pertence.
+
+> [!atenção] Apagar o Todo apaga as Partes
+> Se o registro do Livro for apagado do sistema, os Capítulos daquele livro devem ser apagados obrigatoriamente.
+
+**Visual**: uma linha com um **losango preenchido (escuro)** do lado da classe que representa o "Todo".
+
+## Comparação dos três relacionamentos
+
+| | Associação | Agregação | Composição |
+|---|---|---|---|
+| **Relação Todo-Parte** | Não há | Sim, "fraca" | Sim, "forte" |
+| **Ciclo de vida** | Classes independentes | Independente: a Parte pode existir sem o Todo | Compartilhado: a Parte não existe sem o Todo |
+| **Exemplo** | `Leitor` e `Livro` | `Biblioteca` e `Livros` | `Livro` e `Capítulos` ou `Páginas` |
+| **Visual** | Linha simples | Losango vazado (em branco) do lado do Todo | Losango preenchido (escuro) do lado do Todo |
+
+## Os três relacionamentos em um só diagrama
+
+O diagrama abaixo reúne os exemplos anteriores. Repare que `Livro` participa das três relações: é emprestado pelo `Leitor`, é Parte da `Biblioteca` e é o Todo de suas `Páginas`.
 
 ```mermaid
 classDiagram

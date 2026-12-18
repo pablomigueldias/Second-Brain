@@ -33,13 +33,13 @@ conceitos: [INSERT INTO, VALUES, Coluna IDENTITY, INSERT a partir de SELECT, DEL
 
 ## Mapa da aula
 
-| ⏱ | Assunto | Prova |
-|---|---|---|
-| `00:00` | INSERT INTO, comentários e coluna IDENTITY | ▪▪ |
-| `07:20` | Nulos e VALUES como linhas | ▪▪ |
-| `11:20` | INSERT com SELECT, DELETE e WHERE | ▪▪ |
-| `18:40` | WHERE seguro e comando UPDATE | ▪▪ |
-| `26:20` | SELECT com alias, AND e OR | ▪▪ |
+| Assunto | Prova |
+|---|---|
+| INSERT INTO, comentários e coluna IDENTITY | ▪▪ |
+| Nulos e VALUES como linhas | ▪▪ |
+| INSERT com SELECT, DELETE e WHERE | ▪▪ |
+| WHERE seguro e comando UPDATE | ▪▪ |
+| SELECT com alias, AND e OR | ▪▪ |
 
 > [!nota] `▪▪▪` a aula disse que cai · `▪▪` dá para cobrar · `▪` contexto
 
@@ -106,8 +106,6 @@ Eles juntam a cidade de Toronto e o ano em uma única cláusula, que pode dar ve
 </details>
 
 ## Conteúdo
-
-`⏱ 00:00`
 
 ### SQL como uma conversa
 
@@ -220,8 +218,6 @@ VALUES
 
 Aqui a frase é: "insira nesta tabela, nesta coluna, esta linha". As outras colunas não informadas recebem o que chamamos de **nulo**, ou seja, ficam em branco, vazias. Já o ID continua sendo preenchido automaticamente.
 
-`⏱ 07:20`
-
 Quando o `INSERT INTO` informa só a coluna do nome, as colunas que ficaram de fora recebem **nulo**, ou seja, ficam vazias. Ao rodar o comando com banana e ameixa, o resultado é novamente de duas linhas afetadas.
 
 Um `SELECT` na tabela mostra como os dados ficaram:
@@ -295,8 +291,6 @@ flowchart LR
 ### Inserindo a partir de um `SELECT`
 
 Também é possível usar o `SELECT` de uma tabela para fazer a inserção.
-
-`⏱ 11:20`
 
 ### Inserir dados a partir de um `SELECT`
 
@@ -433,8 +427,6 @@ Ele apaga todas as linhas da tabela inteira. A lógica é a mesma do `SELECT` se
 > [!atenção] Nunca esqueça o `WHERE`
 > Sem uma condição, o `UPDATE` e o `DELETE` agem sobre a tabela inteira. É preciso tomar muito cuidado.
 
-`⏱ 18:40`
-
 Um `update` sem `where`, assim como um `select` sem `where`, vale para todas as linhas da tabela, por isso é preciso tomar muito cuidado.
 
 ### Como escrever o `where` com segurança
@@ -546,8 +538,6 @@ Esse básico, somado ao `select` básico das próximas aulas, representa 90% do 
 
 Todo o resto, mais avançado e complexo, serve para problemas específicos.
 
-`⏱ 26:20`
-
 O restante do SQL, mais avançado e complexo, serve para problemas específicos que você vai ter ao longo da sua jornada. Os 90% básicos já são suficientes para a maioria das pessoas: é o que elas precisam no dia a dia e o que têm que aprender. É por isso que este curso é focado no básico.
 
 O professor pede o like, a inscrição e a ajuda para compartilhar o curso. Sugere também postar no LinkedIn que você está acompanhando as aulas: assim ele conhece um pouco mais de você, o conteúdo circula e todo mundo vê que você está se dedicando a mais um aprendizado na carreira.
@@ -647,7 +637,6 @@ As condições, o verdadeiro e falso e o `WHERE` serão explorados com calma mai
 
 ## Relacionado
 
-- [[dml-comandos-de-manipulacao-de-dados]]
 - [[linguagem-de-definicao-de-dados-ddl-e-linguagem-de-manipulacao-de-dados-dml]]
 - [[jornada-da-formacao-sql-database-specialist]]
 - [[modelagem-de-dados-implementacao-de-entidades-e-relacionamentos-com-sql]]

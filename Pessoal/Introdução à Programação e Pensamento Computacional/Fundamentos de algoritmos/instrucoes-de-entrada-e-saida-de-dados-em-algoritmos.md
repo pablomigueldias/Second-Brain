@@ -32,49 +32,88 @@ conceitos: [Instruções de Entrada e Saída, Interface, Metadados, Saída por I
 
 ## Conteúdo
 
-Instruções de entrada e saída são instruções de entrada e saída. Dado que eu tenho um conjunto de dados e meu computador, o objetivo do computador é processá-los, armazenar, processar e tratar esses dados. Eu posso, através de um determinado algoritmo, com uma determinada função, dentro do contexto que eu desejo, ele exprime os resultados. Mas aonde são colocados esses resultados? Quais são os tipos de dados e como inserir esses dados dentro do computador e como exibir o meu resultado baseado no retorno de algum algoritmo?
+**Instruções de entrada e saída** são as instruções que colocam dados dentro do computador e exibem os resultados obtidos a partir deles.
 
-Antes de continuar, vamos pegar a definição formal disso.
+O ponto de partida é um conjunto de dados e um computador, cujo objetivo é armazenar, processar e tratar esses dados. Um determinado algoritmo, com uma determinada função e dentro do contexto desejado, exprime os resultados.
+
+```mermaid
+flowchart LR
+    A["Dados do mundo real"] -->|"entrada"| B["Computador: armazena, processa e trata"]
+    B -->|"saída"| C["Resultados"]
+```
+
+Isso levanta algumas perguntas:
+
+- Onde são colocados esses resultados?
+- Quais são os tipos de dados?
+- Como inserir esses dados no computador?
+- Como exibir o resultado com base no retorno de um algoritmo?
+
+Para respondê-las, começamos pela definição formal.
 
 ### Definição de Entrada e Saída
 
-**Instruções de Entrada e Saída** consistem na inserção e recebimento de dados do mundo real por meio de ação de alguma interface, seja teclado, mouse, arquivos, entre outros.
+Entrada e saída são os dois sentidos da troca de dados entre o mundo real e o ambiente computacional. Nos dois casos, a troca acontece por meio de **interfaces** ligadas ao computador, que permitem inserir e imprimir dados.
 
-Eu tenho interfaces relacionadas ao computador, ao ambiente computacional, que me permitem inserir dados e imprimir dados.
+#### Entrada: do mundo real para o computador
 
-*   **Inserção:** A gente tem os metadados, o próprio `código`, o teclado, os bancos de dados, enfim, uma série.
+> [!definicao] Instruções de Entrada e Saída
+> Consistem na inserção e no recebimento de dados do mundo real por meio da ação de alguma interface, seja teclado, mouse, arquivos, entre outros.
 
-**Definição formal com relação à saída:** Consiste na impressão dos dados de um mundo abstrato digital por meio de uma ação de alguma interface. Nesse caso, eu vou estar saindo do mundo abstrato computacional e imprimindo essa informação.
+> [!exemplo] Meios de inserção
+> Há uma série de meios para inserir dados, entre eles:
+> - os metadados;
+> - o próprio `código`;
+> - o teclado;
+> - os bancos de dados.
 
-Os formatos podem variar de simples binários a complexas *squares* de bancos de dados. Existe aí uma gama de variedade de instruções de saída. Geralmente, você imprime essas informações em uma tela, mas você realmente pode jogar para salvar em um arquivo ou salvar em um banco de dados.
+#### Saída: do computador para o mundo real
 
-Existe aí uma variante que depende muito do contexto que está inserido o seu problema ou do que você quer fazer com aqueles dados.
+A saída faz o caminho inverso: a informação deixa o mundo abstrato computacional e é impressa.
+
+> [!definicao] Saída
+> Consiste na impressão dos dados de um mundo abstrato digital por meio da ação de alguma interface.
+
+Os formatos variam de simples binários a complexas *squares* de bancos de dados, e há uma grande variedade de instruções de saída. O destino da informação também muda:
+
+- **tela**, que é o caso mais comum;
+- **arquivo**, quando se quer salvar o resultado;
+- **banco de dados**, também para salvar o resultado.
+
+A escolha depende muito do contexto em que o problema está inserido e do que se quer fazer com aqueles dados.
 
 ### Tipos de Instruções de Saída
 
-As instruções de entrada e saída existem dois tipos de saída:
+Os tipos de saída indicam o que faz a saída acontecer. São dois:
 
-1.  **Saída por Interrupção:** Geralmente é definida pelos periféricos. Aconteceu alguma coisa dentro do meu ambiente computacional pelos periféricos que interrompeu a execução e imprimiu uma saída.
-2.  **Saída Programada:** Ela pode ser condicional ou não. Quando ela é condicional, ela aguarda o dispositivo para poder estar acionando essa saída, disparar essa condição de saída para estar imprimindo os valores, para estar imprimindo os resultados.
+| Tipo | O que a aciona | Como funciona |
+|---|---|---|
+| **Saída por Interrupção** | Geralmente é definida pelos periféricos | Algo acontece no ambiente computacional, pelos periféricos, que interrompe a execução e imprime uma saída |
+| **Saída Programada** | Pode ser condicional ou não | Quando é condicional, aguarda o dispositivo acionar a saída, ou seja, disparar a condição para imprimir os valores e os resultados |
 
 ### Casos e Erros na Saída
 
-Para toda saída, existem alguns casos:
+Nem toda saída é a esperada. Conhecer os casos possíveis na programação, relacionados ao `código`, ajuda a identificar o que aconteceu. Para toda saída, existem:
 
-*   Casos bem-sucedidos.
-*   Erro de sintaxe.
-*   Erro de semântica.
-*   Erros de programação.
-*   Problemas com a interface.
+- casos bem-sucedidos;
+- erro de sintaxe;
+- erro de semântica;
+- erros de programação;
+- problemas com a interface.
 
-Existem algumas possibilidades para a saída na programação relacionada ao meu `código`.
+#### Erros fáceis e difíceis de perceber
 
-É importante notar que:
+A diferença prática está em haver ou não um aviso.
 
-*   Se for um erro de sintaxe, geralmente a IDE avisa e reclama, e você vai perceber logo de cara.
-*   Problemas piores são quando você não encontra erro de sintaxe, se o seu programa não mostra erro algum, e mesmo assim ele não retorna aquilo que você quer. Nesses casos, você tem que começar a divulgar, entender melhor o que você fez e ir passo a passo em cada instrução para poder verificar onde que está o erro.
+| Situação | Como se percebe | O que fazer |
+|---|---|---|
+| Erro de sintaxe | Geralmente a IDE avisa e reclama, e você percebe logo de cara | Observar o aviso da IDE |
+| Nenhum erro aparece, mas o programa não retorna o que você quer | Só pelo resultado, diferente do desejado | Começar a divulgar, entender melhor o que foi feito e ir passo a passo em cada instrução |
 
-É bem simples e bem rápido para definir como a gente insere os dados e como a gente pode imprimir esses dados.
+> [!atenção] O pior problema é o silencioso
+> Os problemas piores são aqueles em que não há erro de sintaxe e o programa não mostra erro algum, mas mesmo assim não retorna aquilo que você quer. Nesses casos, percorra cada instrução, passo a passo, para verificar onde está o erro.
+
+Com isso, fica definido, de forma simples e rápida, como inserir os dados e como imprimi-los.
 
 ## Relacionado
 

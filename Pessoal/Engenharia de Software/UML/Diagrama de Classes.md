@@ -1,73 +1,87 @@
-
 Link do conteúdo: [Classes](https://www.youtube.com/watch?v=JQSsqMCVi1k&list=PLucm8g_ezqNqCRGHGHoacCo6N1bfN7hXZ&index=2)
 
 ## Diagramas de Classes UML
 
-Um diagrama de classes é usado para descrever a estrutura estática de classes no sistema, permitindo os atributos, operações(métodos) e os relacionamentos entre as classes.
+> [!definicao] Diagrama de classes
+> Um **diagrama de classes** descreve a estrutura estática das classes no sistema, permitindo representar os atributos, as operações (métodos) e os relacionamentos entre elas.
 
-Apresenta uma visão estática da organização das classes, definindo sua estrutura lógica.
+Por apresentar uma visão estática da organização das classes, ele define a sua estrutura lógica. Basicamente, descreve **o que deve estar presente** no sistema modelado.
 
-É um dos diagramas mais populares, e serve como base para a construção de outros diagramas UML.
-
-Basicamente, descrevem o que deve estar presente no sistema modelado.
+É um dos diagramas mais populares da UML e serve como base para a construção de outros diagramas UML.
 
 ## Classes, Atributos e Métodos
 
-uma classe é uma representação de um item do mundo real, físico ou abstrato, na forma de um tipo de dados personalizado.
+A classe é o elemento central do diagrama: é ela que traz para o sistema um item do mundo real.
 
-As classes possuem estruturas internas chamadas de Atributos e de Métodos
+> [!definicao] Classe
+> Uma **classe** é a representação de um item do mundo real, físico ou abstrato, na forma de um tipo de dados personalizado.
 
-`Atributos` são usados para armazenar os dados dos objetos de uma classe
+Toda classe possui estruturas internas, chamadas de atributos e de métodos:
 
-`Métodos` são operações, ou funções que a instância de classe pode executar
+| Estrutura | Para que serve |
+| --- | --- |
+| **Atributos** | Armazenar os dados dos objetos de uma classe |
+| **Métodos** | Definir as operações, ou funções, que a instância de classe pode executar |
 
-Uma instância de classe é chamada de Objeto.
+> [!definicao] Objeto
+> Um **objeto** é uma instância de classe.
 
-## Classes, Atributos e Métodos - Exemplo
+### Exemplo: da classe ao objeto
 
-Classe:  Pessoa
+A classe diz quais dados e operações existem; o objeto preenche esses dados com valores próprios.
 
-Atributos: Altura, Nome, Idade, Peso
+> [!exemplo] Classe Pessoa
+> - **Classe:** Pessoa
+> - **Atributos:** Altura, Nome, Idade, Peso
+> - **Métodos:** Andar, Comer, Falar, Estudar, Dormir, Trabalhar
 
-Métodos: Andar, Comer, Falar, Estudar, Dormir, Trabalhar
-
----
-Objeto da Classe (Instância)
-
-Atributos:
-
-- Nome: Pablo
-- Altura: 1,82
-- Idade: 28
-- Peso: 86 kg
-
-## Representação de uma Classe
-
-Representamos uma classe usando um diagrama dividido em três compartimentos:
-
-- Nome: Inclui o nome e o estereótipo da classe (informação sobre a classe)
-- Atributos: Lista de atributos da classe no formato nome:tipo ou nome:tipo=valor
-- Operações: Lista de métodos da classe no formato método(parâmetro):tipo_retorno
-
-## Visibilidade dos Membros (Atributos/Métodos)
-
-Representamos a visibilidade dos atributos e das operações usando os modificadores de acesso a seguir:
-
-- + Público
--  # Protegido
--  -  Privado
--  ~ Pacote
--  /  Derivado
+> [!exemplo] Objeto da classe Pessoa (instância)
+> Cada atributo recebe um valor:
+>
+> | Atributo | Valor |
+> | --- | --- |
+> | Nome | Pablo |
+> | Altura | 1,82 |
+> | Idade | 28 |
+> | Peso | 86 kg |
 
 ## Representação de uma Classe
 
-Exemplo: Representando uma classe Pessoa, que contém os atributos nome, sobrenome e dataNasc, além do método calculaIdade: 
+Para desenhar uma classe, usamos um diagrama dividido em três compartimentos, cada um com um tipo de informação:
 
-![[Pasted image 20260101210047.png]]
+| Compartimento | O que contém | Formato |
+| --- | --- | --- |
+| **Nome** | O nome e o estereótipo da classe (informação sobre a classe) | — |
+| **Atributos** | Lista de atributos da classe | `nome:tipo` ou `nome:tipo=valor` |
+| **Operações** | Lista de métodos da classe | `método(parâmetro):tipo_retorno` |
+
+### Visibilidade dos membros (atributos e métodos)
+
+A **visibilidade** dos atributos e das operações é representada no diagrama pelos modificadores de acesso a seguir:
+
+| Símbolo | Visibilidade |
+| :---: | --- |
+| `+` | Público |
+| `#` | Protegido |
+| `-` | Privado |
+| `~` | Pacote |
+| `/` | Derivado |
+
+### Exemplo: a classe Pessoa no diagrama
+
+> [!exemplo] Representando a classe Pessoa
+> A classe contém os atributos `nome`, `sobrenome` e `dataNasc`, além do método `calculaIdade`:
+>
+> ![[Pasted image 20260101210047.png]]
 
 ## Relacionamento entre Classes
 
-Um Relacionamento é uma conexão entre itens. Existem vários tipos de relacionamento possíveis entre classes:
+Além de representar cada classe isoladamente, o diagrama mostra como elas se conectam.
+
+> [!definicao] Relacionamento
+> Um **relacionamento** é uma conexão entre itens.
+
+Existem vários tipos de relacionamento possíveis entre classes:
 
 - Dependência
 - Associação
@@ -75,6 +89,4 @@ Um Relacionamento é uma conexão entre itens. Existem vários tipos de relacion
 - Composição
 - Generalização
 
-Cada uma desses relacionamentos possui uma representação gráfica específica.
-
-
+Cada um desses relacionamentos possui uma representação gráfica específica.

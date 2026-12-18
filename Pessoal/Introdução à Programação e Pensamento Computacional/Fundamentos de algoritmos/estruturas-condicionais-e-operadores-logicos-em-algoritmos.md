@@ -33,121 +33,174 @@ conceitos: [Estrutura Condicional, Condicional Simples, Condicional Composta, Co
 
 ## Conteúdo
 
-`⏱ 00:00`
+Voltando ao exemplo anterior: para verificar se o aluno foi reprovado ou não, precisamos introduzir um novo conceito, a **estrutura condicional**.
 
-Muito bem. Voltando ao nosso exemplo anterior, se quisermos colocar algum tipo de verificação para saber se o aluno foi reprovado ou não, precisamos introduzir um novo conceito: a estrutura condicional.
+### O que é uma estrutura condicional
 
-Dado o estado de uma pessoa ou de uma coisa, existe uma condição para que algo aconteça. O condicional expressa uma condição ou uma suposição; ele contém ou implica em uma suposição ou em uma hipótese. Há uma condição que, se satisfeita, executa uma determinada instrução.
+A estrutura condicional serve para executar uma instrução somente quando determinada condição é satisfeita.
 
-Qual é a ideia de uma estrutura condicional? Dado uma condição que foi satisfeita, eu executo uma determinada operação. Se essa operação for satisfeita, ela é executada. Ou seja, a condição sendo satisfeita, a operação é executada. Caso isso seja uma inverdade e a condição não seja satisfeita, acarreta em uma exceção.
+> [!definicao] Condicional
+> Expressa uma condição ou uma suposição: contém ou implica uma suposição ou uma hipótese. Dado o estado de uma pessoa ou de uma coisa, existe uma condição para que algo aconteça.
 
-Podemos perceber que existem diferentes estruturas condicionais:
+A ideia central tem dois lados:
 
-- **Estrutura Simples:** Apenas verifica se a condição foi satisfeita.
-- **Estrutura Composta:** Possui uma verificação em relação à exceção. Se a condição não for satisfeita, é jogada uma exceção.
-- **Estrutura Encadeada:** É um `se... senão` dentro de outro. É uma sucessão de estruturas condicionais.
+- **Condição satisfeita:** a operação é executada.
+- **Condição não satisfeita** (a afirmação é uma inverdade): acarreta em uma exceção.
+
+```mermaid
+flowchart LR
+    A["Condição"] --> B{"Foi satisfeita?"}
+    B -->|"Sim"| C["Executa a operação"]
+    B -->|"Não"| D["Exceção"]
+```
+
+#### Tipos de estrutura condicional
+
+Existem diferentes estruturas condicionais, conforme o que acontece quando a condição é ou não satisfeita:
+
+| Estrutura | Como funciona |
+|---|---|
+| **Estrutura Simples** | Apenas verifica se a condição foi satisfeita. |
+| **Estrutura Composta** | Possui uma verificação em relação à exceção: se a condição não for satisfeita, é jogada uma exceção. |
+| **Estrutura Encadeada** | É um `se... senão` dentro de outro, ou seja, uma sucessão de estruturas condicionais. |
+
+Antes de ver cada uma em detalhe, precisamos saber como escrever as condições. É para isso que servem os operadores relacionais.
 
 ### Operadores Relacionais
 
-Quais são os operadores relacionais que nos ajudam a definir estruturas de condição dentro de um algoritmo?
+Os **operadores relacionais** nos ajudam a definir as condições dentro de um algoritmo.
 
-Temos:
+| Operador | Significado |
+|:---:|---|
+| `=` | Igual |
+| `!=` | Diferente |
+| `>` | Maior que |
+| `<` | Menor que |
+| `>=` | Maior ou igual |
+| `<=` | Menor ou igual |
 
-- Igual (`=`)
-- Diferente (`!=`)
-- Maior que (`>`)
-- Menor que (`<`)
-- Maior ou igual (`>=`)
-- Menor ou igual (`<=`)
-
-Todos esses operadores são utilizados em diferentes estruturas condicionais, para que elas possam verificar uma determinada afirmação. Se ela for satisfeita, ou seja, se aquela condição for verdadeira, ele executa a ação.
+Todos são utilizados nas diferentes estruturas condicionais, para que elas possam verificar uma determinada afirmação. Se a afirmação for satisfeita, ou seja, se a condição for verdadeira, a ação é executada.
 
 ### Exemplos de Estruturas Condicionais
 
+Com os operadores em mãos, podemos ver cada tipo de estrutura em funcionamento.
+
 #### Condicional Simples
 
-Um condicional simples seria algo mais similar a isto:
+A **condicional simples** executa uma instrução apenas se a condição for verdadeira.
 
-`A` e `B` (que será o somatório) e `X` recebe. Se `X` for maior que 10, então coloco aqui sim, imprimo `X` e saio.
-
-Neste caso, conseguiríamos ver isso em uma estrutura mais próxima do pseudocódigo:
+Em uma forma próxima do pseudocódigo:
 
 ```
 SE condição_verdadeira, ENTÃO instrução_para_condição_verdadeira
 FIM SE
 ```
 
-E aqui seria o algoritmo relacionado ao fluxograma que acabamos de explicar.
+> [!exemplo] Imprimir `X` se for maior que 10
+> `X` recebe o somatório de `A` e `B`. Se `X` for maior que 10, seguimos pelo "sim", imprimimos `X` e saímos.
+
+O fluxograma relacionado a esse algoritmo é:
+
+```mermaid
+flowchart LR
+    A["A e B"] --> B["X recebe A + B"]
+    B --> C{"X > 10?"}
+    C -->|"Sim"| D["Imprime X"]
+    D --> E["Fim"]
+    C -->|"Não"| E
+```
 
 #### Condicional Composta
 
-Como seria, no caso, uma condicional composta?
+A **condicional composta** define também o que fazer quando a condição não é satisfeita. Para isso, usa um `SENÃO` (ou `ELSE`), onde jogamos uma exceção.
 
-Dado uma condição, se ela não for satisfeita, temos um `SENÃO` (ou `ELSE`), onde jogamos uma exceção.
+A estrutura se lê assim:
 
-Por exemplo: `A` mais `B` é recebido por `X`.
+1. `SE` a condição acontece, `ENTÃO` é executada uma série de instruções.
+2. `SENÃO`, é executada outra série de instruções, para a condição falsa.
+3. Só então termina a estrutura condicional.
 
-`X` é maior ou igual a 10?
-*   **Sim:** Então eu faço `X` mais...
-*   **Caso contrário:** `X` menos 7.
+> [!exemplo] `X` é maior ou igual a 10?
+> `X` recebe `A` mais `B`. Em seguida, verificamos se `X` é maior ou igual a 10:
+> - **Sim:** faço `X` mais...
+> - **Caso contrário:** `X` menos 7.
 
-Vemos aqui a ideia composta, que acaba sendo uma exceção dentro da outra. O que estamos olhando é:
-
-`SE` condição acontece, `ENTÃO` eu executo uma série de instruções. `SENÃO` eu executo outra série de instruções para uma condição falsa. E aí sim, termino o meu estrutura condicional.
+Vemos aqui a ideia da composta, que acaba sendo uma exceção dentro da outra.
 
 #### Condicional Encadeada
 
-Vamos lembrar da média escolar. Ela está próxima da estrutura de condição `SE... SENÃO`. Portanto, ela é uma condicional composta.
+A **condicional encadeada** é um `SE... SENÃO SE...` sucessivo, que serve para verificar uma condição após a outra.
 
-Já o condicional encadeado é um `SE... SENÃO SE...` sucessivo.
+Vale comparar com a média escolar: ela está próxima da estrutura `SE... SENÃO` e, portanto, é uma condicional composta. Já a encadeada continua a sucessão de condicionais:
 
-Ele continua essa sucessão de condicionais. Se `condição 1`, então instruções para a condição. Se não, ele verifica a `condição 2`, e aí se for verdadeira, executa. Caso contrário, executa as instruções para `condição 1` e `condição 2`, que são falsas.
+1. Se a `condição 1` for verdadeira, executa as instruções para essa condição.
+2. Se não, verifica a `condição 2` e, se ela for verdadeira, executa as suas instruções.
+3. Caso contrário, executa as instruções para quando a `condição 1` e a `condição 2` são falsas.
 
-Exemplo: A gente lê `A` e `B`, faz o somatório, e:
+```mermaid
+flowchart LR
+    A{"Condição 1?"} -->|"Sim"| B["Instruções da condição 1"]
+    A -->|"Não"| C{"Condição 2?"}
+    C -->|"Sim"| D["Instruções da condição 2"]
+    C -->|"Não"| E["Instruções para condições 1 e 2 falsas"]
+```
 
-Se `X` for menor ou igual a 10, eu faço `X` é igual a `X` menos 7.
-Caso contrário, eu faço `X` igual a `X` mais 5.
+> [!exemplo] Somatório de `A` e `B`
+> Lemos `A` e `B`, fazemos o somatório e verificamos:
+> - Se `X` for menor ou igual a 10, `X` é igual a `X` menos 7.
+> - Caso contrário, `X` é igual a `X` mais 5.
 
-E aí nós temos os operadores lógicos.
+### Operadores Lógicos
 
-`⏱ 05:40`
+Os **operadores lógicos** são usados quando você precisa de uma resposta simplificada, como verdadeiro ou falso. Por meio deles, a estrutura condicional acaba sendo substituída por um encadeamento de condições.
 
-A álgebra booleana envolve os operadores `AND`, `OR` e `NOT`. Eles são bem intuitivos e fáceis de entender.
+> [!definicao] Álgebra booleana
+> Envolve os operadores `AND`, `OR` e `NOT`, que são bem intuitivos e fáceis de entender.
 
-Quando utilizar esses operadores? Você precisa de uma resposta simplificada, como verdadeiro ou falso. Por meio dessa estrutura condicional, acabamos substituindo por um encadeamento de condições.
+Cada operador pode ser associado a uma ideia de conjuntos:
 
-### Operador Lógico E (`AND`)
+| Operador | Nome | Ideia em conjuntos |
+|:---:|:---:|---|
+| `AND` | E | Interseção |
+| `OR` | OU | União |
+| `NOT` | NÃO | `A - B`: o que está em `A` e não pertence a `B` |
 
-O operador lógico `E` verifica as entradas que devem ser satisfeitas. Ele retorna:
+#### Operador Lógico E (`AND`)
 
-*   `Falso` se for um ou outro.
-*   `Verdadeiro` quando os dois são satisfeitos.
+O operador lógico **`E`** verifica as entradas que devem ser satisfeitas. Ele retorna:
+
+- `Falso` se for um ou outro.
+- `Verdadeiro` quando os dois são satisfeitos.
 
 *(Nota: A parte de inserção é se gramática e conversação, então escreva provado se não se provar.)*
 
-### Operador Lógico OU (`OR`)
+#### Operador Lógico OU (`OR`)
 
-Qual é o sentido aqui? Se uma condição é verdadeira ou a outra condição é verdadeira, o resultado é verdadeiro.
+O operador lógico **`OU`** precisa que apenas uma condição seja verdadeira:
 
-Ou seja, eu preciso apenas que uma condição seja verdadeira. Se ambas forem falsas, o resultado é falso.
+- Se uma condição ou a outra é verdadeira, o resultado é `Verdadeiro`.
+- Se ambas forem falsas, o resultado é `Falso`.
 
-É interessante notar que o `OR` está associado à união. Na verdade, o `OR` é da união. O `AND` é interseção.
+É interessante notar a associação com os conjuntos: o `OR` é a união, enquanto o `AND` é a interseção.
 
-**Exemplo:**
-Se choveu ou a grama está molhada, então escreva "plantas regadas". Caso contrário, regar...
+> [!exemplo] Plantas regadas
+> Se choveu **ou** a grama está molhada, então escreva "plantas regadas". Caso contrário, regar...
+>
+> A partir da união desses dois conjuntos, já temos um cenário que pode ser analisado.
 
-A partir da união desses dois conjuntos, eu já tenho um cenário que posso estar analisando.
+#### Operador Lógico NÃO (`NOT`)
 
-### Operador Lógico NÃO (`NOT`)
+O operador lógico **`NÃO`** é um operador de negação: o resultado da operação é a inversão do resultado lógico.
 
-O `NOT` é um operador lógico, um operador de negação, onde a inversão do resultado lógico é o resultado dessa operação.
+| Condição | Resultado com `NOT` |
+|:---:|:---:|
+| Verdadeira | Falsa |
+| Falsa | Verdadeira |
 
-*   Se eu tenho uma condição que é verdadeira, ela se torna falsa.
-*   Se ela é falsa, torna-se verdadeira.
+> [!exemplo] Negação com conjuntos
+> A negação também pode ser utilizada na forma `A - B`: tudo que não está em `B`, ou seja, tudo que está em `A` e não pertence a `B`.
 
-Esse operador de negação também pode ser utilizado da seguinte forma: `A - B`.
-
-Tudo que não está em `B`, ou seja, tudo que está em `A` e não pertence a `B`. É essa a ideia do operador lógico de negação.
+É essa a ideia do operador lógico de negação.
 
 ## Relacionado
 

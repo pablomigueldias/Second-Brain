@@ -33,11 +33,11 @@ conceitos: [MPS-BR, Níveis de Capacidade, Processo Gerenciado, Processo Definid
 
 ## Mapa da aula
 
-| ⏱ | Assunto | Prova |
-|---|---|---|
-| `00:00` | Níveis G e F: Capacidade de processo | ▪▪ |
-| `04:20` | Níveis E, D, C: Processo definido | ▪▪ |
-| `08:40` | Níveis B, A e exclusões MPS-BR | ▪▪▪ |
+| Assunto | Prova |
+|---|---|
+| Níveis G e F: Capacidade de processo | ▪▪ |
+| Níveis E, D, C: Processo definido | ▪▪ |
+| Níveis B, A e exclusões MPS-BR | ▪▪▪ |
 
 > [!nota] `▪▪▪` a aula disse que cai · `▪▪` dá para cobrar · `▪` contexto
 
@@ -95,85 +95,158 @@ O processo de aquisição pode ser excluído completamente se não for executado
 
 ## Conteúdo
 
-`⏱ 00:00`
+### Capacidade de processo no MPS-BR
 
-Olá, concurseiros de plantão, aqui quem vos fala é o professor Gabriel Pacheco. Vamos seguir no baile aqui então, gente. A aula bacana, ? A aula marota. Tenho certeza absoluta disso. Agora, vamos pegar aqui um conteúdo que é bem interessante, porque é onde eu consigo descrever exatamente para vocês. Quando você olha aqui, por exemplo, em um nível G desses aqui, e alerta você, ? Cara, no nível G, o que a gente tem? No nível G de maturidade, a gente tem a necessidade... que o processo de gerência de projetos tenha o quê? Um nível de capacidade de projeto G. O processo de engenharia de requisitos também tenha isso. Então, o que eu estou esperando, na verdade, quando eu falo isso para vocês? Eu estou esperando que nesse nível... nível de capacidade de processo, a execução do processo seja gerenciada. Então, o que eu espero desses dois processos ali dentro? Quando eles estiverem implementados minimamente, que minimamente o nosso processo vai produzir seus resultados definidos. Que a execução do processo seja planejada e monitorada, que as pessoas estejam preparadas para executar suas responsabilidades no processo. Cara, se você falou que já tem isso aqui, isso aqui já está atendendo, afinal de contas, dentro da gestão de projetos. Ah, mas eu quero saber o que é gestão de projetos. Fica tranquilo. É foco do nosso próximo bloco. Agora eu quero que você entenda o que é nesse bloco. Entendeu? Que eu não trabalhei com outro para ele não ficar muito extenso. Certinho? Se eu estou pedindo um nível de capacidade de processo para gestão de projetos, para engenharia de requisitos, é isso que eu desejo. Que o meu processo produza... resultado definido dele, que a execução do processo seja processada e monitorada, que as pessoas estejam preparadas para executar suas responsabilidades dentro daquele processo. Bicho, se eu tiver isso aqui eu já estou feliz da vida. Entendeu como é que é? E dali em diante, se os dois processos, os dois, de projetos engenharia de requisitos tiver essas características lindo claro que nós temos dentro do mpsbr ali de avaliação todas as características métricas que eles vão colocar para checklist por aí vai para poder dizer como é que acontecendo ok dali em diante eu posso dizer que você está que você passou na avaliação e pode colocar ali ainda na placa na entrada da tua organização sou o MPS BR nível G entendeu como é que funciona todo mundo pegou como é que é joia lembrando então tô passando para o nível F o que eu espero no meu nível F estou passando para o nível F o que eu espero no meu nível é nível F gente que os processos que estão descritos no seu nível F gerência de projetos e engenharia de requisitos a gerência de configuração gerência organizacional gerência de processos medição aquisição Façam o que, afinal de contas? Olha que bacana, ? Nesse nível, a execução do processo e os produtos de trabalho são gerenciados. Todos eles precisam ser gerenciados. O esquema não é acumulativo? Então, como resultado da implementação completa desse nível de capacidade, eu vou ter o quê? Oxi! Esses dois aqui já apareceram, eu sei que já apareceram aqui em cima, assim como esse terceiro, não foi? Sim. E esses dois aqui embaixo, por que eles estão aqui? Porque esses dois é o que vão diferenciar o quê? Um processo, a execução do processo sendo gerenciada, entendeu? De você ter o quê? do processo e dos produtos de trabalho sendo gerenciados. É quando você entra com o que? Adicionalmente, para esses processos que foram citados, a verificação objetiva de que o processo é seguido é realizada, os produtos de trabalho selecionados são avaliados objetivamente em relação ao processo.
+A **capacidade de processo** descreve o que se espera da execução de um processo em cada nível do MPS-BR. Ela serve para dizer, na avaliação, se os processos exigidos por um nível de maturidade estão implementados como deveriam.
 
-`⏱ 04:20`
+A lógica é **acumulativa**: cada nível inclui os níveis de capacidade anteriores e seus resultados esperados, e acrescenta os seus. São 9 itens ao todo, distribuídos do nível G ao nível A.
 
-os produtos de trabalho selecionados são avaliados objetivamente em relação ao processo e padrões aplicáveis. Os resultados são registrados, comunicados e a resolução de não conformidades é assegurada.
+```mermaid
+flowchart LR
+    G["G: execução gerenciada"] --> F["F: execução e produtos de trabalho gerenciados"]
+    F --> EDC["E, D e C: processo definido"]
+    EDC --> B["B: processo previsível"]
+    B --> A["A: melhoria contínua"]
+```
+
+| Nível | Como o processo é tratado | Itens acrescentados | Itens acumulados |
+|---|---|---|---|
+| G | A execução do processo é gerenciada | 1, 2 e 3 | 1 a 3 |
+| F | A execução do processo e os produtos de trabalho são gerenciados | 4 e 5 | 1 a 5 |
+| E, D e C | O processo é definido | 6 e 7 | 1 a 7 |
+| B | O processo é previsível | 8 | 1 a 8 |
+| A | O processo é continuamente objeto de melhorias | 9 | 1 a 9 |
+
+### Nível G: a execução do processo é gerenciada
+
+O nível G pede o mínimo necessário para dizer que um processo é gerenciado. Nele, dois processos precisam atingir essa capacidade:
+
+- gerência de projetos;
+- engenharia de requisitos.
+
+> [!definicao] Execução gerenciada (Nível G)
+> Nesse nível de capacidade, espera-se que a execução do processo seja gerenciada.
+
+Quando esses dois processos estão minimamente implementados, esperam-se três resultados:
+
+1. O processo produz seus resultados definidos.
+2. A execução do processo é planejada e monitorada.
+3. As pessoas estão preparadas para executar suas responsabilidades no processo.
+
+Para verificar isso, a avaliação do MPS-BR tem características e métricas próprias, usadas como checklist para mostrar como o processo está acontecendo.
+
+> [!exemplo] A placa na entrada
+> Se os dois processos, gerência de projetos e engenharia de requisitos, têm essas características, a organização passa na avaliação. Ela pode até colocar uma placa na entrada: "Sou MPS-BR nível G".
+
+O que é a gestão de projetos em si é assunto do próximo bloco. Aqui, o foco é entender o que se exige da capacidade do processo.
+
+### Nível F: os produtos de trabalho também são gerenciados
+
+O nível F amplia o controle: além da execução do processo, os **produtos de trabalho** passam a ser gerenciados. Isso vale para todos os processos do nível:
+
+- gerência de projetos;
+- engenharia de requisitos;
+- gerência de configuração;
+- gerência organizacional;
+- gerência de processos;
+- medição;
+- aquisição.
+
+Como o esquema é acumulativo, os três resultados do nível G reaparecem. A diferença está nos dois novos:
+
+4. A verificação objetiva de que o processo é seguido é realizada.
+5. Os produtos de trabalho selecionados são avaliados objetivamente em relação ao processo e padrões aplicáveis. Os resultados são registrados, comunicados e a resolução de não conformidades é assegurada.
+
+São esses dois itens que separam "execução do processo gerenciada" (G) de "execução do processo e produtos de trabalho gerenciados" (F).
 
 > [!atenção] Foco no Produto Final
-> A preocupação não é mais simplesmente se o processo produz um resultado definido, se a execução do processo é planejada e monitorada, ou se as pessoas são preparadas para aquele processo. A preocupação agora é com o produto final.
+> A preocupação não é mais simplesmente se o processo produz um resultado definido, se a execução é planejada e monitorada ou se as pessoas são preparadas para aquele processo. A preocupação agora é com o produto final, e a diferença que isso faz é grande.
 
-A diferença que isso faz é grande. O vitalício vai ser liberado para todo mundo pela primeira vez na história.
+### Níveis E, D e C: o processo é definido
 
-Entenderam a logística de como isso funciona? Se vocês pegaram a logística, vejam o que é, afinal de contas, a nossa capacidade de processo de níveis E, D e C. Para que você tenha a sua capacidade de processo E, D e C em nível, sendo trabalhado como o seu processo definido nesse nível de capacidade, que é apontado como nesse nível de capacidade para E, D e C.
-
-### Níveis de Capacidade E, D e C
-
-O que se espera nesse exato momento, quando se fala de um processo **definido** para gerência de projetos, engenharia de requisitos, gerência de configuração, gerência de recursos humanos, gerência organizacional, gerência de processo de evolução, medição e aquisição?
-
-Lembrando que estamos evoluindo, se você fala de um processo definido, você busca um nível de E, D e C. O nível definido será alcançado por E, D e C.
+Nos níveis E, D e C, o processo deixa de ser apenas gerenciado e passa a seguir um padrão. Os três níveis compartilham a mesma capacidade: a de processo **definido**.
 
 > [!definicao] Processo Definido (Nível E, D e C)
 > Nesse nível de capacidade, o processo que era gerenciado passa a ser implementado como um processo padrão, definido e adaptável.
 
-Esse nível de capacidade inclui o nível de capacidade anterior, porque é acumulativo, e seus resultados esperados. Como resultado da implementação completa desse nível de capacidade, que já incluía os níveis de capacidade primeiro, segundo, terceiro, quarto e quinto, agora são adicionados o sexto e o sétimo.
+Essa capacidade é esperada dos processos de:
 
-Assim, espera-se de todos aqueles processos que as oportunidades de melhoria no processo sejam identificadas, cada uma para cada nível de maturidade. Existem diferenças entre os níveis de maturidade e os processos que entram em cada um, com cada um tendo sua evolução e novos processos sendo adicionados.
+- gerência de projetos;
+- engenharia de requisitos;
+- gerência de configuração;
+- gerência de recursos humanos;
+- gerência organizacional;
+- gerência de processo de evolução;
+- medição;
+- aquisição.
 
-As oportunidades de melhoria no processo são identificadas. Durante as atividades de garantia da qualidade, informações relacionadas ao processo ou procedimentos são disponibilizadas para a sua organização.
+Os itens 1 a 5 já estão incluídos, porque o modelo é acumulativo. A implementação completa acrescenta o sexto e o sétimo:
 
-### Nível de Capacidade B
+6. As oportunidades de melhoria no processo são identificadas.
+7. Durante as atividades de garantia da qualidade, informações relacionadas ao processo ou procedimentos são disponibilizadas para a organização.
 
-No nível B, você tem um processo que é chamado de **previsível**.
+> [!atenção] Mesma capacidade, maturidades diferentes
+> E, D e C têm a mesma capacidade de processo, mas não são o mesmo nível de maturidade. O que muda são os processos que entram em cada um: cada nível tem sua evolução, com novos processos sendo adicionados. As oportunidades de melhoria são identificadas para cada nível de maturidade.
+
+### Nível B: o processo é previsível
+
+No nível B, o processo passa a ser medido com números, o que permite prever o seu comportamento.
 
 > [!definicao] Processo Previsível (Nível B)
 > É um processo que pode ser avaliado quantitativamente.
 
-Nesse nível de capacidade, os processos selecionados, que eram executados como processo definido e adaptado...
+Os processos selecionados, que eram executados como processo definido e adaptado, passam a ser executados de forma previsível, isto é, dentro de limites definidos, de forma a atingir seus resultados. Os níveis de capacidade anteriores e seus resultados esperados continuam incluídos.
 
-`⏱ 08:40`
+Os itens 1 a 7, a começar por "o processo produz os resultados definidos", já foram trabalhados e estão garantidos. O nível B acrescenta o oitavo:
 
-Os processos selecionados, que eram executados como processo definido e adaptado, passam a ser executados de forma previsível, isto é, dentro de limites definidos, de forma a atingir seus resultados, incluindo os níveis de capacidade anteriores e seus resultados esperados.
-
-### Níveis de Capacidade (B e A)
-
-Para o nosso nível de capacidade e maturidade B, temos:
-- O processo produz os resultados definidos (itens 1 a 7 já foram trabalhados e garantidos, pois é acumulativo).
-- Item 8: **Técnicas estatísticas e outras técnicas quantitativas** são utilizadas para determinar ou prever o alcance de objetivos de qualidade e de desempenho dos processos.
+8. **Técnicas estatísticas e outras técnicas quantitativas** são utilizadas para determinar ou prever o alcance de objetivos de qualidade e de desempenho dos processos.
 
 > [!definicao] Técnicas Estatísticas e Quantitativas
 > São utilizadas para determinar ou prever o alcance de objetivos de qualidade e de desempenho dos processos.
 
-O nível A é o ápice da evolução em relação à capacidade de processo. Tudo que está no nível A, que veio sendo acumulado, deve ter as seguintes características:
-- Esse nível de capacidade de processo, de processos selecionados e previsíveis, é continuamente objeto de melhorias.
-- Estão alinhados aos objetivos organizacionais.
-- Inclui os níveis de capacidade anteriores e seus resultados esperados.
+### Nível A: o processo melhora continuamente
 
-Para o nível A, os itens 1 a 8 já têm que estar garantidos, porque é acumulativo.
-- Item 9: Propostas de melhorias são trabalhadas, selecionadas e implementadas com base em análise estatística quantitativa, realizada sobre os efeitos esperados das propostas de melhoria para alcance dos objetivos de negócio, qualidade e desempenho do processo.
+O nível A é o ápice da evolução da capacidade de processo. Nele, os processos selecionados, que já eram previsíveis, têm as seguintes características:
+
+- são continuamente objeto de melhorias;
+- estão alinhados aos objetivos organizacionais;
+- incluem os níveis de capacidade anteriores e seus resultados esperados.
+
+Com os itens 1 a 8 já garantidos, acrescenta-se o último:
+
+9. Propostas de melhorias são trabalhadas, selecionadas e implementadas com base em análise estatística quantitativa. Essa análise é realizada sobre os efeitos esperados das propostas para o alcance dos objetivos de negócio, qualidade e desempenho do processo.
 
 ### Exclusões no MPS-BR
 
-Você pode pensar: "Mas, Pacheco, eu ainda sou uma empresa de pequeno porte, ainda sou microempresa. Tenho que ter tudo isso estruturado nesse formato que você apresentou?"
-
-Desde os primórdios do MPS-BR, nós temos **exclusões**, ou seja, coisas que não são obrigatórias para a sua avaliação.
+As exclusões permitem adequar a avaliação à realidade da organização, dispensando o que não é pertinente ao seu negócio. Elas existem desde os primórdios do MPS-BR.
 
 > [!definicao] Exclusões (MPS-BR)
 > São itens que não são obrigatórios para a avaliação de uma organização no MPS-BR.
 
-Alguns processos podem sim ser excluídos total ou parcialmente do seu escopo de avaliação do MPS, por não serem pertinentes ao negócio da unidade organizacional que está sendo avaliada.
+> [!exemplo] A dúvida da empresa pequena
+> "Ainda sou uma empresa de pequeno porte, ainda sou microempresa. Tenho que ter tudo isso estruturado nesse formato?"
+>
+> Não necessariamente: há itens que podem ficar fora da avaliação, desde que a exclusão seja permitida e justificada.
+
+Alguns processos podem ser excluídos, total ou parcialmente, do escopo de avaliação do MPS, por não serem pertinentes ao negócio da unidade organizacional que está sendo avaliada.
+
+#### O que pode ser excluído
+
+| Processo | Tipo de exclusão | O que sai | Condição |
+|---|---|---|---|
+| Aquisição | Completa | O processo inteiro | Não ser executada pela organização |
+| Gerência organizacional | Parcial | Os resultados `org.8`, `org.9` e `org.10` | Não serem pertinentes à organização |
+
+#### Como a exclusão é aceita
 
 > [!atenção] Justificativa de Exclusões
-> Cada exclusão deve ser justificada no plano de avaliação, pois, caso contrário, a organização não atingirá o respectivo nível de maturidade. A aceitação das exclusões e suas justificativas é responsabilidade do avaliador líder, conforme descrito no guia de avaliação.
+> Cada exclusão deve ser justificada no plano de avaliação. Caso contrário, a organização não atingirá o respectivo nível de maturidade.
+>
+> A aceitação das exclusões e de suas justificativas é responsabilidade do **avaliador líder**, conforme descrito no guia de avaliação.
 
-É permitida a exclusão completa do processo de aquisição, desde que não executada pela organização. É permitida a exclusão de alguns resultados do processo de gerência organizacional, que são os resultados `org.8`, `org.9` e `org.10`, caso não sejam pertinentes à respectiva organização.
+### Próximo passo
 
-### Encerramento
-
-Paro por aqui. Daqui a pouco eu volto para a gente poder trabalhar na descrição de cada um desses processos. Conhecimento sempre evoluindo, colocando vocês nível a nível de conhecimento. O professor Gabriel Pacheco vai ficando por aqui. Aquele grande abraço, muito obrigado pela presença de todos e pelo acompanhamento das aulas. Até mais!
+Entendida a capacidade exigida em cada nível, a sequência do estudo é a descrição de cada um desses processos.
 
 ## Relacionado
 

@@ -33,13 +33,13 @@ conceitos: [Valor, Cocriação de Valor, Partes Interessadas, Fator Crítico de 
 
 ## Mapa da aula
 
-| ⏱ | Assunto | Prova |
-|---|---|---|
-| `00:00` | Valor, cocriação, partes, sucesso | ▪▪ |
-| `04:20` | Utilidade, garantia, governança, risco | ▪▪▪ |
-| `09:00` | Risco, erro, incidente, problema | ▪▪▪ |
-| `13:00` | Oferta, provedor, SLA, OLA, contrato | ▪▪ |
-| `17:20` | Clientes, consumidor, papéis | ▪▪ |
+| Assunto | Prova |
+|---|---|
+| Valor, cocriação, partes, sucesso | ▪▪ |
+| Utilidade, garantia, governança, risco | ▪▪▪ |
+| Risco, erro, incidente, problema | ▪▪▪ |
+| Oferta, provedor, SLA, OLA, contrato | ▪▪ |
+| Clientes, consumidor, papéis | ▪▪ |
 
 > [!nota] `▪▪▪` a aula disse que cai · `▪▪` dá para cobrar · `▪` contexto
 
@@ -107,195 +107,280 @@ Um incidente é uma interrupção não planejada ou a redução na qualidade de 
 
 ## Conteúdo
 
-`⏱ 00:00`
-
-Olá, concurseiros de plantão! Quem vos fala é o professor Gabriel Pacheco. Vamos seguindo, falando mais um pouco sobre alguns conceitos aplicados à `ITIL` ou à parte de gestão de serviços de tecnologia da informação.
+Esta nota reúne os conceitos fundamentais da `ITIL` aplicados à gestão de serviços de tecnologia da informação, com base nas aulas do professor Gabriel Pacheco para concursos. Ela parte do valor, passa por quem participa da sua criação e chega aos riscos, aos incidentes, aos acordos e aos papéis de cada parte.
 
 ### Valor
 
-Outro conceito que teremos aqui é o conceito de **valor**. Este é bem interessante porque muita gente fala: "Ah, o valor é trabalhado de forma muito subjetiva." Não é trabalhado de forma subjetiva.
+O valor é o que justifica a existência de um serviço: representa os benefícios que ele traz para quem tem interesse nele.
 
 > [!definicao] Valor
 > Os próprios benefícios, a utilização e a importância que são percebidos de algo que é produzido ou fornecido, de forma que esse seja percebido pelas partes interessadas.
 
-Se você está falando do valor, o valor especificamente não é nada subjetivo. As partes interessadas querem ver o serviço e querem ver os benefícios que aquele serviço traz. E os seus benefícios podem ser medidos. Não existe aquela visão de falar: "O valor é algo extremamente subjetivo." Não é. Não é subjetivo para serviço, não é subjetivo para projeto. O valor é muito bem especificado, muito bem medido e é colocado em características de benefícios.
+As partes interessadas querem ver o serviço e os benefícios que ele traz, e esses benefícios podem ser medidos.
+
+> [!atenção] Valor não é subjetivo
+> Muita gente diz que o valor é trabalhado de forma muito subjetiva. Não é, nem para serviço, nem para projeto. O valor é muito bem especificado, muito bem medido e colocado em características de benefícios.
+
+#### Utilidade e garantia
+
+Dois conceitos, quando cruzados, resultam no valor do serviço:
+
+- **Utilidade**: a funcionalidade oferecida por um produto ou serviço para atender uma necessidade específica. É o que o serviço ou o produto oferece.
+- **Garantia**: assegura que um produto ou serviço atenderá aos requisitos de seu uso.
+
+```mermaid
+flowchart LR
+    U["Utilidade"] --> V["Valor do serviço"]
+    G["Garantia"] --> V
+```
 
 ### Cocriação de Valor
 
-O valor é trabalhado como uma criação conjunta. Se você olha para a ITIL 4, isso é trabalhado em cima de uma criação contínua, em cima de uma **cocriação**.
+A cocriação explica como o valor surge: ele não é entregue pronto por um lado só, mas criado em conjunto. Na ITIL 4, essa criação é contínua e recebe o nome de **cocriação**.
 
-A cocriação é fruto da colaboração entre:
-- Provedores de serviço (quem provê o serviço, quem é da área de tecnologia da informação, a empresa que disponibiliza aquele serviço).
-- Consumidores.
-- Outras organizações relevantes nas relações de serviço.
+Ela é fruto da colaboração ativa entre:
 
-A cocriação obrigatoriamente tem a participação do cliente para que seja efetiva. Isso é muito importante para a sua prova.
+- **Provedores de serviço**: quem provê o serviço, quem é da área de tecnologia da informação, a empresa que disponibiliza aquele serviço.
+- **Consumidores**.
+- **Outras organizações relevantes** nas relações de serviço.
+
+> [!atenção] Importante para a prova
+> Para ser efetiva, a cocriação tem obrigatoriamente a participação do cliente.
+
+#### O que significa colaboração ativa
+
+Colaboração ativa quer dizer que o cliente está dentro do negócio: ele participa, inclusive da tomada de decisões, e disponibiliza o que é necessário para o serviço funcionar.
+
+> [!exemplo] A equipe 24x7
+> Um cliente que deseja uma equipe 24x7 trabalhando dentro da sua organização tem que disponibilizar os recursos mínimos para que essa equipe trabalhe.
+
+> [!exemplo] O cliente que pede e vai embora
+> O cliente não deve simplesmente dizer "Eu quero um serviço de conexão com a internet" e ir embora. Isso não é mais aceito na ITIL 4.
 
 ### Partes Interessadas
+
+As partes interessadas são todos os que afetam o serviço ou são afetados por ele. São elas que percebem o valor e ajudam a construí-lo.
 
 > [!definicao] Partes Interessadas
 > Organizações ou pessoas que impactam ou são impactadas, positiva ou negativamente, pelas ações que você tem de um serviço.
 
-As **partes interessadas**, para a ITIL 4, deverão contribuir ao longo da cadeia de valor de serviço:
-- Na definição de requisitos.
-- No desenho das soluções.
-- Na criação e provisão do próprio serviço.
+Para a ITIL 4, as **partes interessadas** deverão contribuir ao longo da cadeia de valor de serviço:
+
+- na definição de requisitos;
+- no desenho das soluções;
+- na criação e provisão do próprio serviço.
 
 ### Fator Crítico de Sucesso
 
-Quando olho para um serviço, o que vai ser o meu **fator crítico de sucesso**? Dentro da ideação que temos da ITIL, um fator crítico de sucesso, como definição, representa a condição prévia, necessária para a obtenção dos resultados pretendidos.
+O **fator crítico de sucesso** indica o que precisa estar garantido antes para que o resultado aconteça.
 
 > [!definicao] Fator Crítico de Sucesso
 > A condição prévia, necessária para a obtenção dos resultados pretendidos.
 
-O que é o seu fator crítico de sucesso? É a condição. Ou seja, você só tem sucesso com a utilização de um serviço de comunicação com a internet se tiver uma disponibilidade de acesso à internet de 99,9%. Isso é um fator crítico de sucesso que vai colocar que o seu serviço está perfeitamente funcional.
+> [!exemplo] Serviço de comunicação com a internet
+> Você só tem sucesso com a utilização desse serviço se tiver uma disponibilidade de acesso à internet de 99,9%. Esse é o fator crítico de sucesso que indica que o serviço está perfeitamente funcional.
 
-Algo que deve ocorrer para que um serviço, processo ou projeto tenha sucesso é a cocriação de valor. Isso não existia nas outras edições da ITIL.
+A própria cocriação de valor entra aqui: ela é algo que deve ocorrer para que um serviço, processo ou projeto tenha sucesso. Isso não existia nas outras edições da ITIL.
 
-A cocriação ocorre por meio da colaboração ativa entre provedores e consumidores. Quando falo colaboração ativa, estou falando que o cliente tem que estar dentro do negócio, o cliente tem que participar, o cliente tem que participar da tomada de decisões. O cliente, [inaudível].
+### Governança e Gerenciamento
 
-`⏱ 04:20`
+Governança e gerenciamento são conceitos próximos, mas atuam em níveis diferentes: a governança dirige e controla; o gerenciamento planeja, executa e entrega.
 
-O cliente, afinal de contas, ao desejar uma equipe 24x7 trabalhando dentro da sua organização, tem que disponibilizar os recursos mínimos para que aquela equipe trabalhe.
+#### Gerenciamento
 
-O cliente não deve simplesmente falar: "Eu quero um serviço de conexão com a internet, bacana, e tudo mais", e ir embora. Isso não é mais aceito na ITIL 4.
-
-**Utilidade** é a funcionalidade oferecida por um produto ou serviço para atender uma necessidade específica. É o que o serviço oferece, ou o produto com o qual você está trabalhando.
-
-**Garantia** assegura que um produto ou serviço atenderá aos requisitos de seu uso.
-
-Ao cruzar os conceitos de Utilidade e Garantia, obtém-se o valor do serviço.
+O gerenciamento está focado na capacidade organizacional, orientado ao planejamento, à execução e à entrega. Aplicado a serviços, é definido assim:
 
 > [!definicao] Gerenciamento de Serviços
 > É um conjunto de capacidades organizacionais que permitem entregas de valor aos clientes na forma de serviço.
 
-### Governança e Gerenciamento
-
-Um termo que tem aparecido bastante em provas, ultimamente, da ITIL 4, e que já é padrão no COBIT, é a **governança**. É fundamental conseguir diferenciar taxativamente o gerenciamento da governança.
-
-O gerenciamento está focado na capacidade organizacional, orientado ao planejamento, à execução e à entrega.
+#### Governança
 
 > [!definicao] Governança
 > São os meios pelos quais uma organização é dirigida e controlada.
 > De forma geral, ela garante que os recursos, projetos e trabalhos executados na tecnologia da informação contribuam para o alcance do planejamento estratégico institucional.
 
-A governança possibilita definir papéis e responsabilidades, bem como medir e tomar ações para resolver situações identificadas. Ela visa garantir que as políticas e estratégias da organização estejam em conformidade, sejam seguidas e implementadas.
+Na prática, a **governança**:
 
-| Conceito      | Nível de Atuação     |
-| :------------ | :------------------- |
-| Governança    | Estratégico          |
-| Gerenciamento | Tático e Operacional |
+- possibilita definir papéis e responsabilidades;
+- permite medir e tomar ações para resolver situações identificadas;
+- visa garantir que as políticas e estratégias da organização estejam em conformidade, sejam seguidas e implementadas.
+
+#### Comparação
+
+| Conceito | Nível de Atuação | Foco |
+| :--- | :--- | :--- |
+| Governança | Estratégico | Dirigir e controlar a organização |
+| Gerenciamento | Tático e Operacional | Planejamento, execução e entrega |
+
+> [!atenção] Cai em prova
+> O termo governança tem aparecido bastante em provas da ITIL 4 e já é padrão no COBIT. É fundamental diferenciar taxativamente o gerenciamento da governança.
 
 ### Risco
+
+O risco trata do que ainda não aconteceu, mas pode acontecer e atrapalhar os objetivos.
 
 > [!definicao] Risco
 > É um evento incerto.
 > É um possível evento, uma condição incerta, que pode causar danos ou perdas ou dificultar o alcance dos objetivos.
 
-Por conta da cocriação de serviços, o cliente participa ativamente na redução dos riscos dentro da organização.
+#### Quem cuida do risco
 
-Os provedores de serviço devem gerenciar o risco para minimizar o impacto ao cliente. O cliente participa com ações para reduzir esses riscos nas organizações.
+A responsabilidade envolve os dois lados da relação:
 
-Ele contribui de diversas formas:
-- Participando ativamente da definição dos requisitos;
-- Participando dos efeitos dos serviços e do esclarecimento dos resultados. O cliente está trazendo à tona o que precisa e fazendo parte do esquema.
-- Comunicando os fatores críticos de sucesso e as restrições que se aplicam ao serviço.
+- **Provedores de serviço**: devem gerenciar o risco para minimizar o impacto ao cliente.
+- **Cliente**: por conta da cocriação de serviços, participa ativamente, com ações para reduzir os riscos nas organizações.
 
-`⏱ 09:00`
+#### Como o cliente contribui
 
-O cliente também deve comunicar os fatores críticos de sucesso e as restrições que se aplicam ao serviço, garantindo que o provedor tenha acesso aos recursos necessários do cliente durante todo o relacionamento de serviço. Isso é o mínimo!
+- Participa ativamente da definição dos requisitos.
+- Participa dos efeitos dos serviços e do esclarecimento dos resultados, trazendo à tona o que precisa e fazendo parte do processo.
+- Comunica os fatores críticos de sucesso e as restrições que se aplicam ao serviço.
+- Garante que o provedor tenha acesso aos recursos necessários do cliente durante todo o relacionamento de serviço. Isso é o mínimo.
 
-Não é eficaz que o cliente solicite diversos serviços ao provedor (seja ele interno ou externo) e, ao mesmo tempo, negue o acesso aos recursos necessários da sua organização. Como se esperaria que o serviço funcionasse? Isso não funcionará e seria um erro.
+> [!atenção] Pedir o serviço e negar o acesso
+> Não é eficaz que o cliente solicite diversos serviços ao provedor, seja ele interno ou externo, e ao mesmo tempo negue o acesso aos recursos necessários da sua organização. O serviço não funcionará, e agir assim seria um erro.
 
 ### Diferenciando Conceitos Chave no ITIL 4
+
+Os termos desta seção descrevem momentos diferentes de uma mesma história: o que pode dar errado, o que deu errado e por quê.
 
 > [!atenção] Não confunda termos chave
 > Muitas pessoas confundem **risco**, **erro**, **falha**, **incidente** e **problema**. É crucial não cometer esse erro, especialmente para quem faz provas de concursos públicos e trabalha com ITIL 4.
 
-Um **erro** é uma falha ou vulnerabilidade que pode causar incidentes.
+| Termo | O que é |
+| :--- | :--- |
+| **Risco** | A possibilidade incerta de um incidente acontecer |
+| **Erro** | Uma falha ou vulnerabilidade que pode causar incidentes |
+| **Falha** | A perda de habilidade de operar de acordo com a especificação ou de entregar o resultado necessário |
+| **Incidente** | A interrupção não planejada ou a redução na qualidade de um serviço |
+| **Problema** | A causa real ou potencial de um ou mais incidentes |
 
-A **falha** é a perda de habilidade de operar de acordo com a especificação ou de entregar o resultado necessário. O erro pode ser a própria falha, mas também pode ser uma vulnerabilidade, fraqueza ou deficiência em um ativo de tecnologia da informação.
+#### Erro e falha
 
-Um **incidente** é a interrupção não planejada ou a redução na qualidade de um serviço. Muitas pessoas pensam que um incidente só acontece, por exemplo, quando a internet fica indisponível. Não! Se houve apenas a redução da velocidade da internet, isso já é um incidente.
+O erro pode ser a própria falha, mas também pode ser uma vulnerabilidade, fraqueza ou deficiência em um ativo de tecnologia da informação.
+
+#### Incidente
+
+Um incidente pode ser ocasionado por uma falha ou por um erro, e não exige que o serviço pare por completo.
+
+> [!exemplo] Internet lenta também é incidente
+> Muitas pessoas pensam que um incidente só acontece quando a internet fica indisponível. Não é assim: se houve apenas a redução da velocidade da internet, isso já é um incidente.
 
 A **gestão de incidentes** trata da forma como a organização ou o departamento provedor de um serviço atuará para recuperar o funcionamento normal desse serviço o mais rápido possível.
 
-Um incidente pode ser ocasionado por uma falha ou por um erro. A possibilidade incerta de um incidente acontecer é um **risco**.
+#### Problema
 
 > [!definicao] Problema
+> É pura e simplesmente a causa real ou potencial de um ou mais incidentes.
+
+> [!atenção] Insistência das bancas
 > A definição de problema é frequentemente confundida, e as bancas de concurso insistem nela.
->
-> O **problema** é pura e simplesmente a causa real ou potencial de um ou mais incidentes.
+
+Enquanto a gestão de incidentes recupera o serviço, a **gestão de problemas** lida com a causa.
 
 ### Exemplo Prático: A Luz do Estúdio
 
+Este exemplo mostra, em uma única situação, onde termina a gestão de incidentes e onde começa a gestão de problemas.
+
 > [!exemplo] A Luz do Estúdio
-> Estou no estúdio trabalhando, e a luz apagou. Isso foi um incidente. Poderia ter sido causado por um erro, mas não foi; houve uma ação: eu acionei o interruptor e apaguei. A gestão de incidentes lida com uma ação simples: acender a luz novamente.
+> **Primeira vez.** O professor está trabalhando no estúdio, e a luz apaga. Isso é um incidente. Poderia ter sido causado por um erro, mas não foi: houve uma ação, pois ele mesmo acionou o interruptor e apagou. A gestão de incidentes responde com uma ação simples: acender a luz novamente.
 >
-> A luz apagou de novo. Novamente, a gestão de incidentes entra em ação com uma medida simples: acender a luz.
+> **Segunda vez.** A luz apaga de novo. A gestão de incidentes entra em ação com a mesma medida simples: acender a luz.
 >
-> No entanto, se a luz continua apagando repetidamente, a gestão de problemas entra em cena. O problema pode ser, por exemplo, alguém que não sabe que há uma gravação no estúdio e continua desligando a luz.
+> **Repetidas vezes.** Se a luz continua apagando, a gestão de problemas entra em cena. O problema pode ser, por exemplo, alguém que não sabe que há uma gravação no estúdio e continua desligando a luz lá fora.
 
-`⏱ 13:00`
+A gestão de problemas busca entender por que a luz do estúdio está apagando o tempo todo, mesmo com pessoas gravando. Ao identificar a causa, ela comunica: "Não apague a luz, tem gente gravando aqui dentro."
 
-O problema pode ser alguém que não sabe que está tendo a gravação aqui no estúdio e que simplesmente está apagando a luz lá fora.
+```mermaid
+flowchart LR
+    A["A luz apaga"] --> B["Gestão de incidentes: acender a luz"]
+    B --> C{"Continua apagando?"}
+    C -->|"Sim"| D["Gestão de problemas: buscar a causa"]
+    D --> E["Comunicar: não apague a luz"]
+```
 
-A gestão de problemas vai lidar com a causa. Ela busca entender por que a luz do estúdio está apagando o tempo todo, mesmo com pessoas gravando.
+#### Do problema ao erro conhecido
 
-Ao identificar a causa, a gestão de problemas comunica: "Não apague a luz, tem gente gravando aqui dentro."
-
-Supondo que esse problema — o de alguém que não sabe sobre as gravações e apaga a luz — já tenha sido identificado diversas vezes, ele é documentado. A causa, o efeito e a solução são analisados.
+Suponha que esse problema, o de alguém que não sabe sobre as gravações e apaga a luz, já tenha sido identificado diversas vezes. Ele é então documentado, e são analisados a causa, o efeito e a solução.
 
 > [!definicao] Erro Conhecido
 > Um problema que já foi analisado, porém, ainda não foi resolvido.
 
-A **oferta de serviço** é a descrição de um ou mais serviços projetados para atender às necessidades de um grupo de consumidores, podendo incluir bens, acesso a recursos e ações de serviços. É o serviço que pode ser utilizado em uma organização.
+### Oferta de Serviço, Organizações e Provedores
+
+Estes conceitos mostram o que é oferecido e quem oferece.
+
+#### Oferta de serviço
+
+A **oferta de serviço** é a descrição de um ou mais serviços projetados para atender às necessidades de um grupo de consumidores. É o serviço que pode ser utilizado em uma organização, podendo incluir:
+
+- bens;
+- acesso a recursos;
+- ações de serviços.
+
+#### Organizações
 
 > [!definicao] Organizações
-> Uma pessoa ou um grupo de pessoas que têm suas próprias funções, com responsabilidades, autoridades e relacionamentos para atingir seus objetivos. Podem atuar como provedores de serviço ou clientes. As organizações têm seus próprios objetivos a serem alcançados.
+> Uma pessoa ou um grupo de pessoas que têm suas próprias funções, com responsabilidades, autoridades e relacionamentos para atingir seus objetivos.
+
+As organizações têm seus próprios objetivos a serem alcançados e podem atuar como provedores de serviço ou clientes.
+
+#### Provedor de serviço
 
 Dentro da tecnologia da informação, o **provedor de serviço** é o papel desempenhado por uma organização em um relacionamento de serviço para o fornecimento de serviços aos consumidores.
 
-Um mesmo provedor pode ser:
-- Um **provedor interno**: provê o serviço específico para outro departamento ou função dentro da própria organização.
-- Um **provedor externo**: quando há uma relação comercial com um provedor de outra organização. Se as organizações são diferentes, é um provedor externo; se é dentro da mesma organização, é um provedor interno.
+Um mesmo provedor pode ser interno ou externo:
+
+| Tipo | Relação com quem recebe o serviço | Organização |
+| :--- | :--- | :--- |
+| **Provedor interno** | Provê o serviço específico para outro departamento ou função | A mesma |
+| **Provedor externo** | Há uma relação comercial com um provedor de outra organização | Diferentes |
+
+### Tipos de Clientes
+
+A mesma lógica de interno e externo vale para o cliente, e o critério é a organização para a qual ele trabalha:
+
+- **Cliente interno**: trabalha para a mesma organização que o provedor de serviço.
+- **Cliente externo**: trabalha para uma organização que não seja a do provedor de serviço.
 
 ### Acordos de Nível de Serviço e Operacional
 
-O **Acordo de Nível de Serviço** (SLA) é um documento que lida com as expectativas de como o cliente externo deseja que o provedor externo preste o serviço. Ele pode compor um anexo de um contrato e detalha características como tempo de resposta e as obrigações do cliente externo para a prestação adequada do serviço.
+Os acordos registram como o serviço deve ser prestado. O tipo de documento depende de a relação ser externa ou interna.
+
+#### Acordo de Nível de Serviço (SLA)
+
+O **Acordo de Nível de Serviço** (SLA) é um documento que lida com as expectativas de como o cliente externo deseja que o provedor externo preste o serviço. Ele pode compor um anexo de um contrato e detalha características como:
+
+- o tempo de resposta;
+- as obrigações do cliente externo para a prestação adequada do serviço.
+
+#### Acordo de Nível Operacional (OLA)
 
 O **Acordo de Nível Operacional** (OLA) é um documento assinado entre um provedor de serviços interno e um cliente interno. É um acordo entre departamentos dentro da mesma organização, que estabelece como o serviço será prestado internamente.
+
+#### Comparação
 
 | Característica | Acordo de Nível de Serviço (SLA) | Acordo de Nível Operacional (OLA) |
 |---|---|---|
 | Partes Envolvidas | Provedor de serviço externo e cliente externo | Provedor de serviço interno e cliente interno (entre departamentos) |
 | Foco | Expectativas de prestação de serviço para o cliente externo | Como o serviço será prestado internamente |
 
-O **contrato** é um acordo legal, fundamentado entre duas entidades.
+#### Contrato
 
-`⏱ 17:20`
+> [!definicao] Contrato
+> Um acordo legal, fundamentado entre duas entidades para a prestação de um serviço.
 
-O contrato é um acordo legal, fundamentado entre duas entidades para a prestação de um serviço. Essa definição é importante e costuma cair em provas.
-
-### Tipos de Clientes
-
-Um **cliente interno** é aquele que trabalha para a mesma organização que o provedor de serviço.
-
-Um **cliente externo** é aquele que trabalha para uma organização que não seja a do provedor de serviço.
+> [!atenção] Cai em prova
+> A definição de **contrato** é importante e costuma cair em provas.
 
 ### Consumidor de Serviços e Seus Papéis
 
-Ao receber serviços, uma organização assume o papel de **consumidor de serviços**.
+Do outro lado do provedor está quem recebe o serviço: ao receber serviços, uma organização assume o papel de **consumidor de serviços**.
 
 > [!definicao] Consumidor de Serviços
 > Uma função genérica usada para simplificar a definição e descrição da estrutura dos relacionamentos de serviço.
 
-O consumidor de serviço pode assumir diferentes papéis, uma definição que frequentemente aparece em provas:
--   Cliente
--   Usuário
--   Patrocinador
-
-O **patrocinador** é a pessoa que autoriza o orçamento.
+Por ser uma função genérica, ela se desdobra em três papéis:
 
 > [!definicao] Cliente (Consumidor de Serviço)
 > A pessoa que define os requisitos de um serviço e assume a responsabilidade pelos resultados do consumo do serviço.
@@ -303,7 +388,21 @@ O **patrocinador** é a pessoa que autoriza o orçamento.
 > [!definicao] Usuário (Consumidor de Serviço)
 > A pessoa que usa o serviço para consumo do respectivo serviço.
 
-Paramos por aqui com as nossas definições iniciais. Em breve, continuaremos com mais conteúdo sobre ITIL 4, para que possam se sair bem na sua prova. Se já tiverem algumas questões selecionadas, que estejam trabalhando...
+> [!definicao] Patrocinador (Consumidor de Serviço)
+> A pessoa que autoriza o orçamento.
+
+Para rever rapidamente:
+
+| Papel | Verbo-chave |
+| :--- | :--- |
+| **Cliente** | Define os requisitos e responde pelos resultados |
+| **Usuário** | Usa o serviço |
+| **Patrocinador** | Autoriza o orçamento |
+
+> [!atenção] Cai em prova
+> Os diferentes papéis do consumidor de serviço aparecem com frequência em provas.
+
+Aqui se encerram as definições iniciais; o estudo da ITIL 4 continua com mais conteúdo em seguida.
 
 ## Relacionado
 

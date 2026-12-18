@@ -32,89 +32,157 @@ conceitos: [estruturas de repetição, loop infinito, condição de parada, laç
 
 ## Conteúdo
 
-`⏱ 00:00`
+### Estruturas de repetição
 
-Vamos falar das estruturas de repetição.
+Uma **estrutura de repetição** executa um determinado trecho de um programa mais de uma vez, a partir de certos parâmetros estabelecidos dentro dela. Ela serve para quando um pedaço do código precisa rodar várias vezes com parâmetros diferentes, por exemplo, com valores diferentes dentro das suas variáveis.
 
-Dado que eu preciso que um pedaço do meu código seja executado mais de uma vez, com diferentes parâmetros — por exemplo, diferentes valores dentro das suas variáveis —, eu preciso fazer uma repetição.
+> [!definicao] Laço
+> Controle de fluxo que repete um trecho do programa. **Laço**, **malha de repetição** e **`loop`** são sinônimos: palavras com o mesmo sentido.
 
-Nesse contexto, temos um laço, que é um controle de fluxo, uma malha de repetição, um `loop`. Esses são sinônimos, palavras com o mesmo sentido. Uma estrutura de repetição irá executar um determinado trecho de um programa a partir de certos parâmetros que estão estabelecidos dentro dessa estrutura.
+#### Funcionamento: a condição de parada
 
-#### Funcionamento e Vantagens das Estruturas de Repetição
+A **condição de parada** é o que encerra a repetição, e toda estrutura de repetição exige uma. Ela pode variar:
 
-Toda estrutura de repetição exige uma condição de parada. Caso contrário, nós entraríamos em um `loop` infinito.
+- **número de repetições pré-fixado:** a quantidade de voltas já está definida;
+- **condição a ser satisfeita:** o laço para quando ela se cumpre.
 
-A condição de parada pode variar:
+> [!atenção] Loop infinito
+> Sem uma condição de parada, o programa entra em um `loop` infinito.
 
-*   Pode ser a partir de um número de repetições pré-fixado.
-*   Pode ser por uma condição a ser satisfeita.
+#### Vantagens: por que não só copiar o código?
 
-Você pode estar pensando: "Não é só repetir meu código?". Não. Existem nuances relacionadas.
+Você pode estar pensando: "Não é só repetir meu código?". Não. Existem nuances relacionadas, e as vantagens da estrutura de repetição aparecem especialmente para quem está começando.
 
-Qual é a vantagem de utilizar uma estrutura de repetição, especialmente para quem está começando?
+1. **Redução de linhas:** imagine fazer algo várias vezes usando `Ctrl + C`, `Ctrl + V`, `Ctrl + C`, `Ctrl + V`... Se você quiser fazer alguma modificação, terá que modificar tudo.
+2. **Redução de erro e inconsistência:** com informação demais, o código fica muito poluído, a sua compreensão é prejudicada e você não consegue entendê-lo facilmente.
 
-1.  **Redução de linhas:** Imagine que você precisa fazer algo várias vezes e pensa em usar `Ctrl + C`, `Ctrl + V`, `Ctrl + C`, `Ctrl + V`... E se você quiser fazer alguma modificação? Você terá que modificar tudo.
-2.  **Redução de erro e inconsistência:** A sua compreensão será prejudicada porque você terá informação demais. Seu código ficará muito poluído e você não conseguirá entender facilmente.
+Ao utilizar essas estruturas, você garante, portanto, menos linhas, melhor compreensão e menos erros.
 
-Ao utilizar essas estruturas de repetição, você garante a redução de linhas, uma melhor compreensão e uma redução de erros.
+### Tipos de estruturas de repetição
 
-#### Tipos de Estruturas de Repetição
+Existe mais de uma estrutura de repetição. Alguns exemplos são:
 
-De fato, existe mais de uma. Alguns exemplos são:
+| Em português | Em inglês |
+| --- | --- |
+| `enquanto` | While |
+| `faça/enquanto` | Do-While |
+| `repita até` | Repeat-Until |
+| `para` | For |
+| `dê até faça` | Do-While/For-Do |
 
-*   `enquanto` (While)
-*   `faça/enquanto` (Do-While)
-*   `repita até` (Repeat-Until)
-*   `para` (For)
-*   `dê até faça` (Do-While/For-Do)
+Os exemplos a seguir, tirados do dia a dia, mostram como três delas funcionam: `enquanto`, `repita até` e `for`.
 
-#### Exemplos Práticos
+### `enquanto`: teste no início
 
-Para exemplificar, vamos usar exemplos do nosso dia a dia, bem tranquilos e fáceis de entender.
+O **`enquanto`** (While) faz o teste lógico antes de entrar no bloco. Ele serve para repetir uma instrução quando não se sabe quantas vezes ela será necessária.
 
-**Exemplo 1: O Cortador de Grama (Estrutura `Enquanto`)**
+> [!exemplo] Exemplo 1: o cortador de grama
+> Um trabalhador tem uma casa e precisa cortar o jardim. Enquanto houver grama, ele corta a grama.
+>
+> Haverá um número de repetições, mas ele não sabe quantas vezes terá que passar o cortador até que toda a grama seja efetivamente cortada.
+>
+> - **Instrução repetida:** "Enquanto a grama estiver alta, cortar a grama."
+> - **Condição de parada:** "A minha grama foi completamente cortada?" Se não, ele continua no `loop`: `enquanto grama alta, cortar grama`.
 
-Vamos supor um trabalhador que tem uma casa e precisa cortar o jardim. Ele vai fazer o seguinte:
+```mermaid
+flowchart LR
+    A["Início"] --> B{"A grama foi completamente cortada?"}
+    B -->|"Não"| C["Cortar grama"]
+    C --> D["Atualizar grama"]
+    D --> B
+    B -->|"Sim"| E["Sair do loop"]
+```
 
-Ele tem um teste lógico no início. Enquanto houver grama, ele corta a grama.
+#### Como seria em código
 
-Ele terá um número de repetições, mas não sabe quantas vezes terá que passar o cortador para que toda a grama seja efetivamente cortada.
+1. A variável `grama` começa como `false`.
+2. O laço testa `enquanto grama == false`.
+3. A cada volta, executa a instrução de cortar grama e atualiza `grama`.
+4. Quando se percebe, dentro do `loop`, que a grama foi totalmente cortada, `grama` é atualizada para `true`. Essa atualização aciona a condição de parada, e o programa sai do `loop` do `enquanto`.
 
-A instrução que será repetida é: "Enquanto a grama estiver alta, cortar a grama."
+```text
+grama = false
+enquanto grama == false, faça
+    cortar grama
+    atualiza grama
+```
 
-A condição de parada é analisando a grama: "A minha grama foi completamente cortada?"
+> [!atenção] Comparação, não atribuição
+> Em `grama == false`, estamos fazendo uma comparação, não uma atribuição.
 
-1.  Se não, ele continua no `loop`: `enquanto grama alta, cortar grama`.
-2.  Como seria isso em código? A variável `grama` começa como `false`.
-3.  `enquanto grama == false` (ou seja, estamos fazendo uma comparação, não uma atribuição):
-    *   Faça a instrução de cortar grama.
-    *   Atualiza `grama`.
-4.  Quando eu perceber nesse meu `loop` que a grama foi totalmente cortada, eu vou atualizar a variável `grama` para `true`. A partir dessa atualização, vai acionar a minha condição de parada e eu saio do meu `loop` do `enquanto`.
+### `repita até`: teste no final
 
-**Exemplo 2: Leitura de um Livro (Comparação de Teste Lógico)**
+O **`repita até`** (Repeat-Until) faz o teste lógico ao final do bloco. Ele serve para quando se sabe que a instrução será executada ao menos uma vez.
 
-Agora vamos supor uma estrutura de repetição para leitura de um livro. Eu estou procurando determinado artigo dentro de uma revista ou de um livro e preciso estar virando as páginas.
+> [!exemplo] Exemplo 2: leitura de um livro
+> Você procura determinado artigo dentro de uma revista ou de um livro e precisa ir virando as páginas. A ordem é: repita até encontrar o artigo.
+>
+> 1. Procura o artigo.
+> 2. Vira a página.
+> 3. Analisa o conteúdo.
+> 4. Encontrou o artigo? Não. Continua.
+>
+> O número de repetições para este caso também é indefinido.
 
-*   **Se o teste lógico é no final:** Usamos `repita até`.
-*   **Se o teste lógico é no início:** Usamos `enquanto`.
+```mermaid
+flowchart LR
+    A["Procurar o artigo"] --> B["Virar a página"]
+    B --> C["Analisar o conteúdo"]
+    C --> D{"Encontrou o artigo?"}
+    D -->|"Não"| A
+    D -->|"Sim"| E["Sair do loop"]
+```
 
-Lembre-se:
+A diferença entre as duas estruturas está, portanto, na posição do teste:
 
-`enquanto grama == false, faça` (O teste é feito antes de entrar no bloco).
+- **teste lógico no início:** usamos `enquanto`, como em `enquanto grama == false, faça`;
+- **teste lógico no final:** usamos `repita até`.
 
-`⏱ 05:00`
+### `for`: número de repetições definido
 
-O `repita` (repeat): o meu teste lógico ocorre ao final. Eu sei que vou executar essa instrução ao menos uma vez. Por exemplo: Repita até encontrar o artigo. Procura o artigo, vira a página, analisa o conteúdo. Encontrou o artigo? Não. Continua. O número de repetições para este caso também é indefinido.
+O **`for`** (`para`), o "`for` de D até", faz o teste no início e tem um número de repetições bem definido, ao contrário dos outros dois. Ele serve para quando se sabe de onde a repetição parte e até onde vai, por exemplo, do 1 até um determinado valor.
 
-Temos também o `for`. O `for` de D até. O teste é no início e o número de repetições é bem definido, ao contrário dos outros dois. Sei que vou, por exemplo, do 1 até um determinado valor, e esse `range` vai determinar o número de repetições dentro do meu loop. Vai determinar quantas vezes a minha instrução vai se repetir.
+Esse intervalo, o **`range`**, determina o número de repetições dentro do loop, ou seja, quantas vezes a instrução vai se repetir.
 
-Exemplo: `somatório` é igual a zero. Para início de 1 até 10, eu tenho: `somatório` é igual a `somatório` mais `início`, e escrevo a `somatório`. Esses dois trechos de código são as instruções que vão ser repetidas a cada loop, a cada volta que o `for` der.
+> [!exemplo] Somatório de 1 até 10
+> O `somatório` começa em zero. Para `início` de 1 até 10, `somatório` é igual a `somatório` mais `início`, e escreve-se o `somatório`.
 
-É possível mesclar as estruturas, utilizar uma dentro da outra? Certamente. Posso utilizar o seguinte: Um `while` (enquanto condição) pode utilizar uma estrutura condicional dentro de uma estrutura de repetição, ou vice-versa. Enquanto uma determinada condição ocorrer, vou executar o que está dentro. Nesse caso, temos uma estrutura condicional de `se` condição 2, executa as instruções, `fim C`. E uma vez que a condição principal do `while` tenha sido satisfeita, encerro o meu loop.
+```text
+somatório = 0
+para início de 1 até 10
+    somatório = somatório + início
+    escreva somatório
+```
 
-### Próximo Assunto: Vetores e Matrizes
+Os dois trechos dentro do `para` são as instruções repetidas a cada loop, isto é, a cada volta que o `for` der.
 
-Agora, o nosso próximo assunto é sobre vetores e matrizes. Já falamos sobre as estruturas de repetição que existem, as estruturas de repetição, as de condição também, e dá para já ter uma noção do que e quando utilizar cada uma. O próximo assunto é vetores e matrizes.
+### Comparação entre as três estruturas
+
+| Estrutura | Posição do teste | Número de repetições | Exemplo |
+| --- | --- | --- | --- |
+| `enquanto` (While) | Início | Indefinido | Cortar a grama |
+| `repita até` (Repeat-Until) | Final (executa ao menos uma vez) | Indefinido | Procurar um artigo |
+| `para` (For) | Início | Bem definido | Somatório de 1 até 10 |
+
+### Estruturas combinadas
+
+É possível mesclar as estruturas, utilizando uma dentro da outra. Pode-se colocar uma estrutura condicional dentro de uma estrutura de repetição, ou vice-versa.
+
+> [!exemplo] Um `se` dentro de um `while`
+> Enquanto uma determinada condição ocorrer, executa-se o que está dentro do laço. Nesse caso, há dentro dele uma estrutura condicional: `se` condição 2, executa as instruções, `fim C`.
+
+```text
+enquanto condição
+    se condição 2
+        executa as instruções
+    fim C
+```
+
+Uma vez que a condição principal do `while` tenha sido satisfeita, o loop é encerrado.
+
+### Próximo assunto: vetores e matrizes
+
+Com as estruturas de repetição e as de condição já vistas, dá para ter uma noção do que utilizar e de quando utilizar cada uma. O próximo assunto é **vetores e matrizes**.
 
 ## Relacionado
 

@@ -1,23 +1,42 @@
+## O propósito do Diagrama de Componentes
 
-### O verdadeiro propósito do Diagrama de Componentes
+O **Diagrama de Componentes** mostra como um sistema se divide em módulos de software e como esses módulos conversam entre si.
 
-O Diagrama de Componentes da UML é um diagrama estrutural focado em mostrar como os sistema é subdividido em **módulos de software substituíveis e reutilizáveis** e como eles se comunicam através de **interfaces.**
+> [!definicao] Diagrama de Componentes
+> Diagrama **estrutural** da UML focado em mostrar como o sistema é subdividido em **módulos de software substituíveis e reutilizáveis** e como eles se comunicam através de **interfaces**.
 
-Ele encapsula a complexidade interna. Em vez de olhar para dados brutos, ele olha para blocos de código ou serviços.
+Ele encapsula a complexidade interna: em vez de olhar para dados brutos, olha para blocos de código ou serviços.
 
-- **O que ele representa**: Biblioteca (DDL,JARs), APIs, micro serviços, pacotes de software, ou módulo funcionais independentes.
-- **Conceito Chave**: Interfaces Fornecidas (o que o componente oferece) e interfaces Requiridas( o que o componente precisa de terceiros para funcionar).
+### O que ele representa
 
-Imagine um sistema onde uma API backend em FastAPI atua como um componente independente que fornece serviços de dados para um componente frontend construído em React, comunicando-se via REST.
+Um componente pode ser:
 
-### Como os dados persistentes são realmente representados?
+- uma biblioteca (DDL, JARs);
+- uma API;
+- um microsserviço;
+- um pacote de software;
+- um módulo funcional independente.
 
-Se o objetivo do projeto é documentar dados persistentes, tabelas de bando de dados (como no PostregreSQL) e seu relacionamento (chave primária e estrangeira), a abordagem correta é:
+### Conceito-chave: as interfaces
 
-- **Padrão do mercado(Fora da UML)**: Ultiliza-se a Modelagem de Dados Tradicional especificamente o **Diagrama Entidade-Relacionamento(DER)**.
-- **Dentro da UML**: Utiliza-se o **Diagrama de Classes**. Para representar um modelo físico de banco de dados, o diagrama de classes é adaptado usando perfis e estereótipos específicos(ex: marcando um classe com `<<table>>` e seus atributos com `<<column>>`,`<<PL>>`,`<<FK>>`)
+Se os componentes escondem o que têm por dentro, é pelas interfaces que eles se comunicam. Elas são de dois tipos:
 
-#### Componentes
+| Tipo de interface | O que expressa |
+| --- | --- |
+| **Interface Fornecida** | O que o componente oferece |
+| **Interface Requerida** | O que o componente precisa de terceiros para funcionar |
+
+> [!exemplo] Backend e frontend como componentes
+> Imagine um sistema em que uma API backend em FastAPI atua como um componente independente. Ela **fornece** serviços de dados para um componente frontend construído em React, e os dois se comunicam via REST.
+
+### O exemplo em diagrama
+
+O diagrama abaixo mostra três componentes ligados por duas interfaces. Para fazer a leitura:
+
+- **retângulos** são componentes;
+- **círculos** são interfaces;
+- **linha contínua** liga o provedor à interface que ele fornece;
+- **linha pontilhada** parte do consumidor e aponta para a interface que ele requer.
 
 ```mermaid
 flowchart LR
@@ -46,5 +65,51 @@ flowchart LR
     class RestAPI,SQLConn intStyle;
 ```
 
+Cada interface une quem fornece a quem requer:
 
+| Interface | Quem fornece | Quem requer |
+| --- | --- | --- |
+| API REST (JSON) | Gestor de Orçamento (FastAPI) | Frontend UI (React) |
+| Conexão JDBC/SQL | Motor de Banco de Dados | Gestor de Orçamento (FastAPI) |
 
+Repare que o Gestor de Orçamento cumpre os dois papéis: fornece a API REST ao frontend e requer a conexão SQL do banco.
+
+## Como os dados persistentes são realmente representados
+
+A **modelagem de dados** documenta os dados persistentes: as tabelas do banco de dados (como no PostgreSQL) e seus relacionamentos (chave primária e chave estrangeira).
+
+> [!atenção] Não é papel do Diagrama de Componentes
+> O Diagrama de Componentes olha para blocos de código ou serviços, não para dados brutos. Se o objetivo do projeto é documentar tabelas e relacionamentos, a abordagem correta é uma das duas a seguir.
+
+| Abordagem | O que se utiliza |
+| --- | --- |
+| **Padrão do mercado** (fora da UML) | Modelagem de Dados Tradicional, especificamente o **Diagrama Entidade-Relacionamento (DER)** |
+| **Dentro da UML** | **Diagrama de Classes**, adaptado para o modelo físico do banco |
+
+### O Diagrama de Classes adaptado
+
+Para representar um modelo físico de banco de dados, o Diagrama de Classes é adaptado com **perfis e estereótipos específicos**, que marcam o papel de cada elemento.
+
+> [!exemplo] Estereótipos em uma classe
+> - A classe é marcada com `<<table>>`.
+> - Seus atributos são marcados com `<<column>>`, `<<PL>>` e `<<FK>>`.
+
+### Qual diagrama escolher
+
+A escolha depende do que se quer documentar:
+
+```mermaid
+flowchart LR
+    A["O que documentar?"]
+    B["Módulos e interfaces"]
+    C["Dados persistentes"]
+    D["Diagrama de Componentes"]
+    E["DER (fora da UML)"]
+    F["Diagrama de Classes (dentro da UML)"]
+
+    A --> B
+    A --> C
+    B --> D
+    C --> E
+    C --> F
+```

@@ -33,13 +33,13 @@ conceitos: [Análise de Negócio, Gerenciamento de Catálogo de Serviço, Portf�
 
 ## Mapa da aula
 
-| ⏱ | Assunto | Prova |
-|---|---|---|
-| `00:00` | Práticas de gerenciamento de serviços ITIL 4 | ▪▪ |
-| `04:40` | Catálogo, design e nível de serviço | ▪▪ |
-| `09:20` | Disponibilidade, desempenho, capacidade e incidentes | ▪▪▪ |
-| `13:20` | Continuidade, incidentes, problemas e mudanças | ▪▪▪ |
-| `17:20` | Validação, configuração, ativos e técnico | ▪▪ |
+| Assunto | Prova |
+|---|---|
+| Práticas de gerenciamento de serviços ITIL 4 | ▪▪ |
+| Catálogo, design e nível de serviço | ▪▪ |
+| Disponibilidade, desempenho, capacidade e incidentes | ▪▪▪ |
+| Continuidade, incidentes, problemas e mudanças | ▪▪▪ |
+| Validação, configuração, ativos e técnico | ▪▪ |
 
 > [!nota] `▪▪▪` a aula disse que cai · `▪▪` dá para cobrar · `▪` contexto
 
@@ -105,94 +105,111 @@ O objetivo é o planejamento e gerenciamento do ciclo de vida completo de todos 
 
 ## Conteúdo
 
-`⏱ 00:00`
+### Visão geral das práticas de gerenciamento de serviços
 
-Olá, concurseiros de plantão! Quem vos fala é o professor Gabriel Pacheco. Vamos retornar ao nosso conteúdo e ver as práticas de gerenciamento de serviços.
+As **práticas de gerenciamento de serviços** da `ITIL V4` são o conjunto estudado nesta aula do professor Gabriel Pacheco, voltada para concursos. Elas dão sequência às práticas gerais de gerenciamento, vistas anteriormente.
 
-Fica muito mais fácil compreender que as coisas acontecem na sua organização em um nível estratégico negocial, depois no nível tático e gerencial, e por fim no nível operacional. Assim, você consegue entender claramente como essas práticas se encaixam.
+Para entender como as práticas se encaixam, pense na organização em três níveis, nesta ordem:
 
-Você precisa decorar as práticas de gerenciamento de serviços que temos na `ITIL V4`. Vou apresentar uma por uma, e depois expandiremos o estudo de cada uma delas para que fiquem bem assimiladas.
+```mermaid
+flowchart LR
+    A["Nível estratégico (negocial)"] --> B["Nível tático (gerencial)"] --> C["Nível operacional"]
+```
 
-As práticas são:
-- Análise de negócio
-- Gerenciamento de catálogo de serviços
-- Design de serviço
-- Gerenciamento de nível de serviço
-- Gerenciamento de disponibilidade
-- Gerenciamento de capacidade
-- Gerenciamento de continuidade de serviços
-- Monitoramento e gerenciamento de eventos
-- Central de serviços
-- Gerenciamento de incidentes
-- Gerenciamento de requisição de serviço
-- Gerenciamento de problemas
-- Gerenciamento de liberação
-- Habilitação de mudança
-- Validação e teste de serviço
-- Gerenciamento de configuração de serviço
-- Gerenciamento de ativos de serviço
+#### Lista para decorar
 
-> [!atenção]
-> Adoram misturar Gerenciamento de Disponibilidade e Gerenciamento de Capacidade, principalmente na `ITIL V3`. Tome nota disso!
+É preciso memorizar as práticas abaixo. Cada uma é detalhada em seguida.
 
-> [!atenção]
-> Adoram misturar Gerenciamento de Incidentes e Gerenciamento de Problemas. Principalmente esses dois.
+1. Análise de negócio
+2. Gerenciamento de catálogo de serviços
+3. Design de serviço
+4. Gerenciamento de nível de serviço
+5. Gerenciamento de disponibilidade
+6. Gerenciamento de capacidade
+7. Gerenciamento de continuidade de serviços
+8. Monitoramento e gerenciamento de eventos
+9. Central de serviços
+10. Gerenciamento de incidentes
+11. Gerenciamento de requisição de serviço
+12. Gerenciamento de problemas
+13. Gerenciamento de liberação
+14. Habilitação de mudança
+15. Validação e teste de serviço
+16. Gerenciamento de configuração de serviço
+17. Gerenciamento de ativos de serviço
 
-> [!atenção]
-> A prática de Habilitação de Mudança já foi bem cobrada em provas.
+> [!atenção] O que as provas adoram explorar
+> - Misturar **Gerenciamento de Disponibilidade** e **Gerenciamento de Capacidade**, principalmente na `ITIL V3`.
+> - Misturar **Gerenciamento de Incidentes** e **Gerenciamento de Problemas**. Principalmente esses dois.
+> - Cobrar **Habilitação de Mudança**, prática que já foi bem cobrada em provas.
 
-Agora, vamos detalhar cada uma, assim como fizemos previamente com as práticas gerais de gerenciamento de serviços.
+### Análise de negócio
 
-### Análise de Negócio
+A análise de negócio serve para entender qual é o problema do negócio e recomendar como resolvê-lo.
 
 > [!definicao] Análise de Negócio
-> Tem como objetivo a prática analítica de um negócio ou de algum de seus elementos que define suas necessidades e recomenda soluções para atendê-las e/ou para resolver o problema de um negócio e criar valor para as partes interessadas.
->
-> Basicamente, você está aplicando ferramentas de análise para entender qual é o problema do seu negócio e, com a entrega daquele serviço, conseguir agregar valor ao seu cliente.
+> Prática analítica de um negócio, ou de algum de seus elementos, que define suas necessidades e recomenda soluções para atendê-las e/ou para resolver o problema de um negócio e criar valor para as partes interessadas.
 
-### Gerenciamento de Catálogo de Serviço
+Na prática, você aplica ferramentas de análise para entender o problema do negócio e, com a entrega do serviço, consegue agregar valor ao cliente.
+
+### Gerenciamento de catálogo de serviço
+
+Esta prática mantém um lugar único e confiável onde se consultam os serviços oferecidos.
 
 > [!definicao] Gerenciamento de Catálogo de Serviço
-> Além de propiciar uma única fonte de informação consistente sobre todos os serviços e as ofertas de serviços, garante que ele esteja disponível para o público-alvo pertinente.
+> Propicia uma única fonte de informação consistente sobre todos os serviços e as ofertas de serviços, e garante que ela esteja disponível para o público-alvo pertinente.
 
-Aqui temos uma relação muito forte entre o **Gerenciamento de Catálogo de Serviços** e o **Gerenciamento de Portfólio de Serviços**.
+#### Catálogo e portfólio
+
+O gerenciamento de catálogo de serviços tem uma relação muito forte com o **Gerenciamento de Portfólio de Serviços**. O portfólio é o todo, e o catálogo é uma parte dele.
 
 > [!exemplo] A analogia do funil de serviços
-> Imagine um tonel que está filtrando os serviços. Todo esse tonel representa o seu **Portfólio de Serviços** na organização.
+> Imagine um tonel que filtra os serviços. O tonel inteiro representa o **Portfólio de Serviços** da organização.
 >
-> Dentro desse portfólio, você tem um funil. Os serviços que estão sendo desenvolvidos, ainda na visão do seu portfólio, podem passar por esse funil.
+> Dentro dele há um funil. Os serviços em desenvolvimento, ainda na visão do portfólio, podem passar por esse funil.
 >
-> Em um certo momento, quando eles passam por esse funil, estarão disponíveis para que um cliente ou uma organização consiga utilizá-los.
+> Quando passam, ficam disponíveis para que um cliente ou uma organização consiga utilizá-los.
 >
-> O que você tem no seu portfólio de serviços, que está acima do funil, é chamado de **Pipeline de Serviços**.
+> O que está no portfólio, acima do funil, é chamado de **Pipeline de Serviços**.
 
-`⏱ 04:40`
+Alguns serviços podem ainda ser retirados do catálogo e colocados em "outro balde": são os que você não utiliza mais, mas cuja utilização pode retomar em algum momento. Eles também compõem o portfólio.
 
-Pipeline de serviços. O que está no seu catálogo de serviços é o que você tem no seu portfólio de serviços.
+```mermaid
+flowchart LR
+    A["Pipeline de serviços"] -->|"passa pelo funil"| B["Catálogo de serviços"]
+    B -->|"deixa de ser utilizado"| C["Serviços descontinuados"]
+    C -.->|"pode ser retomado"| B
+```
 
-O **catálogo de serviços** é definido como a especificação de todos os serviços que estão efetivamente disponíveis para a utilização de uma organização do seu cliente.
+As três partes do portfólio ficam assim:
 
-Algumas coisas podem ser retiradas desse catálogo de serviço e colocadas em um outro balde, que são serviços que você não utiliza mais, mas que você em algum momento pode retomar a utilização. Isso também compõe o teu portfólio de serviços e é chamado de **serviços descontinuados** ou **serviços aposentados**.
+| Parte do portfólio | O que contém |
+| :--- | :--- |
+| **Pipeline de serviços** | Serviços em desenvolvimento, acima do funil |
+| **Catálogo de serviços** | Especificação de todos os serviços efetivamente disponíveis para a utilização de uma organização do seu cliente |
+| **Serviços descontinuados** ou **serviços aposentados** | Serviços que não são mais utilizados, mas que podem ser retomados |
 
-#### Serviços Descontinuados
-Eles servem para que, se você tiver um outro serviço que esteja centralizado e trabalhado com aquela mesma característica, você possa buscar ele lá no seu serviço descontinuado.
+#### Para que servem os serviços descontinuados
 
-### Design de Serviço
-Seguindo para a nossa aula, você tem o seu **design de serviço**. A palavra *design* deve ser interpretada como projeto.
+Eles funcionam como uma reserva. Se houver outro serviço centralizado e trabalhado com aquela mesma característica, você pode buscá-lo entre os descontinuados.
+
+### Design de serviço
+
+O design de serviço cuida de projetar o que será entregue. A palavra *design* deve ser interpretada como **projeto**.
 
 > [!definicao] Design de Serviço
-> Tem como objetivo projetar produtos e serviços que sejam adequados ao propósito e ao uso e possam ser fornecidos pela organização e seu ecossistema.
+> Tem como objetivo projetar produtos e serviços que sejam adequados ao propósito e ao uso e que possam ser fornecidos pela organização e seu ecossistema.
 
-### Gerenciamento de Nível de Serviço
-O **Gerenciamento de nível de serviço** tem como objetivo definir metas claras e baseadas no negócio para o desempenho dos serviços, permitindo que a entrega de um serviço seja devidamente avaliada, monitorada e gerenciada com relação a essas metas.
+### Gerenciamento de nível de serviço
 
-É importante lembrar de alguns termos do gerenciamento de serviço:
+Esta prática estabelece as metas pelas quais um serviço será avaliado.
 
-*   Acordo de nível de serviço
-*   Acordo de nível operacional
-*   Contrato
+> [!definicao] Gerenciamento de Nível de Serviço
+> Tem como objetivo definir metas claras e baseadas no negócio para o desempenho dos serviços, permitindo que a entrega de um serviço seja devidamente avaliada, monitorada e gerenciada com relação a essas metas.
 
-Estes termos possuem características fundamentais:
+#### Acordos e contrato
+
+Três termos acompanham esta prática: **acordo de nível de serviço**, **acordo de nível operacional** e **contrato**. Suas características fundamentais são:
 
 | Característica | Acordo de Nível de Serviço (SLA) | Acordo de Nível Operacional | Contrato |
 | :--- | :--- | :--- | :--- |
@@ -200,165 +217,214 @@ Estes termos possuem características fundamentais:
 | **Composição** | Pode compor o contrato | Não se aplica | Pode incorporar o SLA |
 | **Características legais** | Não tem características legais | Não se aplica | Possui características legais |
 
-### Práticas de Gerenciamento de Serviços
-Nós teremos o **Gerenciamento de disponibilidade**.
+### Disponibilidade versus desempenho e capacidade
+
+Estas duas práticas são estudadas juntas porque as provas gostam de misturá-las. Uma trata de o serviço **estar disponível**; a outra, de o serviço **dar conta da demanda**.
 
 > [!definicao] Gerenciamento de Disponibilidade
 > Tem como objetivo garantir que os serviços entreguem os níveis de disponibilidade acordados para atender às necessidades de clientes ou usuários.
 
-Por exemplo, se você precisa que o serviço esteja disponível em 99,9% do tempo, isso é gerenciamento de disponibilidade.
+> [!definicao] Gerenciamento de Desempenho e Capacidade
+> Tem como objetivo garantir que os serviços alcancem os níveis de desempenho acordados e previstos, atendendo à demanda atual e futura de maneira eficaz em custo.
 
-#### Diferença entre Gerenciamento de Disponibilidade e Gerenciamento de Desempenho e Capacidade
+#### Comparação
 
-> [!atenção] Não confundam nunca Gerenciamento de Disponibilidade com Gerenciamento de Desempenho e Capacidade.
-
-O **Gerenciamento de desempenho e capacidade** tem como objetivo garantir que os serviços alcancem os níveis de desempenho acordados e previstos, atendendo à demanda atual e futura de maneira eficaz em custo.
-
-Para nunca mais errar questões de prova, é fundamental fazer uma comparação entre os dois gerenciamentos:
-
-| Gerenciamento | Objetivo Principal | Exemplo Prático |
+| Gerenciamento | Objetivo principal | Exemplo prático |
 | :--- | :--- | :--- |
-| **Gerenciamento de Disponibilidade** | Garantir que o serviço entregue os níveis de disponibilidade acordados. | Quero que o serviço de telefonia da minha organização esteja disponível 99,9% do tempo necessário. |
-| **Gerenciamento de Desempenho e Capacidade** | Garantir que os serviços alcancem os níveis de desempenho acordados e previstos, atendendo à demanda atual e futura de maneira eficaz em custo. | (Não foi fornecido um exemplo específico, mas o foco é a capacidade de atender a demanda.) |
+| **Disponibilidade** | Garantir que o serviço entregue os níveis de disponibilidade acordados | O serviço de telefonia da organização deve estar disponível 99,9% do tempo necessário |
+| **Desempenho e Capacidade** | Garantir que os serviços alcancem os níveis de desempenho acordados e previstos, atendendo à demanda atual e futura de maneira eficaz em custo | O serviço de conexão à internet deve suportar até mil conexões simultâneas, com comunicação de dados de 500 megabits por segundo |
 
-`⏱ 09:20`
+> [!exemplo] O mesmo serviço visto pelos dois ângulos
+> A conectividade à internet ilustra bem a diferença:
+>
+> - **Disponibilidade:** o serviço de conectividade precisa estar disponível.
+> - **Desempenho e capacidade:** a conexão precisa suportar até mil conexões simultâneas a 500 megabits por segundo.
+>
+> Um avalia a disponibilidade; o outro avalia a capacidade.
 
-Para o gerenciamento da disponibilidade, eu quero que o serviço de telefonia da minha organização esteja disponível 99,9% do tempo necessário. Um exemplo é o serviço de conectividade à internet; isso também é um serviço de disponibilidade.
+> [!atenção] Nunca confunda os dois
+> As provas gostam de misturar disponibilidade com desempenho e capacidade. Você não pode errar esse tipo de questão.
 
-Para **desempenho e capacidade**, eu quero que o meu serviço de conexão à internet suporte até mil conexões simultâneas com comunicação de dados de 500 megabits por segundo. A diferença é que um é avaliação da capacidade e outro é disponibilidade.
+#### Desempenho e capacidade versus incidentes
 
-> [!atenção]
-> Nas provas, eles gostam de misturar disponibilidade com desempenho e capacidade. Você não pode errar esse tipo de questão.
+Algumas questões usam como "cheque-mate" de conteúdo a relação entre desempenho e capacidade e incidentes. O caso a seguir mostra como raciocinar.
 
-Outra característica interessante, que aparece em algumas questões como um `cheque-mate` de conteúdo, é a relação entre desempenho e capacidade e incidentes.
+> [!exemplo] Inscrições de um concurso público
+> **Situação:** um administrador de sistema operacional ou de rede trabalha nas inscrições de um concurso público específico, por exemplo, o da Receita Federal do Brasil. Ele não conversou adequadamente com a área de negócio para saber quantos usuários simultâneos haveria.
+>
+> **Consequência:** a conexão caiu, e o servidor onde as pessoas faziam suas inscrições parou de funcionar.
+>
+> **Pergunta:** o problema é de gerenciamento de incidentes ou de desempenho e capacidade?
+>
+> **Resposta:** é um problema de **desempenho e capacidade**.
+>
+> **Motivo:** o administrador não avaliou previamente com o cliente o quanto era preciso atender inicialmente. Mais do que isso, também não avaliou o futuro, com uma projeção do que seria necessário atender naquele serviço.
 
-### Desempenho e Capacidade vs. Gerenciamento de Incidentes
+Essas variáveis, a demanda inicial e a projeção futura, são frequentemente abordadas em questões de prova.
 
-> [!exemplo] Problema de Desempenho e Capacidade em Concurso Público
-> Um administrador de sistema operacional ou administrador de rede está diante de um problema. Ele não conversou adequadamente com a área de negócio para saber quantos usuários teriam simultaneamente nas inscrições de um concurso público específico que ele está trabalhando, por exemplo, o concurso público da Receita Federal do Brasil.
-> >
-> Por conta desse problema, a conexão caiu e o servidor onde as pessoas estavam fazendo suas inscrições parou de funcionar.
-> >
-> **Nesse momento, eu tenho um problema de gerenciamento de incidentes ou de desempenho e capacidade?**
-> >
-> É um problema de desempenho e capacidade.
-> >
-> **Motivo:** O administrador não avaliou previamente com o cliente o quanto era preciso atender inicialmente daquele serviço. E mais do que isso, ele também não avaliou para o futuro, fazendo uma projeção do que seria necessário atender naquele serviço.
+### Gerenciamento de continuidade de serviço
 
-Essas variáveis são frequentemente abordadas em questões de prova.
+Esta prática prepara o serviço para situações de desastre.
 
-### Outros Gerenciamentos
+> [!definicao] Gerenciamento de Continuidade de Serviço
+> Tem como objetivo garantir que os níveis de disponibilidade e de desempenho do serviço sejam suficientes em caso de desastre.
 
-**Gerenciamento de Continuidade de Serviço** tem como objetivo garantir que os níveis de disponibilidade e de desempenho do serviço sejam suficientes em caso de desastre.
+### Monitoração e gerenciamento de eventos
 
-**Monitoração e gerenciamento de eventos** tem como objetivo a observação sistemática de serviços e componentes de serviço, e o registro e relato de determinadas mudanças de estado identificadas como eventos.
+Esta prática observa os serviços e registra o que muda neles.
 
-**Central de serviço** tem como objetivo capturar a demanda: demanda de resolução de incidentes e requisições de serviço.
+> [!definicao] Monitoração e Gerenciamento de Eventos
+> Tem como objetivo a observação sistemática de serviços e componentes de serviço, e o registro e relato de determinadas mudanças de estado identificadas como **eventos**.
 
-**Gerenciamento de incidentes** tem como objetivo minimizar o impacto negativo de incidentes, restaurando a operação normal do serviço o mais rápido possível. O aspecto é tipo: a luz apagou, acende; a luz apagou, acende, sem se preocupar com a motivação pela qual a luz está sendo apagada. A preocupação é retornar o funcionamento do serviço o mais rápido possível ao nível normal.
+### Central de serviço
 
-### Requisições de Serviço vs. Incidentes
+A central de serviço é a prática que recebe as demandas.
 
-> [!atenção]
-> É muito comum a afirmação de que uma requisição de serviço obrigatoriamente sempre será um incidente. Isso não é verdade.
+> [!definicao] Central de Serviço
+> Tem como objetivo capturar a demanda de resolução de incidentes e de requisições de serviço.
 
-Um incidente pode gerar uma requisição de serviço? Sim, pode. Mas uma **requisição de serviço** pode ser simplesmente você ligando para a sua central de atendimento e pedindo informações sobre como mudar a sua senha, porque você não sabe como mudar.
+Os dois tipos de demanda que ela captura, incidentes e requisições, são os próximos assuntos.
 
-Isso é um incidente? Você está pedindo para informar como muda a senha. Isso foi um incidente? Você está com alguma incapacidade de uso de algum serviço? Você não está.
+### Gerenciamento de incidentes
 
-Então, a requisição de serviço tem como objetivo...
-
-`⏱ 13:20`
-
-a requisição de serviço tem como objetivo suportar a qualidade acordada de um serviço por meio do tratamento de todas as requisições de serviço pré-definidas e iniciadas pelos usuários de maneira eficaz e fácil de usar.
-
-> [!definicao] Requisição de Serviço
-> Uma solicitação proveniente de um usuário ou de um representante de um usuário ou de um representante autorizado do usuário que inicia uma ação de serviços conforme acordado, como parte normal da entrega do serviço.
-
-Ou seja, eu tenho ali a área de suporte que vai me apoiar a modificação da minha senha. Eu ligo e peço informações sobre como modificar a senha. Isso é uma requisição de serviço.
-
-### Gerenciamento de Serviços
-
-Além disso, há o gerenciamento de incidentes e o gerenciamento de problemas.
+O gerenciamento de incidentes existe para fazer o serviço voltar a funcionar, e rápido.
 
 > [!definicao] Gerenciamento de Incidentes
-> É o processo preocupado em retornar o funcionamento normal de um respectivo serviço o mais rápido possível.
+> Tem como objetivo minimizar o impacto negativo de incidentes, restaurando a operação normal do serviço o mais rápido possível.
+
+> [!exemplo] A luz que apaga
+> A luz apagou, acende. Apagou de novo, acende de novo. Não há preocupação com o motivo pelo qual a luz está se apagando: o que importa é retornar o serviço ao nível normal o mais rápido possível.
+
+### Gerenciamento de requisição de serviço
+
+Esta prática trata os pedidos dos usuários que fazem parte da rotina normal do serviço.
+
+> [!definicao] Gerenciamento de Requisição de Serviço
+> Tem como objetivo suportar a qualidade acordada de um serviço por meio do tratamento de todas as requisições de serviço pré-definidas e iniciadas pelos usuários, de maneira eficaz e fácil de usar.
+
+> [!definicao] Requisição de Serviço
+> Solicitação proveniente de um usuário, ou de um representante autorizado do usuário, que inicia uma ação de serviço conforme acordado, como parte normal da entrega do serviço.
+
+#### Requisição não é sinônimo de incidente
+
+> [!atenção] Afirmação falsa muito comum
+> É muito comum a afirmação de que uma requisição de serviço obrigatoriamente sempre será um incidente. **Isso não é verdade.**
+
+Um incidente pode gerar uma requisição de serviço? Sim, pode. Mas uma requisição também pode existir sem incidente algum.
+
+> [!exemplo] Como mudar a senha
+> Você não sabe mudar a sua senha, então liga para a central de atendimento e pede informações sobre como fazer isso. A área de suporte apoia você na modificação.
+>
+> **Isso é um incidente?** Pergunte-se: há alguma incapacidade de uso de algum serviço? Não há. Você apenas pediu uma informação.
+>
+> Portanto, é uma **requisição de serviço**.
+
+### Gerenciamento de problemas
+
+Enquanto o gerenciamento de incidentes restaura o serviço, o de problemas investiga por que ele falhou.
 
 > [!definicao] Gerenciamento de Problemas
-> É o processo preocupado em descobrir a causa, o que está causando aquele teu incidente ou diversos outros incidentes. Tem como objetivo reduzir a probabilidade e o impacto de incidentes por meio da identificação de suas causas reais e potenciais e do gerenciamento de soluções de contorno e erros conhecidos.
+> Tem como objetivo reduzir a probabilidade e o impacto de incidentes por meio da identificação de suas causas reais e potenciais e do gerenciamento de soluções de contorno e erros conhecidos.
+
+Ou seja, é o processo preocupado em descobrir a causa: o que está provocando aquele incidente ou diversos outros.
+
+#### Incidentes versus problemas
+
+É fundamental não confundir os dois conceitos:
+
+| Conceito | Foco principal | Objetivo |
+| :--- | :--- | :--- |
+| **Gerenciamento de Incidentes** | Restabelecer o serviço | Retornar o funcionamento normal o mais rápido possível |
+| **Gerenciamento de Problemas** | Encontrar a causa raiz | Reduzir a probabilidade e o impacto de incidentes, identificando causas reais e potenciais |
+
+### Gerenciamento de liberação
+
+Esta prática cuida de como um serviço já desenvolvido é colocado em produção.
 
 > [!definicao] Gerenciamento de Liberação
 > Tem como objetivo disponibilizar serviços e características novos e modificados para uso.
 
-É o gerenciamento de como você vai colocar um respectivo serviço que, ora, tenha sido desenvolvido em produção.
+### Habilitação de mudanças
 
-### Comparação de Conceitos
+A habilitação de mudanças garante que os serviços sejam modificados com risco avaliado e de forma autorizada.
 
-É fundamental não confundir os conceitos de gerenciamento de incidentes e gerenciamento de problemas.
+> [!definicao] Habilitação de Mudanças
+> Tem como objetivo maximizar o número de mudanças bem-sucedidas. Para isso, garante que os riscos sejam devidamente avaliados, autoriza o prosseguimento das mudanças e gerencia o calendário de mudanças.
 
-| Conceito | Foco Principal | Objetivo |
-| :--- | :--- | :--- |
-| **Gerenciamento de Incidentes** | Restabelecer o serviço. | Retornar o funcionamento normal o mais rápido possível. |
-| **Gerenciamento de Problemas** | Encontrar a causa raiz. | Reduzir a probabilidade e o impacto de incidentes identificando causas reais e potenciais. |
-
-### Habilitação de Mudanças
-
-O **Gerenciamento de Liberação** é o seu gerenciamento de colocar um serviço em produção.
-
-O **Gerenciamento de Mudanças Organizacionais** está relacionado ao negócio. É quando há uma parada rolando na organização, que estão mudando. O que eu tenho que saber é ter habilidades específicas para garantir que aquilo mude e fique perfeito.
+#### Não confunda com mudança organizacional
 
 > [!definicao] Gerenciamento de Mudanças Organizacionais
-> Está relacionado ao negócio. É quando há uma parada rolando na organização, que estão mudando.
+> Está relacionado ao negócio: ocorre quando a própria organização está mudando. Exige habilidades específicas para garantir que a mudança aconteça e fique perfeita.
 
-Por outro lado, o **Gerenciamento de Habilitação de Mudanças** tem como objetivo garantir que os riscos sejam devidamente avaliados, autoriza o prosseguimento das mudanças e gerencia o calendário de mudanças para maximizar o número de mudanças bem sucedidas.
+Três práticas de nomes ou efeitos próximos ficam, então, separadas assim:
 
-> [!atenção] Não confunda Gerenciamento de Mudanças Organizacionais com Habilitação de Mudanças.
->
-> *   **Mudança Organizacional:** É uma mudança negocial ou legislativa.
-> *   **Habilitação de Mudanças:** É a prática que garante que o serviço possa ser modificado, seja por uma necessidade negocial ou legislativa.
+| Prática | Do que trata |
+| :--- | :--- |
+| **Gerenciamento de Liberação** | Colocar um serviço em produção |
+| **Gerenciamento de Mudanças Organizacionais** | Mudança negocial ou legislativa, relacionada ao negócio |
+| **Habilitação de Mudanças** | Garantir que o serviço possa ser modificado, seja por uma necessidade negocial ou legislativa |
 
-### Tipos de Mudança
+> [!atenção] Organizacional ou habilitação?
+> Não confunda **Gerenciamento de Mudanças Organizacionais** com **Habilitação de Mudanças**. Na primeira, muda a organização; na segunda, modifica-se o serviço.
 
-Existem três tipos de mudança:
+#### Os três tipos de mudança
 
-1.  **Mudança Padrão:** É uma mudança de baixo risco, pré-aprovada, com procedimentos aceitos e documentados. O fato de ser padrão é que ela já está autorizada.
-2.  **Mudança Normal:** É uma mudança que segue o fluxo normal de registro, avaliação e aprovação para execução.
-3.  **Mudança Emergencial:** É uma mudança que pretende reparar um erro em um serviço de tecnologia da informação que está causando impacto negativo para o cliente e precisa ser corrigido rapidamente.
+As mudanças se classificam conforme o risco, o fluxo de aprovação e a urgência:
 
-`⏱ 17:20`
+| Tipo | Características |
+| :--- | :--- |
+| **Mudança padrão** | Baixo risco, pré-aprovada, com procedimentos aceitos e documentados. Ser padrão significa que ela já está autorizada |
+| **Mudança normal** | Segue o fluxo normal de registro, avaliação e aprovação para execução |
+| **Mudança emergencial** | Pretende reparar um erro em um serviço de tecnologia da informação que está causando impacto negativo para o cliente e precisa ser corrigido rapidamente |
 
-Esses são os três tipos de mudança que podemos ter.
+O fluxo da mudança normal é:
 
-### Validação e Teste de Serviço
+```mermaid
+flowchart LR
+    A["Registro"] --> B["Avaliação"] --> C["Aprovação"] --> D["Execução"]
+```
+
+### Validação e teste de serviço
+
+Esta prática confirma que o serviço está cumprindo o que deve fazer.
 
 > [!definicao] Validação e Teste de Serviço
 > Tem como objetivo garantir que produtos e serviços novos ou modificados atendam aos requisitos definidos.
 
-É um conceito bem intuitivo. Não precisamos de muitas explicações sobre o assunto, pois é bem direcionado. A prática consiste em validar e confirmar que o serviço está cumprindo o que deve fazer.
+O conceito é bem intuitivo e direcionado, e o próprio nome já o explica: validar e testar o serviço.
 
-### Gerenciamento de Configuração de Serviço
+### Gerenciamento de configuração de serviço
+
+Esta prática permite saber quais configurações estão em uso, principalmente nos produtos e recursos empregados para disponibilizar um serviço.
 
 > [!definicao] Gerenciamento de Configuração de Serviço
-> Tem como objetivo garantir que informações precisas e confiáveis sobre a configuração dos serviços e sobre os **itens de configuração** que suportam os serviços estejam disponíveis quando e onde necessários. Isso serve para sabermos quais configurações estão sendo utilizadas, principalmente nos produtos e recursos empregados para disponibilizar um serviço.
+> Tem como objetivo garantir que informações precisas e confiáveis sobre a configuração dos serviços, e sobre os **itens de configuração** que os suportam, estejam disponíveis quando e onde necessários.
 
-### Gerenciamento de Ativos de TI
+### Gerenciamento de ativos de TI
+
+Esta prática acompanha os ativos ao longo de toda a sua existência.
 
 > [!definicao] Gerenciamento de Ativos de TI
 > Tem como objetivo o planejamento e gerenciamento do ciclo de vida completo de todos os **ativos de serviços de tecnologia da informação**.
 
-### Práticas de Gerenciamento Técnico
+### Práticas de gerenciamento técnico
 
-Por fim, temos as práticas de gerenciamento técnico. A única que já vi cair em prova foi a segunda, mas isso não descarta a possibilidade das outras duas:
+As **práticas de gerenciamento técnico** fecham o conteúdo e são três:
 
--   **Gerenciamento de Implantação**: Tem como objetivo gerenciar a implantação de hardware, software, documentação, processos ou qualquer outro componente de serviço novo ou alterado em ambientes de produção.
--   **Gerenciamento de Infraestrutura e Plataforma**: Tem como objetivo supervisionar a infraestrutura e as plataformas usadas por uma organização. Permite a monitoração das soluções de tecnologia disponíveis, incluindo as de terceiros.
--   **Desenvolvimento e Gerenciamento de Software**: Tem como objetivo garantir que os aplicativos atendam às necessidades das partes interessadas em termos de funcionalidade, confiabilidade, capacidade de manutenção, conformidade e auditabilidade.
+| Prática | Objetivo |
+| :--- | :--- |
+| **Gerenciamento de Implantação** | Gerenciar a implantação de hardware, software, documentação, processos ou qualquer outro componente de serviço novo ou alterado em ambientes de produção |
+| **Gerenciamento de Infraestrutura e Plataforma** | Supervisionar a infraestrutura e as plataformas usadas por uma organização. Permite a monitoração das soluções de tecnologia disponíveis, incluindo as de terceiros |
+| **Desenvolvimento e Gerenciamento de Software** | Garantir que os aplicativos atendam às necessidades das partes interessadas em termos de funcionalidade, confiabilidade, capacidade de manutenção, conformidade e auditabilidade |
 
-### Considerações Finais
+> [!atenção] O que já caiu em prova
+> A única que o professor já viu cair em prova foi a segunda, **Gerenciamento de Infraestrutura e Plataforma**. Isso não descarta a possibilidade das outras duas.
 
-Espero que tenham acompanhado com bastante atenção as aulas de ITIL 4. É justamente isso que tem sido cobrado historicamente, desde as versões anteriores da ITIL, como ITIL v3 e ITIL v3 2011, que acompanho há muito tempo. Agora, o importante é sentar e resolver as questões.
+### Considerações finais
 
-Acompanhem nossos comentários para complementar o conhecimento e sanar possíveis falhas. Bons estudos a todos! Depois, tragam-nos o feedback e o depoimento sobre a importância deste curso para vocês. Muito obrigado, até o nosso próximo curso.
+O conteúdo destas aulas de ITIL 4 é justamente o que tem sido cobrado historicamente, desde versões anteriores como ITIL v3 e ITIL v3 2011, que o professor acompanha há muito tempo.
+
+O próximo passo é sentar e **resolver as questões**, acompanhando os comentários do professor para complementar o conhecimento e sanar possíveis falhas. Ao final, ele pede feedback e depoimento sobre a importância do curso, agradece e se despede até o próximo.
 
 ## Relacionado
 

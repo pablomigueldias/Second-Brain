@@ -33,69 +33,116 @@ conceitos: [problema, lógica formal, lógica na computação, lógica de progra
 
 ## Conteúdo
 
-`⏱ 00:00`
+A **lógica** aplicada à programação é um processo de pensamento ligado a três ideias que andam de mãos dadas: o pensamento computacional, os algoritmos e a resolução de problemas. Esta nota apresenta esse conceito e mostra como ele se aplica ao desenvolvimento. As próprias definições deixam clara a grande relação entre essas ideias.
 
-Muito bem. Vamos falar sobre a lógica no mundo da programação. Entenderemos como a lógica se aplica ao desenvolvimento.
+A aula se divide em duas partes:
 
-Perceberemos que a lógica anda de mãos dadas com o pensamento computacional e com a resolução de problemas. De fato, utilizamos muito a lógica para isso. Nas definições, veremos que há uma grande relação entre esses conceitos.
-
-O foco desta aula é apresentar o conceito de lógica aplicada à programação e mostrar que este é um processo de pensamento atrelado aos conceitos de algoritmos e resolução de problemas.
-
-A aula será dividida em duas partes:
 1. O que é lógica?
 2. Técnicas de lógica de programação.
 
-### O que é um Problema?
+### O que é um problema?
 
-A lógica surge para solucionar a resolução de algum problema.
+A lógica surge da necessidade de resolver algum problema. Por isso, o primeiro passo é entender o que é um problema.
 
-Um problema é uma questão, uma proposta duvidosa, um objeto de discussão que pode ter inúmeras soluções.
+> [!definicao] Problema
+> Um **problema** é uma questão, uma proposta duvidosa, um objeto de discussão que pode ter inúmeras soluções.
 
-### Definição de Lógica (Geral)
+De modo mais formal, o problema é uma questão que foge de uma determinada regra. Ou melhor: é um **desvio de percurso** que impede de atingir um objetivo com eficiência e eficácia.
 
-Utilizando uma definição mais formal, o que é lógica?
+### O que é lógica?
 
-É um problema, é uma questão que foge de uma determinada regra. Ou melhor, é um desvio de percurso que impede de atingir um objetivo com eficiência e eficácia.
+#### Definição geral
 
-Portanto, o problema é o desvio de percurso, e a lógica é o que nos auxilia a resolver esse problema.
+A lógica se define em relação ao problema: um é o obstáculo, a outra é o que ajuda a superá-lo.
 
-### Definição Formal de Lógica
+| Conceito | Papel |
+| --- | --- |
+| **Problema** | É o desvio de percurso que impede de atingir o objetivo |
+| **Lógica** | É o que nos auxilia a resolver esse problema |
 
-Uma definição formal de lógica parte da filosofia, que trata das formas de pensamento em geral:
+```mermaid
+flowchart LR
+    A["Problema: desvio de percurso"] --> B["Lógica: auxilia a resolver"]
+    B --> C["Objetivo atingido"]
+```
 
-*   Dedução;
-*   Indução;
-*   Hipótese;
-*   Inferência;
-*   Operações intelectuais que visam a determinação do que é verdadeiro ou não.
+#### Definição formal
 
-É uma forma de pensamento estruturada que nos auxilia a determinar o que é verdadeiro ou não dentro de um contexto. Ela, sim, vai nos auxiliar a resolver problemas.
+A definição formal de lógica parte da filosofia, que trata das formas de pensamento em geral:
 
-A lógica é, portanto, uma organização coesa de raciocínio onde conseguimos ordenar a sequência que segue convenções e que nos permite desencadear acontecimentos. Ela fornece uma ordenação, um sentido, o que é verdadeiro em um determinado contexto ou para uma determinada situação.
+- dedução;
+- indução;
+- hipótese;
+- inferência;
+- operações intelectuais que visam à determinação do que é verdadeiro ou não.
 
-### Lógica na Computação
+> [!definicao] Lógica
+> Forma de pensamento estruturada que nos auxilia a determinar o que é verdadeiro ou não dentro de um contexto e, com isso, a resolver problemas.
 
-Puxando a definição para o nosso lado da computação, a lógica é a organização e o planejamento das soluções assertivas em um algoritmo, a fim de viabilizar a implantação de um programa.
+A lógica é, portanto, uma **organização coesa de raciocínio**. Com ela, conseguimos ordenar uma sequência que:
 
-Se ela é uma ordenação coesa, uma organização com o fim de resolver um problema, é uma forma de raciocínio que segue convenções e que desencadeia acontecimentos. Nosso objetivo é um programa, é executar aquele programa. A lógica vai fornecer para nós essa organização das instruções mais assertiva em relação ao algoritmo, viabilizando o nosso programa.
+- segue convenções;
+- permite desencadear acontecimentos.
 
-Para finalizar, você percebe que esta definição se aplica ao seu cotidiano? Vamos pensar. Você tem uma sequência de instruções, e essas instruções são geradas, são baseadas em ações. Essas ações, por sua vez, estão relacionadas a uma ação maior, e essa ação principal é o seu alvo, é o que você quer alcançar, o seu objetivo. Por exemplo, fazer o seu café da manhã: acordar, tomar o seu cafezinho. Como será esse jogo? Vamos ver.
+Ela fornece uma ordenação, um sentido: o que é verdadeiro em um determinado contexto ou para uma determinada situação.
 
-`⏱ 04:40`
+### Lógica na computação
 
-O café, olhem só como ele se encaixa nisso. Qual é o seu objetivo? Tomar o café. Para isso, você precisa fazer o quê? Um algoritmo, uma instrução passo a passo para fazer o seu café e depois tomar. Para isso, você precisa de uma organização, de um planejamento das instruções de uma maneira assertiva, para que você consiga produzir o seu café, fazer o seu café e, então, executar o seu programa.
+Na computação, a lógica serve para organizar as instruções que tornam um programa possível.
 
-### Lógica de Programação
+> [!definicao] Lógica na computação
+> Organização e planejamento das soluções assertivas em um algoritmo, a fim de viabilizar a implantação de um programa.
 
-Nós podemos prever comportamentos. Nós utilizamos a lógica de uma maneira intuitiva, mas os computadores não. Muitas vezes, temos a parte da falta de costume, mas os computadores precisam de instruções detalhadas para que possam executar os mesmos passos que nós. É para isso que utilizamos a lógica na programação.
+Essa definição é a anterior aplicada a um alvo específico. A lógica continua sendo uma ordenação coesa, uma forma de raciocínio que segue convenções, desencadeia acontecimentos e tem o fim de resolver um problema. Aqui, o objetivo é um programa e a sua execução.
 
-Steve Jobs tem uma frase interessante que eu trouxe aqui para vocês: "Todos nesse país deveriam aprender a falar a programação de computador, programar no computador, porque isso ensina como pensar."
+A lógica fornece, então, a organização mais assertiva das instruções em relação ao algoritmo, o que viabiliza o programa.
 
-Por quê? Porque você utiliza o pensamento computacional, raciocínio lógico, lógica, que está atrelada a raciocínio lógico. Você aprende a pensar de uma maneira mais objetiva. A lógica é usada a fim de resolver problemas, a fim de executar ações e chegar a um determinado objetivo.
+```mermaid
+flowchart LR
+    A["Problema"] --> B["Lógica: organização e planejamento"]
+    B --> C["Algoritmo: instruções"]
+    C --> D["Programa em execução"]
+```
 
-Ele diz: "Everybody in this country should learn how to program a computer." Sim, todos deveríamos aprender a programar um computador.
+#### A lógica no cotidiano
 
-A partir daqui, vamos entrar na parte de técnicas de lógica de programação.
+Essa definição também se aplica ao dia a dia. Seguimos uma sequência de instruções baseadas em ações, e essas ações estão relacionadas a uma ação maior. Essa ação principal é o alvo, o objetivo que se quer alcançar.
+
+> [!exemplo] O café da manhã
+> Pense em acordar e tomar o seu cafezinho:
+>
+> - **Objetivo:** tomar o café.
+> - **Algoritmo:** uma instrução passo a passo para fazer o café e depois tomá-lo.
+> - **Lógica:** a organização e o planejamento das instruções, de maneira assertiva, para que você consiga produzir o café.
+> - **Execução do programa:** com o café feito, o programa é executado.
+
+### Lógica de programação
+
+A **lógica de programação** é o uso da lógica para dar ao computador as instruções detalhadas de que ele precisa para executar uma tarefa.
+
+Ela é necessária porque pessoas e computadores lidam com a lógica de formas diferentes:
+
+| Pessoas | Computadores |
+| --- | --- |
+| Utilizam a lógica de maneira intuitiva | Não utilizam a lógica de maneira intuitiva |
+| Podem prever comportamentos | Precisam de instruções detalhadas para executar os mesmos passos que nós |
+
+> [!atenção] Falta de costume
+> Como usamos a lógica de forma intuitiva, muitas vezes nos falta o costume de detalhar as instruções. O computador, porém, precisa desse detalhamento.
+
+#### Programar ensina a pensar
+
+Uma frase de Steve Jobs resume o valor desse aprendizado:
+
+> "Everybody in this country should learn how to program a computer."
+>
+> "Todos nesse país deveriam aprender a falar a programação de computador, programar no computador, porque isso ensina como pensar."
+
+Programar ensina a pensar porque exige o pensamento computacional e o raciocínio lógico, ao qual a lógica está atrelada. Assim, aprendemos a pensar de uma maneira mais objetiva.
+
+Em síntese, a lógica é usada para resolver problemas, executar ações e chegar a um determinado objetivo. Sim, todos deveríamos aprender a programar um computador.
+
+Com o conceito de lógica estabelecido, o próximo passo é a segunda parte da aula: as técnicas de lógica de programação.
 
 ## Relacionado
 

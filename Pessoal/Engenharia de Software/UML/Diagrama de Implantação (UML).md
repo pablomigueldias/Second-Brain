@@ -1,9 +1,64 @@
+O **Diagrama de Implantação** é o diagrama da UML que modela a arquitetura física de um sistema. Ele serve para mostrar duas coisas ao mesmo tempo:
 
-O **Diagrama de Implantação** modela a arquitetura física de um sistema. Ele mostra a configuração de nós de processamento em tempo de execução(hardware) e os artefatos de software que "vivem" neles
+- a configuração dos **nós de processamento** em tempo de execução (o hardware);
+- os **artefatos de software** que "vivem" nesses nós.
 
-Enquanto diagramas de classes ou sequência ocam na lógica de software, p diagrama de implantação responde à pergunta: "**Onde este código vai rodar e como essas máquinas se comunicam?**"
+> [!definicao] Diagrama de Implantação
+> Modela a arquitetura física de um sistema: a configuração de nós de processamento em tempo de execução (hardware) e os artefatos de software que "vivem" neles.
 
-### Representação de Cenário (Gestão Hospitalar)
+## A pergunta que ele responde
+
+Cada diagrama olha para o sistema de um ângulo. Os de classes e de sequência focam na lógica do software; o de implantação foca no lugar onde esse software é executado.
+
+| Diagrama | Foco |
+| --- | --- |
+| Classes ou sequência | A lógica de software |
+| Implantação | Onde o código roda e como as máquinas se comunicam |
+
+Em outras palavras, ele responde à pergunta: "**Onde este código vai rodar e como essas máquinas se comunicam?**"
+
+## Elementos-chave do diagrama
+
+Três elementos formam a base estrutural do diagrama: o **nó**, o **artefato** e o **caminho de comunicação**. O nó é o lugar, o artefato é o que se coloca nele, e o caminho é o que liga um nó a outro.
+
+### Nó (Node)
+
+> [!definicao] Nó (Node)
+> Representa um recurso de hardware ou ambiente de execução. Utiliza o estereótipo `<<node>>`.
+
+> [!exemplo] Exemplos de nó
+> Servidores físicos, máquinas virtuais, smartphones e roteadores.
+
+### Artefato (Artifact)
+
+> [!definicao] Artefato (Artifact)
+> É o produto físico gerado pelo processo de desenvolvimento de software, que é implantado em um nó.
+
+> [!exemplo] Exemplos de artefato
+> Arquivos, executáveis, bibliotecas dinâmicas ou scripts.
+
+### Caminho de Comunicação (Communication Path)
+
+> [!definicao] Caminho de Comunicação (Communication Path)
+> Representa a conexão física ou lógica entre os nós.
+
+> [!exemplo] Exemplos de protocolo
+> TCP/IP, HTTPS, Bluetooth e JDBC.
+
+> [!atenção] Especifique o protocolo
+> Em um projeto real, é vital especificar o protocolo utilizado, para avaliar a **segurança** e a **latência** da comunicação.
+
+## Representação de cenário: Gestão Hospitalar
+
+Este cenário reúne os três elementos em um sistema de gestão hospitalar, organizado em três partes:
+
+| Parte | Nó | Artefato |
+| --- | --- | --- |
+| Rede Local do Hospital | Estação de Trabalho 1 até Estação de Trabalho N | Não indicado no diagrama |
+| Camada de Aplicação | Servidor de Aplicação (Apache/Tomcat) | `SistemaGestao.war` |
+| Camada de Dados | Servidor de Banco de Dados | PostgreSQL |
+
+A comunicação segue em sequência: as estações de trabalho acessam o servidor de aplicação por **TCP/IP (HTTPS)**, e o servidor de aplicação acessa o banco de dados por **TCP/IP (JDBC)**.
 
 ```mermaid
 flowchart TD
@@ -43,13 +98,15 @@ flowchart TD
     class AS_Art,DB_Art artifactStyle;
 ```
 
-### Elementos Chave do Diagrama
+## Aplicação em projetos web full-stack modernos
 
-Para consolidar o conhecimento estrutural da UML.
+A mesma divisão em estações, aplicação e dados aparece nos projetos web atuais. O que muda é o conteúdo de cada nó:
 
-- **Nó(Node)**: Representa um recurso de hardware ou ambiente de execução. utilizamos o estereótipo `<<node>>`. Exemplo: Servidores físicos, máquinas virtuais, smartphones, roteadores.
-- **Artefatos(Artifact)**: É o produto físico gerado pelo processo de desenvolvimento de software que é implantado em um nó. Exemplo: arquivos, executáveis, bibliotecas dinâmicas, ou scripts.
-- **Caminho de Comunicação(Communication Path)**: Representa a conexão física ou lógica entre os nós. Em um projeto real, é vital especificar o protocolo utilizado (ex:TCP/IP,HTTPS,Bluetooth,JDBC) para avaliar a segurança e a latência da comunicação
+| Nó | O que roda nele | Exemplo |
+| --- | --- | --- |
+| Estação de trabalho | Frequentemente, apenas o navegador; o artefato seria o bundle do front | React |
+| Servidor de aplicação | A API hospedada | FastAPI |
+| Servidor de banco | O gerenciamento dos dados | PostgreSQL |
 
->[!info] Ponto de Atenção Arquitetural
->Ao Desenhar a arquitetura de projetos web full-stack modernos, as "estações de trabalho" frequentemente rodam apenas o navegador(o artefato seria o bundle do front, como React). O servidor de aplicação hospedada a API (ex: FastAPI), e o servidor de banco gerencia os dados(ex:PostegreSQL)
+> [!atenção] Ponto de Atenção Arquitetural
+> Ao desenhar a arquitetura desses projetos, lembre que as "estações de trabalho" frequentemente rodam apenas o navegador. Nesse caso, o artefato seria o bundle do front, e não um programa instalado na máquina.

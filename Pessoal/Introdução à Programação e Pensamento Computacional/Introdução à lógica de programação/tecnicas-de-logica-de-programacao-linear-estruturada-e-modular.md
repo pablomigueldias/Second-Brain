@@ -32,91 +32,177 @@ conceitos: [Técnica linear, Técnica estruturada, Técnica modular, Decomposiç
 
 ## Conteúdo
 
-`⏱ 00:00`
+As **técnicas de lógica de programação** são formas de organizar instruções para chegar a um objetivo. Antes de conhecê-las, vale ver como essa lógica já aparece em uma situação próxima da nossa realidade.
 
-Vamos começar com as técnicas existentes no nosso mundo de programação que estão associadas à lógica.
+### A lógica em um projeto: a construção de um prédio
 
-Para um exemplo próximo da nossa realidade, vamos supor que estamos analisando um projeto de planejamento de construção de um prédio.
+Suponha que estamos analisando um projeto de planejamento de construção de um prédio. Nesse cenário, temos:
 
-Neste cenário, temos:
+1. **O arquiteto**, que vai terminar a planta baixa. Ele abstrai qual é o tipo de construção: um prédio, uma casa etc.
+2. **A planta baixa**, associada a esse projeto de planejamento.
+3. **O projeto da construção** (da edificação), realizado em seguida pelo engenheiro.
+4. **O planejamento da área responsável**, que posteriormente determinará a viabilidade do projeto.
 
-1.  Um arquiteto, que vai terminar a planta baixa. Ele abstrai qual o tipo de construção é — se é um prédio, uma casa, enfim, o tipo de construção.
-2.  Há uma planta baixa associada a esse projeto de planejamento.
-3.  Em seguida, teremos o projeto dessa construção, dessa edificação, que será realizado pelo engenheiro.
-4.  Posteriormente, o planejamento da área responsável determinará a viabilidade do projeto.
+Cada profissional tem um objetivo próprio, que parte do que o anterior entregou:
 
-Todos esses profissionais seguem uma lógica e determinam instruções a fim de conseguir o objetivo.
+| Quem | Objetivo | A partir de |
+|---|---|---|
+| Arquiteto | Preparar a planta baixa | Abstração do tipo de construção |
+| Engenheiro | Preparar o projeto | Planta baixa fornecida |
+| Planejamento | Definir as estratégias | Projeto fornecido pelo engenheiro |
 
-*   Qual é o objetivo do arquiteto? Preparar a planta baixa.
-*   Qual o objetivo do engenheiro? Preparar o projeto a partir da planta baixa fornecida.
-*   E, por sua vez, o planejamento vai definir as estratégias a partir do projeto fornecido pelo engenheiro.
+```mermaid
+flowchart LR
+    A["Arquiteto"] --> B["Planta baixa"]
+    B --> C["Engenheiro"]
+    C --> D["Projeto"]
+    D --> E["Planejamento"]
+    E --> F["Estratégias e viabilidade"]
+```
+
+Todos esses profissionais **seguem uma lógica e determinam instruções** a fim de conseguir o objetivo. Na programação acontece o mesmo, e é aí que entram as técnicas.
 
 Nós temos duas técnicas. A primeira delas é a técnica linear.
 
 ### Técnica Linear
 
-Ela vem do modelo tradicional. Não tem vínculo e possui uma estrutura hierárquica. É bastante utilizada na programação de computadores.
+A técnica linear serve para resolver problemas executando uma série de operações em sequência, uma após a outra.
 
-Podemos entender essa técnica como um modelo de desenvolvimento e resolução de problemas. É uma técnica muito associada à matemática pela sua característica linear.
+> [!definicao] Técnica linear
+> **Técnica linear** é a execução sequenciada de uma série de operações, a ordenação de elementos, em uma única propriedade. Ocorre quando temos recursos limitados e uma única dimensão.
 
-O que podemos entender por técnica linear é que ela é a execução sequenciada de uma série de operações, a ordenação de elementos, em uma única propriedade. Isso ocorre quando temos recursos limitados e uma única dimensão.
+Ela pode ser entendida como um modelo de desenvolvimento e resolução de problemas, com estas características:
 
-Por exemplo, lembre do vetorzinho da busca binária: uma única dimensão, recursos limitados e execução sequenciada. Isso é o que caracteriza a técnica linear.
+- vem do modelo tradicional;
+- não tem vínculo e possui uma estrutura hierárquica;
+- é bastante utilizada na programação de computadores;
+- é muito associada à matemática, pela sua característica linear.
 
-**Exemplo do dia a dia:**
+> [!exemplo] O vetor da busca binária
+> Lembre do vetor da busca binária. Ele reúne o que caracteriza a técnica linear:
+> - uma única dimensão;
+> - recursos limitados;
+> - execução sequenciada.
 
-Todo mundo acorda e toma seu cafezinho, ou pelo menos a grande maioria. Eu, por exemplo, quando estou cansada, preciso de um cafezinho.
+A mesma ideia aparece no dia a dia.
 
-Eu levanto, teço as escadas, ou simplesmente ando pelo corredor, chego na cozinha, preparo meu café na cafeteira, e aí sento, leio o jornal e tomo meu café.
+> [!exemplo] O cafezinho da manhã
+> Todo mundo, ou pelo menos a grande maioria, acorda e toma seu cafezinho, ainda mais quando está cansado. A sequência é esta:
+> 1. Levanto.
+> 2. Desço as escadas, ou simplesmente ando pelo corredor.
+> 3. Chego na cozinha.
+> 4. Preparo o café na cafeteira.
+> 5. Sento, leio o jornal e tomo o café.
 
-Este é um exemplo de uma técnica linear, onde temos uma execução sequenciada e uma única dimensão. Eu tenho uma sequência de ações a serem executadas de maneira ordenada e que possuem dependência entre si.
+```mermaid
+flowchart LR
+    A["Levantar"] --> B["Descer as escadas ou andar pelo corredor"]
+    B --> C["Chegar na cozinha"]
+    C --> D["Preparar o café"]
+    D --> E["Sentar, ler o jornal e tomar o café"]
+```
+
+O exemplo é linear porque tem uma execução sequenciada e uma única dimensão: as ações são executadas de maneira ordenada e possuem **dependência entre si**.
 
 ### Técnica Estruturada
 
-Nós entramos na parte da técnica estruturada, onde temos a organização e disposição e ordem dos elementos essenciais que compõem o corpo concreto ou abstrato.
+A técnica estruturada serve para organizar programas em que o caminho não é único, porque pode haver condições e escolhas.
 
-O que isso quer dizer? Dado o processamento de dados, o objetivo da técnica estruturada é a parte da escrita de programas, entendendo, validando e mantendo o sistema.
+> [!definicao] Técnica estruturada
+> **Técnica estruturada** é a organização, disposição e ordem dos elementos essenciais que compõem o corpo concreto ou abstrato.
 
-Na manutenção, por exemplo, é caracterizado como facilitador.
+Na prática, dado o processamento de dados, o objetivo dessa técnica é a escrita de programas, **entendendo, validando e mantendo** o sistema. Na manutenção, por exemplo, ela é caracterizada como facilitador.
 
-Vamos pensar em uma técnica estruturada. Por exemplo, de repente, ter alguma condição. A parte de estruturação define uma hierarquia. Aqui eu posso ter mais de uma opção. Ela não é linear.
+O que a distingue é a possibilidade de ter alguma condição. A estruturação define uma hierarquia na qual pode existir mais de uma opção; por isso, ela não é linear.
 
-Por exemplo: eu acordo, faço meu café ou faço o suco, para quem não tomar café, e depois disso tomo café da manhã.
+> [!exemplo] Café ou suco?
+> Eu acordo, faço meu café **ou** faço o suco, para quem não toma café, e depois disso tomo café da manhã.
 
-Em uma técnica linear, nós não teríamos esse tipo de escolha; seria ou suco ou seria café.
+```mermaid
+flowchart LR
+    A["Acordar"] --> B{"Toma café?"}
+    B -->|"Sim"| C["Fazer o café"]
+    B -->|"Não"| D["Fazer o suco"]
+    C --> E["Tomar café da manhã"]
+    D --> E
+```
 
-`⏱ 05:00`
+Na técnica linear, esse tipo de escolha não existiria:
 
-Em uma técnica estruturada, você adiciona um pouco mais de complexidade, mas isso acarreta uma série de vantagens.
+| Aspecto | Técnica linear | Técnica estruturada |
+|---|---|---|
+| Caminho | Único e sequenciado | Pode ter mais de uma opção |
+| Condição | Não há escolha | Pode haver alguma condição |
+| No exemplo | Ou seria suco, ou seria café | Café ou suco, conforme a pessoa |
 
-Nós temos a técnica modular, onde definimos partes independentes que são controladas por um conjunto de regras. Cada `módulo` tem o seu conjunto de regras específico.
+> [!atenção] Mais complexidade, mais vantagens
+> A técnica estruturada adiciona um pouco mais de complexidade, mas isso acarreta uma série de vantagens.
 
-Dentro da técnica modular, temos:
-1. Os dados de entrada.
-2. O processo de transformação.
-3. Os dados de saída.
+### Técnica Modular
 
-Este é o modelo padrão de uma técnica modular.
+A técnica modular serve para dividir a solução em partes independentes, cada uma com suas próprias regras.
 
-#### Vantagens da Modularidade
+> [!definicao] Técnica modular
+> Na **técnica modular**, definimos partes independentes que são controladas por um conjunto de regras. Cada parte é um **`módulo`**, e cada `módulo` tem o seu conjunto de regras específico.
 
-O que conseguimos com isso é a simplificação do algoritmo e da resolução do problema. Podemos decompor o problema em problemas menores e, assim, também fazer a verificação por `módulo`.
+O modelo padrão de uma técnica modular tem três elementos:
 
-Em vez de verificar todo o código, ou de repente se mexer em uma parte do código que vai alterar outra e acarretar em erros de inconsistências, eu posso concentrar as alterações dentro de um `módulo` específico — aquele que eu estou querendo modificar.
+1. os dados de entrada;
+2. o processo de transformação;
+3. os dados de saída.
 
-#### Exemplo Prático: O Café da Manhã
+```mermaid
+flowchart LR
+    A["Dados de entrada"] --> B["Processo de transformação"]
+    B --> C["Dados de saída"]
+```
 
-Para seguir com o nosso exemplo do café da manhã, podemos identificar vários módulos:
+#### Vantagens da modularidade
 
-*   **Módulo Preparar para Acordar:** Este módulo tem suas regras definidas. Por exemplo, para que eu acorde, eu preciso tirar o descansa-olho, levantar da minha cama, sentar na minha cama, levantar e ir em direção à escada, ao corredor.
-*   **Módulo Preparar Bebida:** No próximo `módulo`, teremos as regras associadas a cada tipo de bebida. Podemos receber por `argumento` ou por `parâmetro` se a bebida é quente ou fria, e a gente executa as ações e as regras a partir de determinado `argumento`.
-*   **Módulo Tomar Café da Manhã:** O último `módulo` seria o de tomar café da manhã, com as regras e as ações relacionadas a este processo.
+O ganho central é a **simplificação do algoritmo e da resolução do problema**. Ela aparece de três formas:
 
-É essa a ideia.
+- **Decomposição:** o problema pode ser dividido em problemas menores.
+- **Verificação por `módulo`:** não é preciso verificar todo o código.
+- **Alterações concentradas:** a mudança fica dentro do `módulo` específico que se quer modificar.
 
-#### Conclusão das Técnicas
+> [!atenção] O risco que a modularidade evita
+> Mexer em uma parte do código pode alterar outra e acarretar erros de inconsistência. Com módulos, as alterações ficam concentradas naquele que se quer modificar.
 
-Essas são as técnicas existentes: linear, estruturada e modular. Vamos perceber que utilizaremos isso de maneira muito intuitiva quando chegarmos ao fundamento de algoritmo.
+#### Exemplo prático: o café da manhã
+
+Seguindo com o exemplo do café da manhã, podemos identificar vários módulos, cada um com suas regras e ações.
+
+> [!exemplo] Módulo Preparar para Acordar
+> Este módulo tem suas regras definidas. Para acordar, eu preciso:
+> 1. tirar o descansa-olho;
+> 2. levantar da minha cama;
+> 3. sentar na minha cama;
+> 4. levantar e ir em direção à escada, ao corredor.
+
+> [!exemplo] Módulo Preparar Bebida
+> Reúne as regras associadas a cada tipo de bebida. Ele pode receber por `argumento` ou por `parâmetro` se a bebida é quente ou fria, e executa as ações e as regras a partir de determinado `argumento`.
+
+> [!exemplo] Módulo Tomar Café da Manhã
+> É o último `módulo`, com as regras e as ações relacionadas ao processo de tomar café da manhã.
+
+```mermaid
+flowchart LR
+    A["Preparar para Acordar"] --> B["Preparar Bebida"]
+    B --> C["Tomar Café da Manhã"]
+    P["Argumento: quente ou fria"] --> B
+```
+
+### Conclusão das técnicas
+
+Essas são as técnicas existentes: linear, estruturada e modular.
+
+| Técnica | Ideia central | No café da manhã |
+|---|---|---|
+| **Linear** | Execução sequenciada, em uma única dimensão | Levantar, ir à cozinha, preparar e tomar o café |
+| **Estruturada** | Hierarquia com mais de uma opção | Escolher entre café e suco |
+| **Modular** | Partes independentes, cada uma com suas regras | Módulos para acordar, preparar a bebida e tomar café da manhã |
+
+Elas serão utilizadas de maneira muito intuitiva quando chegarmos ao fundamento de algoritmo.
 
 ## Relacionado
 

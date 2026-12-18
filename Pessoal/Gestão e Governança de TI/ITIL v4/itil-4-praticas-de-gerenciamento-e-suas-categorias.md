@@ -33,13 +33,13 @@ conceitos: [Práticas de Gerenciamento (ITIL 4), Cadeia de Valor de Serviço, Pr
 
 ## Mapa da aula
 
-| ⏱ | Assunto | Prova |
-|---|---|---|
-| `00:00` | ITIL 4: Práticas, Categorias e Fluxo | ▪▪ |
-| `04:20` | Níveis, Estrutura e Relevância das Práticas | ▪▪▪ |
-| `08:20` | Gerenciamento: Estratégia, Portfólio, Arquitetura, Finanças | ▪▪ |
-| `12:40` | Práticas: Pessoas, Melhoria, Riscos, Mudanças | ▪▪▪ |
-| `17:00` | Gerenciamento: Projetos, Relacionamento, Fornecedores | ▪▪ |
+| Assunto | Prova |
+|---|---|
+| ITIL 4: Práticas, Categorias e Fluxo | ▪▪ |
+| Níveis, Estrutura e Relevância das Práticas | ▪▪▪ |
+| Gerenciamento: Estratégia, Portfólio, Arquitetura, Finanças | ▪▪ |
+| Práticas: Pessoas, Melhoria, Riscos, Mudanças | ▪▪▪ |
+| Gerenciamento: Projetos, Relacionamento, Fornecedores | ▪▪ |
 
 > [!nota] `▪▪▪` a aula disse que cai · `▪▪` dá para cobrar · `▪` contexto
 
@@ -101,218 +101,267 @@ Sem medição e geração de relatórios, a melhoria contínua não acontece na 
 
 ## Conteúdo
 
-`⏱ 00:00`
+### Práticas de Gerenciamento na ITIL 4
 
-Olá. Quem fala para você é o Gabriel Pacheco. Vamos trabalhar o conteúdo sobre práticas de gerenciamento que temos na ITIL 4.
+As **práticas de gerenciamento** são a forma como a ITIL 4 organiza o trabalho de entregar produtos e serviços de TI. Este conteúdo, apresentado pelo professor Gabriel Pacheco, explica o que são essas práticas, em que categorias se dividem e qual é o objetivo de cada prática geral de gerenciamento.
 
-É interessante observar que, quando você olha para essas práticas, a ITIL 4 mudou drasticamente o foco. Em versões anteriores da ITIL, o conteúdo era direcionado a processos e funções. Isso mudou.
+#### De processos e funções a práticas
 
-Os processos e as funções que foram idealizados nas versões anteriores se transformaram em **práticas**. Essas práticas são utilizadas em uma Cadeia de Valor de Serviço (Service Value Chain).
+A ITIL 4 mudou drasticamente o foco em relação às versões anteriores. Antes, o conteúdo era direcionado a processos e funções; agora, esses processos e funções se transformaram em **práticas**, utilizadas em uma **Cadeia de Valor de Serviço** (*Service Value Chain*).
 
 > [!definicao] Práticas de Gerenciamento
 > Qualquer componente com valor financeiro que possa contribuir para a entrega de um produto ou serviço de TI.
 
-A ideia principal é que, quando há uma demanda ou um problema a ser resolvido com um serviço, esse serviço, quando implementado, consiga gerar o respectivo valor.
+A ideia principal é a geração de valor: quando há uma demanda ou um problema a ser resolvido com um serviço, esse serviço, uma vez implementado, deve conseguir gerar o respectivo valor.
 
-#### O Conceito de Práticas na ITIL 4
+#### O conceito de práticas na ITIL 4
 
-Para revisar um ponto fundamental para a prova, é crucial lembrar: a ITIL 4 descartou a estrutura de ciclo de vida e os processos, substituindo-os por práticas.
+Uma boa prática é um modelo que você pode adotar em sua organização para estruturar um serviço específico. O ponto fundamental para a prova é que a ITIL 4 descartou a estrutura de ciclo de vida e os processos, substituindo-os por práticas.
 
-> [!atenção] Atenção!
-> Na ITIL 4, não se fala mais em Estratégia de Serviço, Desenho de Serviço, Transição de Serviço, Operação de Serviço ou Melhoria de Serviço com características de etapas. Não existe mais isso na ITIL 4.
+> [!atenção] O ciclo de vida não existe mais
+> Na ITIL 4, não se fala mais nos itens abaixo com características de etapas:
+> - Estratégia de Serviço
+> - Desenho de Serviço
+> - Transição de Serviço
+> - Operação de Serviço
+> - Melhoria de Serviço
 
-A versão atual expande os processos para que elementos como cultura, tecnologia, informação e gerenciamento de dados também sejam considerados, promovendo uma visão holística das formas de trabalho.
+Por que "práticas", e não "processos"? Porque a versão atual expande os processos para que também sejam considerados elementos como cultura, tecnologia, informação e gerenciamento de dados. O resultado é uma **visão holística** das formas de trabalho.
 
-Por isso, ele as colocou como práticas. Uma boa prática é um modelo que você pode adotar em sua organização para estruturar um serviço específico.
+Essa abordagem também permite aos provedores de serviço ter modelos operacionais mais flexíveis, já que as práticas não são prescritivas em relação aos processos. Você pode utilizar uma prática X ou uma prática Y, do jeito que for melhor para sua organização.
 
-Essa abordagem possibilita aos provedores de serviço terem modelos operacionais mais flexíveis, visto que as práticas não são prescritivas em relação aos processos. Você pode utilizar uma prática X ou uma prática Y, do jeito que for melhor para sua organização.
+### Categorias de Práticas
 
-#### Categorias de Práticas
+As categorias agrupam as práticas conforme sua origem e finalidade. São três:
 
-Nossas práticas são separadas em três categorias principais:
+| Categoria | O que a caracteriza |
+| :--- | :--- |
+| **Práticas Gerais de Gerenciamento** | São adotadas e adaptadas para o gerenciamento de serviços e de negócios em geral. |
+| **Práticas de Gerenciamento de Serviços** | São desenvolvidas nos setores de gerenciamento de serviços e de gerenciamento de serviços de TI. |
+| **Práticas de Gerenciamento Técnico** | São adaptadas dos domínios de gerenciamento de tecnologia para fins de gerenciamento de serviços, expandindo ou mudando o foco das soluções de tecnologia para o serviço de TI. |
 
-1.  **Práticas Gerais de Gerenciamento:** São adotadas e adaptadas para o gerenciamento de serviços e de negócios em geral.
-2.  **Práticas de Gerenciamento de Serviços:** São desenvolvidas nos setores de gerenciamento de serviços e de gerenciamento de serviços de TI.
-3.  **Práticas de Gerenciamento Técnico:** São adaptadas dos domínios de gerenciamento de tecnologia para fins de gerenciamento de serviços, expandindo ou mudando o foco das soluções de tecnologia para o serviço de TI.
+#### Fluxo da demanda de serviço
 
-#### Fluxo da Demanda de Serviço
+O fluxo da demanda mostra o caminho de um serviço dentro da organização, da origem à execução, e ajuda a entender onde cada categoria atua.
 
-Ao pensar na sua organização e na demanda de um serviço, é importante entender a origem desse fluxo.
+A demanda vem do cliente e é originada em um nível estratégico organizacional. Em seguida, passa pelo nível tático ou gerencial, responsável por planejar a solução. O que foi planejado é então realizado no nível operacional, onde tudo acontece.
 
-Basicamente, a demanda de serviço vem do cliente, e essa demanda é originada em um nível estratégico organizacional. Em seguida, esse fluxo passa pelo nível tático ou gerencial, que é responsável por planejar a solução.
+```mermaid
+flowchart LR
+    A["Cliente"] --> B["Nível estratégico: origem da demanda"]
+    B --> C["Nível tático ou gerencial: planejamento"]
+    C --> D["Nível operacional: realização"]
+```
 
-`⏱ 04:20`
+#### Níveis de atuação das práticas
 
-o nível tático ou gerencial, que vai, afinal de contas, planejar as coisas que serão realizadas ali no nível operacional, onde tudo acontece.
+Cada categoria de prática corresponde a um desses níveis, o que facilita a compreensão da estrutura:
 
-As práticas gerais de gerenciamento trabalham no nível estratégico. As práticas gerais de serviços estão no nível tático e gerencial. As práticas de gerenciamento técnico estão no nível operacional.
+| Tipo de prática | Nível de atuação |
+| :--- | :--- |
+| Práticas gerais de gerenciamento | Estratégico |
+| Práticas gerais de serviços | Tático e gerencial |
+| Práticas de gerenciamento técnico | Operacional |
 
-Isso facilita a compreensão da estrutura das práticas. Por exemplo, a prática de gerenciamento da estratégia, dentro das práticas gerais de gerenciamento, está orientada ao nível estratégico organizacional.
-
-### Níveis de Atuação das Práticas
-
-| Tipo de Prática               | Nível de Atuação    |
-| :---------------------------- | :------------------ |
-| Práticas gerais de gerenciamento | Estratégico         |
-| Práticas gerais de serviços   | Tático e Gerencial  |
-| Práticas de gerenciamento técnico | Operacional         |
+> [!exemplo] Gerenciamento da estratégia
+> A prática de gerenciamento da estratégia, que está dentro das práticas gerais de gerenciamento, é orientada ao nível estratégico organizacional.
 
 ### Estrutura e Características das Práticas
 
-Toda prática dentro da `ITIL` possui:
+Toda prática da `ITIL` é apresentada com os mesmos três componentes, que aparecem com frequências diferentes nas provas:
 
--   Uma descrição com suas características.
--   Um informativo descrevendo como a prática contribui em cada atividade-chave da cadeia de valor.
--   Um mapa de calor informando em que pontos da cadeia a prática contribui de forma mais ou menos intensa.
+| Componente | O que traz | Cobrança em prova |
+| :--- | :--- | :--- |
+| **Descrição** | As características da prática. | Tópico muito cobrado. |
+| **Informativo** | Como a prática contribui em cada atividade-chave da cadeia de valor. | Observado em apenas duas questões até o momento. |
+| **Mapa de calor** | Em que pontos da cadeia a prática contribui de forma mais ou menos intensa. | Ainda não foi cobrado. |
 
-> [!atenção] Relevância em Provas
-> A **descrição das práticas** é um tópico muito cobrado em questões de prova.
-> O **informativo sobre a contribuição da prática na cadeia de valor** foi observado em apenas duas questões até o momento.
-> O **mapa de calor** ainda não foi cobrado em prova, mas o professor se compromete a gravar aulas adicionais caso isso mude.
+Caso o mapa de calor passe a ser cobrado, o professor se compromete a gravar aulas adicionais.
 
 ### Práticas Gerais de Gerenciamento
 
-Você precisa decorar as práticas gerais de gerenciamento:
+As práticas gerais de gerenciamento são as que atuam no nível estratégico, e é preciso decorar a lista:
 
--   Gerenciamento de estratégia
--   Gerenciamento de portfólio
--   Gerenciamento de arquitetura
--   Gerenciamento financeiro de serviços
--   Gerenciamento de força de trabalho e talento
--   Melhoria contínua
--   Medição e relatórios
--   Gerenciamento de riscos
--   Gerenciamento de segurança da informação
--   Gestão do conhecimento
--   Gerenciamento de mudanças organizacionais
--   Gerenciamento de projetos
--   Gerenciamento de relacionamento
--   Gerenciamento de fornecedores
+1. Gerenciamento de estratégia
+2. Gerenciamento de portfólio
+3. Gerenciamento de arquitetura
+4. Gerenciamento financeiro de serviços
+5. Gerenciamento de força de trabalho e talento
+6. Melhoria contínua
+7. Medição e relatórios
+8. Gerenciamento de riscos
+9. Gerenciamento de segurança da informação
+10. Gestão do conhecimento
+11. Gerenciamento de mudanças organizacionais
+12. Gerenciamento de projetos
+13. Gerenciamento de relacionamento
+14. Gerenciamento de fornecedores
 
-> [!atenção] Memorização das Práticas
-> É crucial decorar as práticas gerais de gerenciamento, as práticas de gerenciamento de serviços e as práticas de gerenciamento técnico. Muitas questões de prova cobram a localização e o tipo de cada uma dessas práticas.
+> [!atenção] Memorização das práticas
+> É crucial decorar as práticas das três categorias: gerais de gerenciamento, de gerenciamento de serviços e de gerenciamento técnico. Muitas questões de prova cobram a localização e o tipo de cada uma.
 
-A seguir, examinaremos cada uma dessas práticas. Este é um momento que exige atenção, pois será necessário ler e compreender o conteúdo de cada uma.
-
-`⏱ 08:20`
-
-Esse momento é um pouco chato, mas eu consigo trazer diversos exemplos para melhorar o funcionamento do que estou falando. É um momento enjoadinho mesmo, onde eu tenho que ficar constantemente lendo e explicando o conteúdo, porque é a forma que a banca cobra.
+A seguir, cada prática é examinada individualmente. É um trecho mais cansativo, de muita leitura e explicação, mas exige atenção: é preciso ler e compreender o conteúdo de cada uma, porque é dessa forma que a banca cobra. Os exemplos ajudam a entender como elas funcionam.
 
 ### Gerenciamento da Estratégia
-O **Gerenciamento da Estratégia** tem como objetivo a formulação de metas de uma organização, a adoção dos cursos de ação e a alocação de recursos necessários para atingir essas metas.
+
+Esta prática define aonde a organização quer chegar e como pretende chegar lá.
 
 > [!definicao] Gerenciamento da Estratégia
-> Tem como objetivo a formulação de metas de uma organização, adoção dos cursos de ação e alocação de recursos necessários para atingir essas metas.
+> Tem como objetivo a formulação de metas de uma organização, a adoção dos cursos de ação e a alocação de recursos necessários para atingir essas metas.
 
 ### Gerenciamento de Portfólio
-O **Gerenciamento de Portfólio** tem como objetivo garantir a uma organização a combinação certa de programas, projetos, produtos e serviços para executar sua estratégia, ou seja, dentro de suas restrições de orçamento e de recursos.
+
+Esta prática cuida da combinação de iniciativas e ofertas com que a organização executa sua estratégia.
 
 > [!definicao] Gerenciamento de Portfólio
 > Tem como objetivo garantir a uma organização a combinação certa de programas, projetos, produtos e serviços para executar sua estratégia, dentro de suas restrições de orçamento e de recursos.
 
-**Atenção ao escopo:** Quando você fala de portfólio, deve lembrar que ele é mais abrangente. Ele trabalha com projetos e programas, e não é um portfólio orientado apenas ao serviço.
+> [!atenção] Atenção ao escopo
+> O portfólio é mais abrangente do que parece: trabalha também com projetos e programas, e não é orientado apenas ao serviço.
 
 ### Gerenciamento da Arquitetura
-O **Gerenciamento da Arquitetura** tem como objetivo propiciar o entendimento de todos os níveis e de todos os diferentes elementos que compõem uma organização e de modo como esses elementos se relacionam entre si.
 
-### Tipos de Arquitetura
-Preste muita atenção, pois você tem, minimamente, duas arquiteturas: a arquitetura de negócio e a arquitetura de serviço. Essas duas arquiteturas são cruciais porque definem quais são os elementos que vão compor a organização para que um serviço seja interessante.
+Esta prática serve para entender de que a organização é feita e como suas partes se conectam.
 
-| Arquitetura | Nível de Análise | Objetivo Principal |
+> [!definicao] Gerenciamento da Arquitetura
+> Tem como objetivo propiciar o entendimento de todos os níveis e de todos os diferentes elementos que compõem uma organização e do modo como esses elementos se relacionam entre si.
+
+#### Tipos de arquitetura
+
+Há, minimamente, duas arquiteturas: a de negócio e a de serviço. Ambas são cruciais porque definem quais elementos vão compor a organização para que um serviço seja interessante.
+
+| Arquitetura | Nível de análise | Objetivo principal |
 | :--- | :--- | :--- |
 | **Arquitetura de Negócio** | Estratégico/Organizacional | Permite que a organização analise suas capacidades em termos de alinhamento com todas as atividades necessárias para criar valor para a organização e seus clientes. |
 | **Arquitetura de Serviço** | Serviços | Trabalha com a visão de todos os serviços fornecidos por uma organização. Inclui interações entre os serviços e modelos de serviços que descrevem a estrutura e a dinâmica de cada serviço. |
 
-### Arquitetura de Tecnologia da Informação (IT)
-A arquitetura de tecnologia da informação não é citada de forma explícita na ITUV4, mas ela aparece bastante na ITUV3. Nela, você estava falando sobre a arquitetura física de servidores, rede, área de armazenamento, tudo mais que poderia estar disposto para poder apoiar a organização.
+#### Arquitetura de Tecnologia da Informação (IT)
 
-> [!atenção] Toma nota: A arquitetura de tecnologia da informação é um tema importante, mesmo que não seja explicitamente citada na ITUV4.
+A **arquitetura de tecnologia da informação** trata da arquitetura física de servidores, rede, área de armazenamento e tudo mais que possa estar disposto para apoiar a organização. Ela aparece bastante na ITUV3, mas não é citada de forma explícita na ITUV4.
+
+> [!atenção] Toma nota
+> A arquitetura de tecnologia da informação é um tema importante, mesmo que não seja explicitamente citada na ITUV4.
 
 ### Gerenciamento Financeiro de Serviço
-O **Gerenciamento Financeiro de Serviço** tem como objetivo apoiar as estratégias e planos de gerenciamento.
+
+Esta prática liga o dinheiro da organização às estratégias e aos planos de serviço.
 
 > [!definicao] Gerenciamento Financeiro de Serviço
-> Tem como objetivo apoiar as estratégias e planos de gerenciamento.
+> Tem como objetivo apoiar as estratégias e planos de gerenciamento de serviços de uma organização, garantindo que seus recursos e investimentos financeiros estejam sendo usados com eficácia.
 
-`⏱ 12:40`
-
-Gerenciamento financeiro de serviço tem como objetivo apoiar as estratégias e planos de gerenciamento de serviços de uma organização, garantindo que seus recursos e investimentos financeiros estejam sendo usados com eficácia.
-
-É importante notar que, ao falar do gerenciamento de serviço, da estratégia e do recurso financeiro, não se está afirmando que o recurso financeiro deve sair da área de tecnologia da informação para custear o serviço. Muito pelo contrário, a preocupação é com a garantia de que haverá dinheiro em um certo momento para assegurar que o serviço continue funcionando.
+Isso não significa que o recurso financeiro deva sair da área de tecnologia da informação para custear o serviço. Muito pelo contrário: a preocupação é garantir que haverá dinheiro em um certo momento para assegurar que o serviço continue funcionando.
 
 ### Gerenciamento de Força de Trabalho e Talento
+
+Esta prática cuida das pessoas que sustentam o negócio.
 
 > [!definicao] Gerenciamento de Força de Trabalho e Talento
 > Tem como objetivo garantir que uma organização tenha as pessoas certas, com as habilidades e o conhecimento adequados, nos papéis corretos, para suportar seus objetivos de negócio.
 
 ### Melhoria Contínua
 
-**Melhoria contínua** tem como objetivo alinhar as práticas dos serviços de uma organização com as necessidades de negócio em constante mudança, através da identificação e da melhoria contínua de todos os elementos envolvidos no gerenciamento efetivo de produtos e serviços.
+Esta prática mantém os serviços em sintonia com um negócio que não para de mudar.
+
+> [!definicao] Melhoria Contínua
+> Tem como objetivo alinhar as práticas dos serviços de uma organização com as necessidades de negócio em constante mudança, através da identificação e da melhoria contínua de todos os elementos envolvidos no gerenciamento efetivo de produtos e serviços.
 
 ### Medição e Relatório
 
-**Medição e relatório** tem como objetivo respaldar a tomada de boas decisões e a melhoria contínua, reduzindo os níveis de incerteza. Se não houver medição e geração de relatórios, a melhoria contínua não acontecerá na organização. Coloque isso na sua cabeça.
+Esta prática fornece a base para decidir bem e, por isso, sustenta a prática anterior.
+
+> [!definicao] Medição e Relatório
+> Tem como objetivo respaldar a tomada de boas decisões e a melhoria contínua, reduzindo os níveis de incerteza.
+
+> [!atenção] Sem medição não há melhoria
+> Se não houver medição e geração de relatórios, a melhoria contínua não acontecerá na organização.
 
 ### Gerenciamento de Riscos
 
-**Gerenciamento de riscos** tem como objetivo garantir a uma organização a compreensão e o tratamento eficaz dos riscos. É um conceito básico e tranquilo.
+Esta prática, de conceito básico e tranquilo, trata dos riscos da organização de forma ampla.
+
+> [!definicao] Gerenciamento de Riscos
+> Tem como objetivo garantir a uma organização a compreensão e o tratamento eficaz dos riscos.
 
 ### Gerenciamento de Segurança da Informação
 
-Questiona-se: os riscos não estariam dentro da segurança da informação? O professor explica que os riscos abordados pelo Gerenciamento de Riscos são riscos organizacionais amplos. Não se pode considerar somente riscos de informação ou de segurança da informação dentro da prática de segurança da informação. Por isso, são tratadas como práticas distintas.
+Esta prática protege a organização cuidando especificamente dos riscos ligados às informações.
 
-> [!atenção] Gerenciamento de Riscos vs. Gerenciamento de Segurança da Informação
-> Não confunda **Gerenciamento de Riscos** com **Gerenciamento de Segurança da Informação**. A prática de Gerenciamento de Riscos aborda riscos organizacionais de forma ampla, enquanto a prática de Gerenciamento de Segurança da Informação foca nos riscos à confidencialidade, integridade e disponibilidade das informações. As bancas de prova frequentemente misturam esses conceitos em questões.
+> [!definicao] Gerenciamento de Segurança da Informação
+> Tem como objetivo a proteção de uma organização pelo entendimento e gerenciamento dos riscos à confidencialidade, integridade e disponibilidade das informações.
 
-**Gerenciamento de segurança da informação** tem como objetivo a proteção de uma organização pelo entendimento e gerenciamento dos riscos à confidencialidade, integridade e disponibilidade das informações. Agora, sim, a prática não lida mais com riscos organizacionais ou com uma característica genérica de riscos. É importante entender essa diferença.
+Surge então uma pergunta natural: os riscos não estariam dentro da segurança da informação? Não. O Gerenciamento de Riscos aborda riscos organizacionais amplos, que não se limitam aos riscos de informação ou de segurança da informação. Já a segurança da informação não lida com riscos organizacionais nem com uma característica genérica de riscos. Por isso, são práticas distintas.
+
+| Prática | Riscos abordados |
+| :--- | :--- |
+| Gerenciamento de Riscos | Riscos organizacionais, de forma ampla |
+| Gerenciamento de Segurança da Informação | Riscos à confidencialidade, integridade e disponibilidade das informações |
+
+> [!atenção] Não confunda as duas práticas
+> As bancas de prova frequentemente misturam Gerenciamento de Riscos e Gerenciamento de Segurança da Informação em suas questões.
 
 ### Gerenciamento do Conhecimento
 
-**Gerenciamento do conhecimento** tem como objetivo manter e aprimorar o uso eficaz, eficiente e conveniente das informações e do conhecimento no âmbito de uma organização.
+Esta prática cuida do bom uso do que a organização sabe.
+
+> [!definicao] Gerenciamento do Conhecimento
+> Tem como objetivo manter e aprimorar o uso eficaz, eficiente e conveniente das informações e do conhecimento no âmbito de uma organização.
 
 ### Gerenciamento de Mudanças Organizacionais
 
-O **Gerenciamento de Mudanças Organizacionais** é um tópico onde, em alguns momentos, as questões de prova misturam essa prática com a prática de gerenciamento de serviços relacionada à habilitação de mudanças.
+Esta prática cuida do lado humano das mudanças na organização.
 
-> [!atenção] Gerenciamento de Mudanças Organizacionais vs. Habilitação de Mudanças
-> É comum que questões de prova misturem o **Gerenciamento de Mudanças Organizacionais** com a prática de **Habilitação de Mudanças** (do gerenciamento de serviços). O Gerenciamento de Mudanças Organizacionais opera em um nível mais alto, focando nos aspectos humanos das mudanças na organização. A Habilitação de Mudanças, por sua vez, está relacionada às mudanças específicas que você terá no serviço. Fique atento para não confundir processos de Habilitação de Mudanças com os de Gerenciamento de Mudanças Organizacionais. Muito cuidado com esse tipo de questão.
+> [!definicao] Gerenciamento de Mudanças Organizacionais
+> Tem como objetivo garantir que as mudanças em uma organização sejam realizadas de maneira contínua e bem-sucedida, visando a obtenção de benefícios duradouros por meio do gerenciamento dos aspectos humanos dessas mudanças.
 
-**Gerenciamento de mudanças organizacionais** tem como objetivo garantir que as mudanças em uma organização sejam de maneira contínua e bem-sucedida, visando a obtenção de benefícios duradouros por meio do gerenciamento dos aspectos humanos dessas mudanças.
+Ela não deve ser confundida com a **Habilitação de Mudanças**, que pertence às práticas de gerenciamento de serviços:
+
+| Prática | Categoria | Foco |
+| :--- | :--- | :--- |
+| Gerenciamento de Mudanças Organizacionais | Práticas gerais de gerenciamento | Nível mais alto: aspectos humanos das mudanças na organização |
+| Habilitação de Mudanças | Práticas de gerenciamento de serviços | Mudanças específicas que você terá no serviço |
+
+> [!atenção] Pegadinha comum
+> É comum que questões de prova misturem essas duas práticas e seus processos. Muito cuidado com esse tipo de questão.
 
 ### Gerenciamento de Projetos
 
-**Gerenciamento de projetos** tem como objetivo garantir que todos os projetos de uma organização sejam entregues a contento. É um conceito básico.
+Esta prática, também de conceito básico, cuida da boa entrega dos projetos.
 
-`⏱ 17:00`
+> [!definicao] Gerenciamento de Projetos
+> Tem como objetivo garantir que todos os projetos de uma organização sejam entregues a contento.
 
-É o necessário. E por que todos os projetos de uma organização? Porque todos os projetos da sua organização vão trabalhar diretamente com o quê? Não somente com TI, mas eles influenciam na cocriação de valor.
+E por que *todos* os projetos da organização? Porque eles não trabalham somente com TI: todos influenciam na cocriação de valor.
 
-### Gerenciamento de Relacionamento vs. Gerenciamento de Fornecedores
+### Gerenciamento de Relacionamento e Gerenciamento de Fornecedores
 
-O **Gerenciamento de relacionamento** é muito diferente do gerenciamento de fornecedores, mas as pessoas costumam misturar ambas as abordagens em questões específicas. É importante anotar essa diferença para não errar.
+Estas duas práticas tratam dos vínculos da organização com outros entes, mas são muito diferentes entre si.
 
-> [!atenção]
-> Gerenciamento de relacionamento e gerenciamento de fornecedores são abordagens práticas distintas.
+> [!atenção] Práticas distintas
+> As pessoas costumam misturar as duas abordagens em questões específicas. Vale anotar a diferença para não errar.
 
 #### Gerenciamento de Relacionamento
 
-O **Gerenciamento de relacionamento** tem como objetivo estabelecer e nutrir os vínculos entre a organização e suas partes interessadas, nos níveis estratégico e tático.
+Esta prática cuida dos vínculos com as partes interessadas.
 
-> [!definicao]
-> **Gerenciamento de relacionamento**
-> Inclui a identificação, a análise, o monitoramento e a melhoria contínua dos relacionamentos com o ente e as partes interessadas.
+> [!definicao] Gerenciamento de Relacionamento
+> Tem como objetivo estabelecer e nutrir os vínculos entre a organização e suas partes interessadas, nos níveis estratégico e tático. Inclui a identificação, a análise, o monitoramento e a melhoria contínua dos relacionamentos com o ente e as partes interessadas.
 
-É possível que um desses entes seja um fornecedor, mas ele não entra no gerenciamento de relacionamento.
+É possível que um desses entes seja um fornecedor, mas ele não entra no gerenciamento de relacionamento. Para ele existe uma prática própria, vista a seguir.
 
 #### Gerenciamento de Fornecedores
 
-Quando falamos do gerenciamento de fornecedores, o objetivo é garantir que os fornecedores de uma organização e seus níveis de desempenho sejam gerenciados — ou sejam gerenciados, na verdade — adequadamente para oferecer suporte a produtos e serviços de qualidade contínua.
+Esta prática cuida do desempenho de quem fornece para a organização.
 
-Para entender a diferença, é preciso analisar o foco de cada gerenciamento:
+> [!definicao] Gerenciamento de Fornecedores
+> Tem como objetivo garantir que os fornecedores de uma organização e seus níveis de desempenho sejam gerenciados adequadamente para oferecer suporte a produtos e serviços de qualidade contínua.
+
+#### Comparando as duas práticas
+
+A diferença fica clara quando se analisa o foco de cada gerenciamento:
 
 | Aspecto | Gerenciamento de Relacionamento | Gerenciamento de Fornecedores |
 | :--- | :--- | :--- |
-| **Foco Principal** | Fazer com que as partes interessadas se relacionem de forma adequada com a minha organização. | Garantir que o fornecedor esteja dentro do carro comigo, sendo um fornecedor parceiro. |
+| **Foco principal** | Fazer com que as partes interessadas se relacionem de forma adequada com a minha organização. | Garantir que o fornecedor esteja "dentro do carro comigo", sendo um fornecedor parceiro. |
 | **Objetivo** | Nutrir os vínculos entre a organização e suas partes interessadas (estratégico e tático). | Assegurar que o fornecedor consiga oferecer o suporte completo a produtos e serviços de qualidade contínua. |
 | **Ação** | Gerenciar o relacionamento em si. | Garantir o desempenho e o suporte do fornecedor. |
 

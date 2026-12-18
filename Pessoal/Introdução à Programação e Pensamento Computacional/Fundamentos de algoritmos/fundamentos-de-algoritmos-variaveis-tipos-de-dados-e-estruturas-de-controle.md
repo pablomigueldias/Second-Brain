@@ -33,93 +33,183 @@ conceitos: [Algoritmo, Variável, Constante, Tipos de Dados Primitivos, Numéric
 
 ## Conteúdo
 
-`⏱ 00:00`
+### Visão geral da aula
 
-É muito bem. Nossa terceira aula é focada nos fundamentos de algoritmos.
+Esta terceira aula trata dos **fundamentos de algoritmos**: os conceitos básicos, como variáveis, tipos de dados, instruções e condições, que vão auxiliar na construção de um algoritmo.
 
-O foco desta aula é passar conceitos básicos, como variáveis, tipos de dados, instruções, condições e toda a gama de conceitos que vão auxiliar na construção de um algoritmo.
+O conteúdo está dividido em sete etapas:
 
-A estrutura do conteúdo será a seguinte:
+| Etapa | Assunto |
+|---|---|
+| 1 | Tipologia e variáveis |
+| 2 | Instruções primitivas |
+| 3 | Estruturas condicionais e operadores |
+| 4 | Estrutura de repetição |
+| 5 | Vetores e matrizes |
+| 6 | O que são funções |
+| 7 | Instruções de entrada e saída |
 
-- A primeira etapa é sobre tipologia e variáveis.
-- Na segunda, estaremos falando de instruções primitivas.
-- Na terceira etapa, estruturas condicionais e operadores.
-- Quarta, estrutura de repetição.
-- Quinta, vetores e matrizes.
-- Sexta, o que são funções.
-- E na sétima, instruções de entrada e saída.
+Começamos pela primeira: tipologia e variáveis.
 
-Vamos começar pela tipologia e variáveis.
+### A função do computador
 
-Qual é a função do computador? É processar as informações que nós passamos para ele. Essas informações são compostas por dois tipos de conteúdos:
+A função do computador é **processar as informações** que passamos para ele. Essas informações são compostas por dois tipos de conteúdo: dados e instruções.
 
-1. Os dados. São dados puros, o objeto de manipulação e de processamento do computador.
-2. As instruções. São as normativas, os diretivos utilizados pelo computador para executar determinadas ações que irão processar aqueles dados.
+> [!definicao] Dados
+> São os dados puros, o objeto de manipulação e de processamento do computador.
 
-Essa é a função do computador. Os dados são tratados e processados, mas quais são os tipos existentes? Temos o numérico, os caracteres e os lógicos. Esses são os tipos primitivos, os tipos básicos de dados.
+> [!definicao] Instruções
+> São as normativas, as diretivas utilizadas pelo computador para executar determinadas ações, que irão processar os dados.
 
-O tipo mais comum é o numérico, onde temos os inteiros e os reais. Podemos usar tipos como `int`, `long` ou `float` para representar números reais. Cada um tem sua peculiaridade, mas vamos focar em inteiros e reais.
+```mermaid
+flowchart LR
+    A["Dados"] --> C["Computador processa"]
+    B["Instruções"] --> C
+    C --> D["Dados tratados e processados"]
+```
 
-Os inteiros são todos os números positivos ou negativos que não possuem casas decimais.
+Se os dados são tratados e processados, a pergunta seguinte é: quais tipos de dados existem?
 
-Os reais são todos os números que compõem o nosso espectro de tipo numérico, sendo positivos e negativos com casas decimais.
+### Tipos primitivos de dados
 
-O caractere é tudo aquilo que não representa um número. Até o próprio número pode ser um caractere. As letras têm uma representação específica por aspas duplas. Para designar, por exemplo, "programação", isso seria uma *string*, e não apenas um caractere.
+Os **tipos primitivos** são os tipos básicos de dados, que servem para classificar o conteúdo que o computador manipula. São três: numérico, caractere e lógico.
 
-Um caractere tem um limite de tamanho. Quando utilizamos esse tipo de dado na programação, o computador acaba convertendo para um valor numérico, visto que ele entende como zero e um em qualquer instrução. Qualquer instrução que passamos via linguagem de programação, quando compilada e levada para um código de mais baixo nível, será interpretada pelo computador como zero e um.
+| Tipo | O que representa |
+|---|---|
+| **Numérico** | Números inteiros e reais |
+| **Caractere** | Tudo aquilo que não representa um número (embora até o próprio número possa ser um caractere) |
+| **Lógico** (booleano) | Verdadeiro ou falso |
 
-Além dos tipos numérico e caractere, temos o booleano, o lógico. Ele está atrelado à lógica booleana, e dentro dela, temos apenas dois tipos de resultados possíveis: verdadeiro ou falso.
+#### Numérico
 
-Verdadeiro seria 1, e falso seria 0. Dentro do português estruturado, seria ponto `V` ou ponto `S` para verdadeiro, e ponto `F` ou ponto `N` para falso.
+O tipo numérico é o mais comum e se divide em inteiros e reais.
 
-Assim, definimos os tipos de dados existentes.
+> [!definicao] Inteiros
+> Todos os números positivos ou negativos que não possuem casas decimais.
 
-Quando queremos utilizar esses dados dentro de um programa, como fazemos isso? Através de variáveis.
+> [!definicao] Reais
+> Todos os números que compõem o nosso espectro de tipo numérico, positivos e negativos, com casas decimais.
 
-O que é uma variável? É um tipo de estrutura mutável. Ela pode variar em seu valor, ela é inconstante. Ela pode receber, pode ser sobrescrita, pode receber mais de um valor e modificar seu conteúdo.
+Podemos usar tipos como `int`, `long` ou `float` para representar números reais. Cada um tem sua peculiaridade, mas o foco aqui fica em inteiros e reais.
 
-Ela é instável, incerta. Ela irá receber um valor que não se sabe qual, mas sabe o tipo.
+#### Caractere
 
-`⏱ 05:40`
+O caractere é tudo aquilo que não representa um número. Ainda assim, até o próprio número pode ser um caractere.
 
-Uma variável é uma estrutura que irá receber um tipo de dado, mas que não tem certeza do seu valor. Por exemplo, a variável pode assumir qualquer um dos valores de um determinado conjunto de valores, contudo ela está restrita ao seu tipo.
+As letras têm uma representação específica: as **aspas duplas**.
 
-Se uma variável é do tipo numérico, ela vai receber numérico. Se é do tipo `string`, ela vai receber `string`, e assim por diante.
+> [!exemplo] Caractere ou string?
+> Para designar a palavra `"programação"`, temos uma **string**, e não apenas um caractere.
 
-Vamos supor: `a + b = c` e `a - b = d`. Neste caso, `c` vai receber o somatório de `a` e `b`, e `d` vai receber a subtração de `a` e `b`. Eu sei que o tipo é, mas eu não tenho certeza do valor que irei receber. Isto é uma variável.
+Um caractere tem um limite de tamanho. Quando utilizamos esse tipo de dado na programação, o computador acaba convertendo-o para um valor numérico, pois entende qualquer instrução como zero e um.
 
-Pensa numa variável como uma caixinha dentro de uma sucessão de armários, em que ela vai identificar um determinado conteúdo, um determinado dado e o tipo daquele dado. Essa daí seria uma analogia interessante para você identificar o que é uma variável.
+Isso vale para tudo o que escrevemos: qualquer instrução passada via linguagem de programação, quando compilada e levada para um código de mais baixo nível, será interpretada pelo computador como zero e um.
+
+```mermaid
+flowchart LR
+    A["Instrução em linguagem de programação"] --> B["Compilação"]
+    B --> C["Código de mais baixo nível"]
+    C --> D["Zero e um"]
+```
+
+#### Lógico (booleano)
+
+O tipo **booleano**, ou lógico, está atrelado à lógica booleana, na qual há apenas dois resultados possíveis: verdadeiro ou falso.
+
+| Resultado | Valor | No português estruturado |
+|---|---|---|
+| Verdadeiro | `1` | ponto `V` ou ponto `S` |
+| Falso | `0` | ponto `F` ou ponto `N` |
+
+Com isso, estão definidos os tipos de dados existentes. Falta saber como utilizá-los dentro de um programa, e é para isso que servem as variáveis.
+
+### Variáveis
+
+A variável é o meio pelo qual utilizamos os dados dentro de um programa.
+
+> [!definicao] Variável
+> Estrutura mutável que recebe um tipo de dado, mas cujo valor não é certo. Ela pode assumir qualquer um dos valores de um determinado conjunto, contudo está restrita ao seu tipo.
+
+A variável é inconstante: pode receber um valor, ser sobrescrita, receber mais de um valor e modificar seu conteúdo. É também instável, incerta: não se sabe qual valor ela irá receber, mas se sabe o tipo.
+
+Esse tipo funciona como um limite. Se a variável é do tipo numérico, vai receber numérico; se é do tipo `string`, vai receber `string`, e assim por diante.
+
+> [!exemplo] Tipo conhecido, valor incerto
+> Vamos supor:
+>
+> ```text
+> a + b = c
+> a - b = d
+> ```
+>
+> - `c` recebe o somatório de `a` e `b`;
+> - `d` recebe a subtração de `a` e `b`.
+>
+> Sei qual é o tipo, mas não tenho certeza do valor que irei receber. Isto é uma variável.
+
+> [!exemplo] Analogia: a caixinha no armário
+> Pense na variável como uma caixinha dentro de uma sucessão de armários. Ela identifica um determinado conteúdo, ou seja, um determinado dado e o tipo daquele dado.
 
 ### Nomenclatura e Tipos de Variáveis
 
-O nome da variável segue regras, ou, melhor dizendo, boas práticas. O ideal é que você atribua um ou mais caracteres, ou seja, que você dê sentido para aquela variável. Não simplesmente atribua `x` ou `x.igual a x`.
+O nome da variável serve para dizer o que ela guarda e segue regras ou, melhor dizendo, **boas práticas**:
 
-Pode colocar matrícula, CPF ou então e-mail. Esses nomes de variáveis devem dizer algo, que significa uma coisa, sem espaços em branco. É vedada a utilização de palavras reservadas de uma determinada linguagem de programação.
+- atribua um ou mais caracteres que deem sentido à variável, em vez de simplesmente `x` ou `x.igual a x`;
+- escolha nomes que digam algo, que signifiquem uma coisa, como matrícula, CPF ou e-mail;
+- não use espaços em branco.
 
-Uma variável pode receber caracteres, números, inclusive também tipo booleano.
+> [!atenção] Palavras reservadas
+> É vedada a utilização de palavras reservadas de uma determinada linguagem de programação.
 
-Alguns exemplos de nomes possíveis para uma variável são: `x2`, `nome_de_usuário`, `underline_telefone`, `user12`, `z4`. Não quer dizer que seriam bons nomes. Acho que o único aqui é `nome_usuário` e `telefone` que quer dizer alguma coisa.
+Quanto ao conteúdo, uma variável pode receber caracteres, números e também o tipo booleano.
+
+> [!exemplo] Nomes possíveis
+> - `x2`
+> - `nome_de_usuário`
+> - `underline_telefone`
+> - `user12`
+> - `z4`
+>
+> Serem possíveis não quer dizer que sejam bons nomes. Os únicos aqui que querem dizer alguma coisa são `nome_usuário` e `telefone`.
 
 ### Papel da Variável: Ação e Controle
 
-Dentro desse contexto, a variável possui um papel. Ela pode ser de ação ou pode ser de controle.
+Dentro do algoritmo, a variável possui um papel, que pode ser de ação ou de controle.
 
-*   **Ação:** É quando ela modifica o estado do algoritmo, o estado do programa.
-*   **Controle:** É quando ela é utilizada para controle de alguma estrutura, de alguma estrutura dentro do algoritmo, do programa, ou então dentro de alguma equação.
+| Papel | Quando ocorre |
+|---|---|
+| **Ação** | Quando ela modifica o estado do algoritmo, o estado do programa |
+| **Controle** | Quando ela é utilizada para controle de alguma estrutura dentro do algoritmo ou do programa, ou então dentro de alguma equação |
 
 ### Constantes vs. Variáveis
 
-Temos associado à variável o fato de ela ser inalterável, ou seja, o que não muda, a variável. Na verdade, tudo aquilo que é fixo ou estável, isso daqui já é uma constante e não uma variável.
+A constante serve para guardar o que não muda. Tudo aquilo que é fixo ou estável já é uma constante, e não uma variável.
 
-Existem alguns tipos de constantes que podemos estar definindo, e podemos utilizar uma variável para definir uma constante. Por exemplo, eu posso dar o nome da minha variável de `pi` e `pi` recebe um valor que não será modificado: `3.14`. Outra variável recebe o nome de `Phi` e ela vai receber `1.618`.
+> [!definicao] Constante
+> Valor inalterável, diferente da variável, que pode, sim, variar.
 
-E aí eu vou ter uma variável que vai receber uma variável chamada `recebido`. E aí uma constante `0.10`. Essa daqui vai ser sempre se manter desse jeito, a não ser que eu modifique.
+| | Variável | Constante |
+|---|---|---|
+| **Valor** | Pode variar | Inalterável |
+| **Natureza** | Inconstante, instável | Fixa, estável |
 
-A ideia da constante é ser inalterável, diferente da variável que pode sim variar.
+Existem alguns tipos de constantes que podemos definir, e podemos utilizar uma variável para definir uma constante.
+
+> [!exemplo] Constantes definidas a partir de variáveis
+> | Nome | Valor recebido |
+> |---|---|
+> | `pi` | `3.14` |
+> | `Phi` | `1.618` |
+>
+> O valor de `pi` não será modificado.
+>
+> Há também o caso de uma variável que recebe outra variável, chamada `recebido`, e uma constante `0.10`. Essa constante vai sempre se manter desse jeito, a não ser que eu a modifique.
 
 ### Processamento de Dados
 
-Qual o objetivo que os dados são tratados e processados? As instruções, o que são? São exatamente as operações que vão processar esses dados. Para falar disso, nós vamos para a próxima etapa.
+Os dados existem para ser tratados e processados, e quem faz isso são as **instruções**: exatamente as operações que vão processar esses dados.
+
+Elas são o assunto da próxima etapa.
 
 ## Relacionado
 

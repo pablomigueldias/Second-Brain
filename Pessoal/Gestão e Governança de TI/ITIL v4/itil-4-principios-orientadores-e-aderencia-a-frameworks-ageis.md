@@ -33,13 +33,13 @@ conceitos: [Princípios Orientadores, Sistema de Valor de Serviço (SVS), Foco n
 
 ## Mapa da aula
 
-| ⏱ | Assunto | Prova |
-|---|---|---|
-| `00:00` | Princípios Orientadores: definição e características | ▪▪▪ |
-| `04:00` | Descrição dos Princípios Orientadores | ▪▪ |
-| `08:00` | Otimização, automação e aderência ágil | ▪▪▪ |
-| `12:00` | Lean, DevOps e ITIL ↔ Manifesto Ágil | ▪▪ |
-| `15:40` | Conclusão da relação ITIL ↔ Ágil | ▪ |
+| Assunto | Prova |
+|---|---|
+| Princípios Orientadores: definição e características | ▪▪▪ |
+| Descrição dos Princípios Orientadores | ▪▪ |
+| Otimização, automação e aderência ágil | ▪▪▪ |
+| Lean, DevOps e ITIL ↔ Manifesto Ágil | ▪▪ |
+| Conclusão da relação ITIL ↔ Ágil | ▪ |
 
 > [!nota] `▪▪▪` a aula disse que cai · `▪▪` dá para cobrar · `▪` contexto
 
@@ -98,133 +98,205 @@ O valor "Indivíduos e interações, ao invés de processos e ferramentas" do Ma
 
 ## Conteúdo
 
-`⏱ 00:00`
-
-Olá, concurseiros de plantão! Quem nos fala é o professor Gabriel Pacheco. Vamos seguir e conversar um pouco agora sobre os nossos **Princípios Orientadores**. Eles são um dos componentes do nosso sistema de valor de serviços, então é preciso prestar muita atenção nisso.
-
 ### Princípios Orientadores
 
-Os **Princípios Orientadores** são, na verdade, recomendações e orientações. Eu gosto sempre de encarar os princípios, quando trabalhamos com o conteúdo de um *framework*, como pilares. Fica mais fácil de pensar neles, porque a partir do momento em que você fura um princípio, você não está mais fazendo aquilo que é desejado dentro de um respectivo *framework*. Isso é bem interessante de parar para pensar.
-
-Quando falamos de um sistema de valor de serviço, não é um sistema de valor de serviço para todos os serviços. Você vai estruturar, mapear, decompor e descrever o seu respectivo serviço. A partir do momento em que esse serviço estiver muito bem estruturado, ele terá um sistema de valor de serviço que é aplicável a ele.
-
-Esses princípios, inclusive, como componente do seu sistema de valor de serviço, terão que estar ali. Eles precisam estar presentes naquele serviço quando você estiver trabalhando com ele.
+Os **Princípios Orientadores** são recomendações que guiam a organização no trabalho com serviços. Eles são um dos componentes do **sistema de valor de serviços** da ITIL, por isso merecem muita atenção.
 
 > [!definicao] Princípios Orientadores
 > Uma recomendação que claramente orienta uma organização em todas as circunstâncias, independente de mudanças em seus objetivos, metas, estratégias, tipos de gestão ou estrutura de gerenciamento.
 
-> [!atenção]
-> Essa definição já caiu inúmeras vezes em provas, tanto de forma literal quanto da sua própria interpretação.
+> [!atenção] Definição recorrente em prova
+> Essa definição já caiu inúmeras vezes em provas, tanto de forma literal quanto pela sua interpretação.
 
-A independência da aplicabilidade dos seus princípios orientadores está relacionada, literalmente, à estrutura em que você está trabalhando. Ou seja, independente da estrutura ou da organização em que você estiver trabalhando (seja com ITIL, com gerenciamento de serviços), você precisa prestar atenção e olhar para os seus princípios orientadores.
+#### Princípios como pilares
 
-Eles deverão ser:
--   **Universais e duradouros:** Se são universais, são aplicáveis a qualquer situação. Se são duradouros, o princípio perdura no decorrer de um período.
--   **Interagir entre si:** Eles dependem um do outro.
--   **Sempre revistos de acordo com a situação:** Caso contrário, não surtirão efeito na organização. Se você estiver fazendo algo que não esteja direcionado a um princípio com o qual está trabalhando, provavelmente não estará executando o que deve ser feito dentro da ITIL. A interpretação é bem simples.
+Uma boa forma de entender os princípios de um *framework* é encará-los como pilares. A partir do momento em que você fura um princípio, deixa de fazer aquilo que é desejado dentro daquele *framework*.
+
+#### Onde eles entram no serviço
+
+Não existe um único sistema de valor de serviço que valha para todos os serviços. Primeiro, você estrutura, mapeia, decompõe e descreve o seu serviço. Quando ele estiver muito bem estruturado, terá um sistema de valor de serviço aplicável a ele.
+
+Como os princípios são um componente desse sistema, precisam estar presentes no serviço sempre que você trabalhar com ele.
+
+```mermaid
+flowchart LR
+    A["Estruturar, mapear, decompor e descrever o serviço"] --> B["Serviço bem estruturado"]
+    B --> C["Sistema de valor de serviço aplicável a ele"]
+    C --> D["Princípios orientadores presentes no serviço"]
+```
+
+#### Características dos princípios
+
+A aplicação dos princípios independe da estrutura ou da organização em que você trabalha, seja com ITIL, seja com gerenciamento de serviços. Em qualquer caso, é preciso olhar para eles.
+
+Para isso, eles deverão ser ou fazer o seguinte:
+
+| Característica | O que significa |
+| :--- | :--- |
+| **Universais** | São aplicáveis a qualquer situação. |
+| **Duradouros** | Perduram no decorrer de um período. |
+| **Interagir entre si** | Dependem um do outro. |
+| **Sempre revistos de acordo com a situação** | Caso contrário, não surtirão efeito na organização. |
+
+> [!atenção] Como interpretar
+> Se você estiver fazendo algo que não esteja direcionado a um princípio com o qual está trabalhando, provavelmente não estará executando o que deve ser feito dentro da ITIL.
 
 ### Descrição dos Princípios Orientadores
 
-Agora, vamos ver a descrição de cada um desses princípios orientadores para entender o que cada um deles significa.
+Conhecida a ideia geral, vejamos o que cada princípio significa.
 
--   **Foco no valor:** Tudo que o provedor de serviço faz precisa endereçar, direta ou indiretamente, valor para o cliente, para a organização e para suas partes interessadas. Caso contrário, teremos o consumo de tempo e de recursos de forma desnecessária, pois o serviço precisa...
+#### Foco no valor
 
-`⏱ 04:00`
+Este princípio garante que todo o trabalho do provedor se justifique pelo valor que gera.
 
-O serviço precisa agregar valor ao cliente.
+> [!definicao] Foco no valor
+> Tudo que o provedor de serviço faz precisa endereçar, direta ou indiretamente, valor para o cliente, para a organização e para suas partes interessadas.
 
-Uma vez, em uma aula de mentoria, uma das mãos falou: "Pacheco, já sei. Se estiver falando sobre ITIL, o negócio é **foco no valor** para o cliente o tempo todo."
+Sem isso, há consumo desnecessário de tempo e de recursos, pois o serviço precisa agregar valor ao cliente.
 
-Tudo que você estiver fazendo, pensando ou estruturando, qualquer tipo de serviço que estiver desenhando ou prestando, deve de alguma forma atender às necessidades do cliente, gerando valor.
+Tudo o que você fizer, pensar ou estruturar, em qualquer tipo de serviço que estiver desenhando ou prestando, deve de alguma forma atender às necessidades do cliente, gerando valor.
 
-### Começar de onde está
+> [!exemplo] O resumo de uma aula de mentoria
+> Em uma aula de mentoria, alguém concluiu: "Pacheco, já sei. Se estiver falando sobre ITIL, o negócio é **foco no valor** para o cliente o tempo todo."
 
-Não comece algo do zero sem considerar o que já está disponível para ser alavancado. Às vezes, as pessoas querem refazer, redesenhar ou reestruturar um serviço completo, e isso não é necessário.
+#### Começar de onde está
 
-O que você tiver em mãos, comece a trabalhar e lidar com aquilo. Se você estiver estruturando um serviço ou lidando com ele, provavelmente os serviços atuais, processos, programas, projetos e pessoas podem ser usados para criar o resultado desejado.
+Este princípio serve para aproveitar o que já existe.
 
-### Progredir interativamente com feedback
+> [!definicao] Começar de onde está
+> Não comece algo do zero sem considerar o que já está disponível para ser alavancado.
 
-Existe uma diferença entre as palavras "iterativo" e "interativo". Quando você fala de "iterativo", está falando de forma cíclica.
+Às vezes, as pessoas querem refazer, redesenhar ou reestruturar um serviço completo, e isso não é necessário. Comece a trabalhar com o que você tem em mãos.
+
+Ao estruturar um serviço ou lidar com ele, provavelmente será possível usar, para criar o resultado desejado, os atuais:
+
+- serviços;
+- processos;
+- programas;
+- projetos;
+- pessoas.
+
+#### Progredir interativamente com feedback
+
+Partindo do que já existe, o passo seguinte é avançar aos poucos, ouvindo as áreas. Este princípio traz a necessidade de organizar o trabalho em porções menores e gerenciáveis, com feedback antes, durante e depois, realizando interações.
 
 > [!atenção] Não confunda "iterativo" com "interativo"
-> "Iterativo" (sem o 'n') refere-se a um processo cíclico. Neste princípio, "interativamente" significa progredir tendo interações com as áreas.
+> Há diferença entre as duas palavras:
+> - **Iterativo** (sem o "n") refere-se a um processo cíclico.
+> - **Interativamente**, neste princípio, significa progredir tendo interações com as áreas.
 
-Este princípio está falando especificamente de você progredir tendo interações com as áreas. Ele nos traz a necessidade de organizar o trabalho em porções menores e gerenciáveis, com feedback antes, durante e depois, realizando interações.
+```mermaid
+flowchart LR
+    A["Trabalho em porções menores e gerenciáveis"] --> B["Feedback antes"]
+    B --> C["Feedback durante"]
+    C --> D["Feedback depois"]
+```
 
-### Colaborar e promover visibilidade
+#### Colaborar e promover visibilidade
 
-Pessoas e papéis certos facilitam a melhor aceitação dos esforços, oferecem maior relevância com melhores informações para a tomada de decisão e aumentam a probabilidade de sucesso em longo prazo.
+Este princípio trata de envolver as pessoas certas e de tornar visível o que é entregue. Pessoas e papéis certos:
 
-É preciso promover a colaboração não somente entre as equipes, mas também a visibilidade do que está sendo entregue por elas.
+- facilitam a melhor aceitação dos esforços;
+- oferecem maior relevância, com melhores informações para a tomada de decisão;
+- aumentam a probabilidade de sucesso em longo prazo.
 
-### Pensar e trabalhar holisticamente
+Não basta, portanto, promover a colaboração entre as equipes: é preciso também dar visibilidade ao que está sendo entregue por elas.
 
-É preciso reconhecer os diferentes níveis de complexidade dos sistemas que poderão exigir processos cognitivos diversos para tomada de decisão.
+#### Pensar e trabalhar holisticamente
 
-> [!atenção] Palavras-chave importantes
-> As palavras "**holística**", "independente", "evolutiva" e "valor" são muito fortes e aparecem o tempo todo. Fique atento a elas para encontrar os itens corretos na prova.
+Este princípio serve para enxergar a organização por inteiro. É preciso reconhecer os diferentes níveis de complexidade dos sistemas, que poderão exigir processos cognitivos diversos para a tomada de decisão.
 
 > [!definicao] Holístico
 > Conhecer um assunto ou tópico sob todas as perspectivas, observando a organização sob todos os ângulos e diferentes níveis de complexidade dos sistemas com os quais você estiver lidando.
 
-### Manter de forma simples e prática
+> [!atenção] Palavras-chave importantes
+> As palavras "**holística**", "**independente**", "**evolutiva**" e "**valor**" são muito fortes e aparecem o tempo todo. Fique atento a elas para encontrar os itens corretos na prova.
 
-`⏱ 08:00`
+#### Manter de forma simples e prática
+
+Este princípio orienta a chegar ao resultado pelo caminho mais enxuto.
 
 > [!definicao] Manter de forma simples e prática
-> Não significa fazer algo simplista, fácil ou que não exige esforço. Diz respeito a usar sempre o menor número de etapas para realizar um objetivo, através de uma mentalidade voltada ao resultado. O resultado é produzir soluções práticas que proporcionem resultados valiosos.
+> Usar sempre o menor número de etapas para realizar um objetivo, através de uma mentalidade voltada ao resultado, isto é, produzir soluções práticas que proporcionem resultados valiosos.
+
+> [!atenção] Simples não é simplista
+> O princípio não significa fazer algo simplista, fácil ou que não exige esforço.
 
 > [!exemplo] Resolução de problemas e perfeccionismo
-> Por experiência própria em gestão e governança, se você tem um problema muito grande a ser resolvido, a primeira hipótese de resolução que você levantou provavelmente resolverá boa parte dele. Não é necessário buscar o perfeccionismo ou uma "super solução" que faça tudo. Você pode ter certeza disso.
+> Pela experiência do professor em gestão e governança, diante de um problema muito grande, a primeira hipótese de resolução levantada provavelmente resolverá boa parte dele. Não é necessário buscar o perfeccionismo ou uma "super solução" que faça tudo.
+
+#### Otimizar e automatizar
+
+Este princípio serve para melhorar o trabalho e usar a tecnologia a favor das pessoas.
 
 > [!definicao] Otimizar e automatizar
 > Tornar algo tão eficaz e útil quanto for possível, buscando a otimização no maior grau que seja razoável.
 
-A tecnologia, inclusive, é o que foi falado sobre a tecnologia dentro da dimensão relacionada à tecnologia. Ela pode ajudar a assumir tarefas frequentes e repetitivas, permitindo que as pessoas assumam papéis de tomadas de decisões mais completas e complexas. Ou seja, a tecnologia entra nesse exato momento com a otimização do processo. Ela lida justamente com aquilo que era uma tarefa operacional repetitiva, que a pessoa tinha que fazer todo dia. Ao invés de deixar essa pessoa realizando esse tipo de tarefa ou atividade diariamente, você coloca a tecnologia para fazer o que ela estava fazendo e permite que essa pessoa evolua em algum tipo de atividade adicional, em uma linha de raciocínio mais eficaz para a própria organização.
+Aqui reaparece o que foi visto na dimensão relacionada à tecnologia. Ela pode assumir tarefas frequentes e repetitivas, permitindo que as pessoas assumam papéis de tomada de decisões mais completas e complexas. É nesse momento que a tecnologia entra na otimização do processo.
 
-> [!atenção]
-> A otimização com tecnologia, liberando pessoas para tarefas mais complexas, já foi questão de prova.
+> [!exemplo] A tarefa operacional de todo dia
+> Uma pessoa executa diariamente uma tarefa operacional repetitiva. Em vez de mantê-la nessa atividade, você coloca a tecnologia para fazer o que ela fazia. A pessoa, então, pode evoluir em algum tipo de atividade adicional, em uma linha de raciocínio mais eficaz para a própria organização.
+
+```mermaid
+flowchart LR
+    A["Tarefa operacional repetitiva"] --> B["Tecnologia assume a tarefa"]
+    B --> C["Pessoa liberada"]
+    C --> D["Decisões mais completas e complexas"]
+```
+
+> [!atenção] Já foi questão de prova
+> A otimização com tecnologia, liberando pessoas para tarefas mais complexas, já foi cobrada.
 
 ### Aderência da ITIL 4 a Frameworks Ágeis
 
-Outro ponto, quando se fala dos princípios aplicáveis a serviços dentro da organização, é a aderência muito forte da **ITIL 4** com frameworks ágeis. Existe um cruzamento de conhecimento muito forte. Quem já estudou abordagens ágeis, inclusive o `Manifesto Ágil`, vai lembrar. Há um cruzamento muito grande entre os princípios da ITIL e os valores do próprio `Manifesto Ágil`. Isso é bem interessante.
+Os princípios também explicam a aderência muito forte da **ITIL 4** aos frameworks ágeis. Há um grande cruzamento entre os princípios da ITIL e os valores do `Manifesto Ágil`, que quem já estudou abordagens ágeis vai reconhecer.
 
-> [!atenção]
+> [!atenção] A aderência é real
 > É comum que questões de prova abordem a aderência da ITIL aos processos, abordagens e métodos ágeis. Muitos erram essa questão, mas a aderência é real e gigantesca dentro do conteúdo de princípios.
 
-A ITIL 4 traz agora uma abordagem realizada no contexto mais amplo de experiência do cliente, fluxos de valor e transformação digital.
+#### O contexto mais amplo da ITIL 4
 
-> [!atenção]
-> A abordagem da ITIL 4 no contexto de experiência do cliente, fluxos de valor e transformação digital já caiu em prova e pegou muitos de surpresa. Essa informação está no conteúdo de princípios aplicáveis da ITIL.
+A ITIL 4 traz uma abordagem realizada em um contexto mais amplo, que envolve:
 
-Além disso, a ITIL 4 adota novas maneiras de trabalhar como `Lean`, `Agile` e `DevOps`. Isso é muito cabível. O **Lean** prega que você consiga entregar aquilo que o seu cliente está desejando.
+- experiência do cliente;
+- fluxos de valor;
+- transformação digital.
 
-`⏱ 12:00`
+> [!atenção] Já pegou muitos de surpresa
+> A abordagem da ITIL 4 nesse contexto de experiência do cliente, fluxos de valor e transformação digital já caiu em prova. Essa informação está no conteúdo de princípios aplicáveis da ITIL.
 
-O Lean prega que você consiga entregar aquilo que o seu cliente está desejando, utilizando os recursos que você tem dentro do tempo necessário. Ou seja, de forma enxuta. Isso é uma linha de raciocínio, uma linha de pensamento Lean.
+Além disso, a ITIL 4 adota novas maneiras de trabalhar, como `Lean`, `Agile` e `DevOps`.
 
-### DevOps
+#### Lean
 
-Quando trabalhamos com **DevOps**, o que é o DevOps? Muita gente fala que DevOps é framework, mas não é.
+> [!definicao] Lean
+> Linha de pensamento que prega entregar aquilo que o seu cliente está desejando, utilizando os recursos que você tem, dentro do tempo necessário. Ou seja, de forma enxuta.
+
+#### DevOps
+
+O **DevOps** serve para unir as áreas em torno de uma entrega ágil.
 
 > [!definicao] DevOps
-> DevOps literalmente é uma nova forma de pensar em que você coloca todas as áreas, todos os departamentos, todas as coordenações envolvidas em uma entrega ágil para que, por exemplo, a área de infraestrutura, segurança e desenvolvimento trabalhem de forma unificada.
+> Uma nova forma de pensar em que você coloca todas as áreas, todos os departamentos e todas as coordenações envolvidas em uma entrega ágil.
 
-Isso tem tudo a ver com a necessidade que nós temos de entregar produtos que entreguem valor quando você estiver falando sobre nossos serviços.
+> [!exemplo] Áreas trabalhando de forma unificada
+> As áreas de infraestrutura, segurança e desenvolvimento passam a trabalhar de forma unificada.
+
+> [!atenção] DevOps não é framework
+> Muita gente fala que DevOps é framework, mas não é.
+
+Essa forma de pensar tem tudo a ver com a necessidade de entregar produtos que gerem valor quando falamos dos nossos serviços.
 
 ### Cruzamento entre Manifesto Ágil e ITIL
 
-Dali em diante, nós temos um cruzamento perfeito entre os valores que nós temos do Manifesto Ágil e os nossos princípios norteadores da ITIL.
+Vistas as novas maneiras de trabalhar, podemos comparar diretamente os valores do Manifesto Ágil com os princípios norteadores da ITIL. O cruzamento entre eles é perfeito.
 
-> [!atenção]
-> O cruzamento entre os valores do Manifesto Ágil e os princípios norteadores da ITIL já foi cobrado em prova.
-
-De onde eles tiraram isso? Eles tiraram literalmente do nosso conteúdo de princípios aplicáveis ao gerenciamento de serviços que nós temos no nosso sistema de valor de serviços.
+> [!atenção] Já foi cobrado em prova
+> O cruzamento entre os valores do Manifesto Ágil e os princípios norteadores da ITIL já caiu em prova. A cobrança sai literalmente do conteúdo de princípios aplicáveis ao gerenciamento de serviços, que faz parte do sistema de valor de serviços.
 
 #### Valores do Manifesto Ágil
 
-Os valores que nós temos no Manifesto Ágil são:
+O **Manifesto Ágil** expressa seus valores por comparação: um item é mais valorizado do que o outro.
 
 | Valor do Manifesto Ágil | Em vez de |
 | :---------------------- | :-------- |
@@ -233,41 +305,44 @@ Os valores que nós temos no Manifesto Ágil são:
 | Colaboração do cliente  | Negociação de contrato |
 | Resposta a mudanças     | Seguimento de um plano |
 
-Eles completam no Manifesto Ágil (para quem já estudou ou, se não estudou, só digitar `manifesto ágil` na internet, vai aparecer para vocês) que, mesmo reconhecendo a importância dos itens que nós temos à direita, nós valorizamos muito mais os itens da esquerda.
+> [!atenção] Os itens da direita também importam
+> O Manifesto Ágil completa que, mesmo reconhecendo a importância dos itens à direita, valorizamos muito mais os itens da esquerda.
 
-Por isso que eles falam aqui para a gente:
-- Indivíduos e interações, ao invés de processos e ferramentas.
-- Software funcionando, ao invés de documentação abrangente.
-- Colaboração do cliente, ao invés de negociação de contrato.
-- Resposta a mudanças, ao invés de seguimento de um plano.
+Para consultar o texto, basta digitar `manifesto ágil` na internet.
 
 #### Relação entre Manifesto Ágil e ITIL
 
-Quando eu pego o primeiro valor do Manifesto Ágil: "Indivíduos e interações, ao invés de processos e ferramentas", ele tem uma relação muito forte com os dois princípios da ITIL: "manter de forma simples e prática" e "começar de onde está". Eu vou manter de forma simples, eu vou começar de onde eu estou, ao invés de ficar colado ali no uso de processo e ferramenta para que as coisas aconteçam.
+Cada valor do Manifesto Ágil se relaciona com princípios da ITIL:
 
-Considerando "Software funcionando, ao invés de documentação abrangente", qual a minha ideia principal? Alguém aqui, quando encomenda o desenvolvimento de um software, quer saber de documentação logo de início? A entrega principal mais importante que eu tenho do software é a documentação?
+| Valor do Manifesto Ágil | Princípios da ITIL relacionados |
+| :--- | :--- |
+| Indivíduos e interações, ao invés de processos e ferramentas | Manter de forma simples e prática; começar de onde está |
+| Software funcionando, ao invés de documentação abrangente | Foco no valor; pensar e trabalhar holisticamente |
+| Colaboração do cliente, ao invés de negociação de contrato | Foco no valor; colaborar e promover visibilidade |
+| Resposta a mudanças, ao invés de seguimento de um plano | Progredir interativamente com feedback; manter de forma simples e prática |
+
+##### Indivíduos e interações
+
+A relação aqui é muito forte com dois princípios. Você mantém as coisas de forma simples e começa de onde está, ao invés de ficar preso ao uso de processos e ferramentas para que as coisas aconteçam.
+
+##### Software funcionando
+
+Quem encomenda o desenvolvimento de um software quer saber de documentação logo de início? A documentação é a entrega mais importante? A ideia principal é que o valor está no software em funcionamento, o que leva a **foco no valor** e a **pensar e trabalhar holisticamente**.
 
 > [!exemplo] A analogia do carro
-> Alguém compra carro por conta do manual? Eu compro o carro, eu fui [inaudível] do manual, eu vou conseguir o carro, mas sim, me deixe, eu vou conseguir e vou conseguir o carro factories e sou [inaudível] H fly, eu vou conseguir tudo [inaudível] para poder andar no carro. Eu compro o carro para poder sentir o valor daquele carro. Não é assim que acontece? É isso que ele está falando aqui para a gente: Software funcionando, ao invés de documentação abrangente.
+> Alguém compra um carro por causa do manual? O manual vem com o carro, mas a compra é feita para poder andar nele e sentir o seu valor. É a mesma ideia de software funcionando, ao invés de documentação abrangente.
 
-Os princípios norteadores aplicáveis à ITIL são:
-- Foco no valor.
-- Pensar e trabalhar holisticamente.
+##### Colaboração do cliente
 
-Em relação ao Manifesto Ágil, o valor "colaboração do cliente, ao invés de negociação de contrato", novamente aparece para a gente aqui "foco no valor" e aparece também "colaborar e promover visibilidade".
+Aparece novamente o **foco no valor**, agora acompanhado de **colaborar e promover visibilidade**.
 
-Já o valor do Manifesto Ágil "resposta à mudança, ao invés de seguimento de um plano", se alinha com os nossos princípios norteadores da ITIL, que são:
-- Progredir interativamente.
-- Feedback.
-- Manter.
+##### Resposta a mudanças
 
-`⏱ 15:40`
+Este valor se alinha com **progredir interativamente**, dar **feedback** e **manter as coisas de forma simples e prática**.
 
-Os princípios norteadores da ITIL aplicáveis à ITIL são progredir interativamente, dar feedback e manter [as coisas] de forma simples e prática.
+Esses são os princípios norteadores da ITIL e o seu cruzamento com o Manifesto Ágil.
 
-Esses são os nossos princípios norteadores da ITIL.
-
-O professor Gabriel Pacheco vai ficando por aqui.
+*Aula do professor Gabriel Pacheco, voltada a concurseiros.*
 
 ## Relacionado
 

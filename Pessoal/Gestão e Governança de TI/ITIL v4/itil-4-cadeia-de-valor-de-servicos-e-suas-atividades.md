@@ -33,11 +33,11 @@ conceitos: [Cadeia de Valor de Serviços, Sistema de Valor de Serviço (SVS), Pr
 
 ## Mapa da aula
 
-| ⏱ | Assunto | Prova |
-|---|---|---|
-| `00:00` | Introdução e conceito da Cadeia | ▪▪ |
-| `04:00` | Regras, melhoria e componentes SVS | ▪▪ |
-| `07:40` | Atividades da Cadeia e distinções | ▪▪▪ |
+| Assunto | Prova |
+|---|---|
+| Introdução e conceito da Cadeia | ▪▪ |
+| Regras, melhoria e componentes SVS | ▪▪ |
+| Atividades da Cadeia e distinções | ▪▪▪ |
 
 > [!nota] `▪▪▪` a aula disse que cai · `▪▪` dá para cobrar · `▪` contexto
 
@@ -96,67 +96,83 @@ As atividades são: Engajamento, Obtenção e construção (quando for o caso), 
 
 ## Conteúdo
 
-`⏱ 00:00`
+### Contexto: a `ITIL` em concursos
 
-Olá, concurseiros de plantão! Quem vos fala é o professor Gabriel Pacheco. Vamos seguir no curso aqui, espero que estejam gostando. Espero realmente que estejam gostando muito desse curso, porque ele literalmente traz aquele compilado ideal do que foi cobrado historicamente em relação ao conteúdo de `ITIL`.
+Esta nota reúne o que foi cobrado historicamente sobre `ITIL` em concursos públicos, com foco na cadeia de valor de serviços da `ITIL 4`. O material é do curso do professor Gabriel Pacheco.
 
-Tanto na `ITIL V2`, `ITIL V3`, desde a época que eu comecei a dar aula para concursos públicos, quanto o que nós temos na `ITIL 4`, inclusive as características que eu já peguei na `ITIL V3` em diversas questões. Isso para poder responder e trabalhar com os senhores da `ITIL 4` depois que foi lançado, tudo bem? A `ITIL 4` foi lançada em 2019, e eles começaram a trabalhar com ela em 2020 em provas de concursos públicos. Então, temos diversos anos de experiência para poder apresentar para vocês esse conteúdo.
+O conteúdo cobrado passa por três versões:
 
-Espero que realmente estejam gostando. Acabou as aulas? O que eu quero que vocês façam? Sentem e respondam questões! É isso que eu quero de vocês, porque o curso está completíssimo em relação ao conteúdo que vem sendo cobrado.
+| Versão | Relação com as provas |
+| :--- | :--- |
+| `ITIL V2` | Cobrada historicamente, desde a época em que o professor começou a dar aula para concursos |
+| `ITIL V3` | Também cobrada historicamente; características vistas em diversas questões ajudam a responder e trabalhar a `ITIL 4` |
+| `ITIL 4` | Lançada em 2019; começou a aparecer em provas de concursos públicos em 2020 |
+
+> [!atenção] Depois das aulas, questões
+> O curso está completo em relação ao conteúdo que vem sendo cobrado. Terminadas as aulas, o passo seguinte é sentar e responder questões.
 
 ### Cadeia de Valor de Serviços
 
-Agora é hora de a gente trabalhar com a nossa **cadeia de valor de serviços**.
+A cadeia de valor de serviços é o elemento central do sistema de valor de serviço e serve para gerar valor para o serviço. É nela que tudo gira e acontece, e por isso é o conteúdo mais importante dentro desse sistema.
 
 > [!definicao] Cadeia de Valor de Serviços
-> É o conteúdo mais importante dentro do sistema de valor de serviços, sendo o elemento central para gerar valor para o serviço. É onde tudo vai girar e acontecer.
-> >
-> A `ITIL` retirou a ideia do ciclo de vida de serviço para implementar uma cadeia de valor, ou seja, uma cadeia evolutiva de valor para o serviço, independente de se trabalhar de forma cíclica ou não.
-> >
-> Seu foco é ter um modelo operacional que descreva as principais atividades necessárias para responder à demanda e facilitar a realização do valor através da criação e gerenciamento de produtos e serviços.
-> >
-> É o elemento central funcional do sistema de valor de serviço, onde suas atividades utilizam combinações de práticas da `ITIL` para converter insumos em produtos.
+> A **cadeia de valor de serviços** é o elemento central funcional do sistema de valor de serviço. Suas atividades utilizam combinações de práticas da `ITIL` para converter insumos em produtos.
+>
+> Seu foco é ter um modelo operacional que descreva as principais atividades necessárias para:
+> - responder à demanda;
+> - facilitar a realização do valor, por meio da criação e do gerenciamento de produtos e serviços.
 
-Todas aquelas práticas que nós temos na `ITIL`, agrupadas em três grupos, três categorias de práticas, serão então trabalhadas de que forma aqui dentro? Elas serão implementadas, serão trabalhadas de maneira que você compõe a sua cadeia de valor de serviço para poder ter o desejado valor para o seu cliente.
+#### Do ciclo de vida à cadeia de valor
+
+A `ITIL` retirou a ideia do ciclo de vida de serviço e implementou, em seu lugar, uma cadeia de valor: uma cadeia evolutiva de valor para o serviço, independentemente de se trabalhar de forma cíclica ou não.
+
+#### Onde entram as práticas
+
+As práticas da `ITIL` são agrupadas em três categorias. Elas são implementadas e trabalhadas de maneira a compor a cadeia de valor de serviço, para que o cliente receba o valor desejado.
 
 ### Regras de Utilização da Cadeia de Valor
 
-Temos algumas regras para a sua utilização. Use com moderação, literalmente.
+As regras de utilização dizem por qual atividade cada tipo de ação deve passar. Elas servem para que a cadeia de valor seja implementada de maneira adequada.
 
-- Todas as interações de entrada e saída com partes externas à cadeia de valor são realizadas em **engajamento**. Isso quer dizer que são realizadas via envolvimento de ambas as partes. Esse é o ponto focal aqui, que você já tem colocado como regra para que a sua cadeia de valor acabe sendo implementada de maneira adequada.
-- Todos os novos recursos são obtidos através da obtenção e da construção, ou seja, você pode comprar ou você pode fazer você próprio, para que você tenha um recurso.
+| O que se quer fazer | Por onde passa | O que significa |
+| :--- | :--- | :--- |
+| Interagir com partes externas à cadeia (entrada e saída) | **Engajamento** | A interação é realizada com o envolvimento de ambas as partes; é o ponto focal das regras |
+| Obter novos recursos | **Obtenção e construção** | Você pode comprar o recurso ou fazê-lo você próprio |
+| Planejar, em todos os níveis | **Plano** | Não se age sem um plano específico pré-definido |
+| Melhorar, em todos os níveis | **Melhoria** | As melhorias são iniciadas e gerenciadas por meio de melhorias |
 
 > [!atenção] Composição de Serviços
 > Um serviço é composto de recursos. É fundamental lembrar dessas características para acertar as questões da prova.
 
-- O planejamento em todos os níveis é realizado via plano.
+#### Por que dizer que "o planejamento é via plano"?
 
-Você vai falar assim: "Nossa, aqui..."
+A regra parece óbvia, mas não é tanto assim. O framework está comunicando que não se pode agir de forma desesperada, simplesmente fazendo as coisas sem um plano específico pré-definido.
 
-`⏱ 04:00`
-
-O planejamento em todos os níveis é realizado via plano. Isso não é tão óbvio assim. O framework está nos dizendo que não se pode agir de forma desesperada, simplesmente fazendo as coisas sem um plano específico pré-definido. É exatamente isso que ele está comunicando, e é muito cabível que isso esteja explícito, principalmente em um framework do tamanho da `ITIL`.
+É muito cabível que isso esteja explícito, principalmente em um framework do tamanho da `ITIL`.
 
 ### Melhoria Contínua e a Cadeia de Valor de Serviço
 
-As melhorias em todos os níveis são iniciadas e gerenciadas por meio de melhorias que, inclusive, seguem o que a `APACHECO` tem como componente no `SVS`: a melhoria continuada.
+A melhoria aparece em dois lugares: como componente do sistema de valor de serviço e como atividade dentro da cadeia de valor.
 
-Quando falamos da nossa **Cadeia de Valor de Serviço**, esse desenho, essa imagem, essa parte gráfica, apresenta os componentes que temos. É fundamental decorar onde cada componente está, pois eles cobram isso na sua prova.
+As melhorias em todos os níveis são iniciadas e gerenciadas por meio de melhorias. Elas seguem, inclusive, o que a `APACHECO` tem como componente no `SVS`: a melhoria continuada.
 
 > [!definicao] SVS (Sistema de Valor de Serviço)
-> O **SVS** (Sistema de Valor de Serviço) possui a característica de melhoria continuada, garantindo que ela seja muito bem orientada e direcionada ao planejamento estratégico institucional da organização.
+> O **SVS** possui a característica de melhoria continuada, garantindo que ela seja muito bem orientada e direcionada ao planejamento estratégico institucional da organização.
 
-Dentro da própria **Cadeia de Valor de Serviço**, existe uma atividade específica que é a de melhorar aquele serviço.
+Já dentro da própria cadeia de valor de serviço, existe uma atividade específica: a de melhorar aquele serviço.
+
+> [!atenção] Decore a posição dos componentes
+> A representação gráfica da cadeia de valor de serviço apresenta os seus componentes. É fundamental decorar onde cada um está, pois isso é cobrado na prova.
 
 ### Componentes e Fluxo da Cadeia de Valor de Serviço
 
-Quais são os componentes que temos na **Cadeia de Valor de Serviço**? Tudo começa, conforme já vimos anteriormente, com uma **demanda**.
+O fluxo da cadeia mostra como um pedido do cliente se transforma em valor. Tudo começa com uma demanda.
 
 > [!definicao] Demanda
-> Um desejo ou uma necessidade de um cliente que precisa ser atendido. O cliente entra com a demanda, e a organização precisa trabalhar com ela para gerar valor.
+> A **demanda** é um desejo ou uma necessidade de um cliente que precisa ser atendido. O cliente entra com a demanda, e a organização precisa trabalhar com ela para gerar valor.
 
-> [!exemplo] O Fluxo da Demanda ao Valor na Cadeia de Valor de Serviço
-> Para que a demanda gere valor para o cliente, a **Cadeia de Valor de Serviço** envolve as seguintes atividades:
+> [!exemplo] O Fluxo da Demanda ao Valor
+> Para que a demanda gere valor para o cliente, a cadeia de valor de serviço envolve as seguintes atividades:
 > - Engajamento
 > - Obtenção e construção (quando for o caso)
 > - Desenho de transição (quando for o caso)
@@ -164,85 +180,118 @@ Quais são os componentes que temos na **Cadeia de Valor de Serviço**? Tudo com
 >
 > Essas atividades utilizam entradas de produtos e resultam na geração de produtos e serviços.
 
-Quais são as duas regras que temos da **Cadeia de Valor de Serviço**?
-- Tudo que você for planejar é via plano.
-- Tudo que você for melhorar é via melhoria.
+```mermaid
+flowchart LR
+    A["Demanda"] --> B["Engajamento"]
+    B --> C["Atividades, quando for o caso: obtenção e construção, desenho de transição, entrega e suporte"]
+    C --> D["Produtos e serviços"]
+    D --> E["Valor para o cliente"]
+```
+
+Duas regras valem para toda a cadeia:
+
+- tudo que você for **planejar** é via plano;
+- tudo que você for **melhorar** é via melhoria.
 
 ### Regras e Alertas Essenciais
 
 > [!atenção] Não Confunda Conceitos na Prova
-> Nunca confunda os componentes do **Sistema de Valor de Serviço** (SVS) com os princípios orientadores aplicáveis à `ITIL`, nem com os componentes da **Cadeia de Valor de Serviço**.
-> Eles perguntarão isso na sua prova, inclusive as quatro dimensões. Por isso, é importante ter uma visão muito aberta e ramificada. A utilização de um mapa mental é muito bem-vinda nesse tipo de situação.
+> Nunca confunda estes conjuntos, pois a diferença entre eles é perguntada na prova:
+> - os componentes do **Sistema de Valor de Serviço** (SVS);
+> - os princípios orientadores aplicáveis à `ITIL`;
+> - os componentes da **Cadeia de Valor de Serviço**;
+> - as quatro dimensões.
+>
+> Por isso, é importante ter uma visão muito aberta e ramificada. Um mapa mental é muito bem-vindo nesse tipo de situação.
 
-### Aprofundando nas Atividades da Cadeia de Valor de Serviço
+### As Atividades da Cadeia de Valor de Serviço
 
-Não é só isso que eles vão cobrar. Agora, precisamos entrar em cada uma dessas atividades. Cada uma das atividades realizadas dentro da nossa **Cadeia de Valor de Serviço** precisa ser trabalhada de forma adequada.
+A prova não cobra só os componentes e as regras: também cobra cada atividade realizada dentro da cadeia, que precisa ser trabalhada de forma adequada. Esta é a visão geral dos objetivos, detalhados em seguida:
 
-`⏱ 07:40`
+| Atividade | Objetivo em poucas palavras |
+| :--- | :--- |
+| Planejar | Entendimento compartilhado da visão, do status atual e da direção de melhoria |
+| Melhorar | Melhoria contínua de produtos, serviços e práticas |
+| Engajar | Boa compreensão das necessidades e engajamento contínuo das partes interessadas |
+| Desenho e Transição | Atender continuamente às expectativas de qualidade, custo, tempo e mercado |
+| Obter | Componentes de serviço disponíveis quando e onde necessário |
+| Entrega e Suporte | Provisão continuada dos produtos e serviços, com o suporte necessário |
 
-Cada uma dessas atividades que são realizadas dentro da nossa cadeia de valor de serviço precisa ser trabalhada aqui de forma adequada, como, por exemplo, **planejar**.
+As duas primeiras são planejar e melhorar, porque tudo que há na cadeia de valor de serviço precisa ser planejado e melhorado.
 
-### Planejar
+#### Planejar
 
-O objetivo de **planejar** é garantir um entendimento compartilhado da visão, status atual e direção de melhoria para todas as quatro dimensões em todos os produtos e serviços em toda a organização.
+**Planejar** é a atividade que alinha a organização sobre onde ela está e para onde vai. Seu objetivo é garantir um entendimento compartilhado da visão, do status atual e da direção de melhoria para todas as quatro dimensões, em todos os produtos e serviços, em toda a organização.
 
-As quatro dimensões agregam valor ao seu sistema de valor de serviço, de maneira que ele possa ser observado e acompanhado sob quatro perspectivas diferentes.
+As quatro dimensões agregam valor ao sistema de valor de serviço, pois permitem que ele seja observado e acompanhado sob quatro perspectivas diferentes.
 
-O planejamento considera insumos e entradas externas à cadeia de valor de serviço, como demandas, políticas, informações sobre serviços, componentes e desempenho atuais.
+O planejamento considera insumos e entradas externas à cadeia de valor de serviço, como:
 
-### Melhorar
+- demandas;
+- políticas;
+- informações sobre serviços;
+- componentes e desempenho atuais.
 
-Tudo que há na sua cadeia de valor de serviço precisa ser planejado e melhorado. Por isso, estamos começando com esses dois componentes.
+#### Melhorar
 
-O objetivo de **melhorar** é garantir a melhoria contínua de produtos, serviços e práticas ao longo de todas as atividades da cadeia de valor e das quatro dimensões do gerenciamento de serviços. Essa melhoria poderá e deverá aparecer em todas as ações e atividades da cadeia de valor e do sistema de valor de serviços.
+**Melhorar** é a atividade que mantém tudo em evolução. Seu objetivo é garantir a melhoria contínua de produtos, serviços e práticas ao longo de todas as atividades da cadeia de valor e das quatro dimensões do gerenciamento de serviços.
 
-Quando falamos da melhoria continuada no sistema de valor de serviços, a atividade de melhorar, dentro da cadeia de valor de serviços, existe para trazer insumos para a melhoria continuada.
+Essa melhoria poderá e deverá aparecer em todas as ações e atividades da cadeia de valor e do sistema de valor de serviços.
 
-| Conceito              | Foco                                                               | Propósito                                                                                             |
-| :-------------------- | :----------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------- |
-| **Melhorar** (atividade) | Específico no próprio serviço                                      | Trazer insumos para a melhoria continuada.                                                            |
-| Melhoria Continuada   | Valor agregado para uma missão, visão ou alcance de algo maior. | Melhoria de maneira mais abrangente, visando objetivos estratégicos.                                 |
+Ela não é o mesmo que a melhoria continuada do sistema de valor de serviços. A atividade de melhorar, dentro da cadeia, existe para trazer insumos para a melhoria continuada:
 
-### Engajar
+| Conceito | Foco | Propósito |
+| :--- | :--- | :--- |
+| **Melhorar** (atividade) | Específico no próprio serviço | Trazer insumos para a melhoria continuada |
+| **Melhoria Continuada** | Valor agregado para uma missão, visão ou alcance de algo maior | Melhoria de maneira mais abrangente, visando objetivos estratégicos |
 
-> [!exemplo] O conceito de Engajar
-> A palavra **engajar** não existia no português e veio do inglês `engagement`. Começou a ser utilizada por volta de 2011-2012 em alguns frameworks, inclusive em abordagens ágeis.
-> >
+#### Engajar
+
+**Engajar** é a atividade que cuida da relação com as partes interessadas. Dentro do `[inaudível]`, seu objetivo é prover:
+
+- uma boa compreensão das necessidades;
+- o engajamento contínuo de todas as partes interessadas;
+- transparência;
+- bom relacionamento com todas as partes interessadas.
+
+> [!exemplo] De onde vem a palavra "engajar"
+> A palavra não existia no português e veio do inglês `engagement`. Começou a ser utilizada por volta de 2011-2012 em alguns frameworks, inclusive em abordagens ágeis.
+>
 > `Engagement` diz respeito a conseguir trazer a participação de uma pessoa, fazendo com que ela seja responsável e comprometida com uma tarefa.
-> >
-> Pelo neologismo (formação de uma palavra no português a partir de uma língua estrangeira), `engagement` foi traduzido como engajar e é utilizado até hoje.
-> >
-> O sentimento que se deve ter ao ver essa palavra em qualquer framework é o de colocar uma pessoa ou organização para ser mais responsável, se comprometer mais e participar mais de um evento ou projeto.
+>
+> Por neologismo (formação de uma palavra no português a partir de uma língua estrangeira), `engagement` foi traduzido como engajar, termo utilizado até hoje.
+>
+> Ao ver essa palavra em qualquer framework, pense em colocar uma pessoa ou organização para ser mais responsável, se comprometer mais e participar mais de um evento ou projeto.
 
-Dentro do `[inaudível]`, a atividade de **engajar** tem como objetivo prover uma boa compreensão das necessidades e o engajamento contínuo de todas as partes.
+#### Desenho e Transição
 
-`⏱ 11:20`
-
-engajamento contínuo de todas as partes interessadas, transparência e bom relacionamento com todas as partes interessadas.
-
-### Desenho e Transição
-
-**Desenho e Transição** tem como objetivo garantir que produtos e serviços continuamente atendam às expectativas das partes interessadas, relacionadas à qualidade, custo, tempo e mercado.
+**Desenho e Transição** é a atividade de projetar uma solução e, posteriormente, transitá-la para o cliente. Seu objetivo é garantir que produtos e serviços continuamente atendam às expectativas das partes interessadas, relacionadas a qualidade, custo, tempo e mercado.
 
 > [!exemplo] O significado de "Desenho"
-> A palavra "Desenho", quando traduzida diretamente do inglês `design`, pode ser mal interpretada.
-> No contexto de projetos de Tecnologia da Informação, `design` é aplicada com o sentido de gerar ou arquitetar um projeto, visando a implementação de algo.
-> A tradução literal para "desenho" pode soar "tosca" e dificultar a compreensão.
+> A palavra "Desenho", traduzida diretamente do inglês `design`, pode ser mal interpretada. A tradução literal pode soar "tosca" e dificultar a compreensão.
+>
+> Em projetos de Tecnologia da Informação, `design` tem o sentido de gerar ou arquitetar um projeto, visando a implementação de algo.
+>
 > Portanto, ao encontrar o termo "Desenho" em qualquer *framework*, entenda-o como "projetar" algo para, posteriormente, transitar essa solução para o cliente.
 
-### Obter
+#### Obter
 
-**Obter** tem como objetivo garantir que os componentes de serviço estejam disponíveis quando e onde necessário e que atendam às especificações acordadas. Tudo que for entregue ou trabalhado é feito via obtenção ou via construção.
+**Obter** é a atividade que garante os componentes de que o serviço precisa. Seu objetivo é assegurar que eles estejam disponíveis quando e onde necessário e que atendam às especificações acordadas.
 
-### Entrega e Suporte
+Tudo que for entregue ou trabalhado é feito via obtenção ou via construção.
 
-**Entrega e Suporte** está relacionada à provisão continuada dos produtos e serviços, com as tarefas e ações de suporte necessárias para a realização do valor dentro das expectativas e necessidades dos clientes e usuários.
+#### Entrega e Suporte
+
+**Entrega e Suporte** é a atividade relacionada à provisão continuada dos produtos e serviços. Ela inclui as tarefas e ações de suporte necessárias para a realização do valor, dentro das expectativas e necessidades dos clientes e usuários.
+
+### Atividades Não São Etapas de Ciclo de Vida
 
 > [!atenção] Não confunda atividades com etapas de ciclo de vida
-> É de suma importância assimilar que, mesmo tendo termos como Desenho e Transição, Obter, Entrega e Suporte, e Planejamento, estas não devem ser interpretadas como etapas de um ciclo de vida.
-> Mesmo que "Desenho e Transição" lembre etapas que tínhamos na `ITIL V3 2011` no ciclo de vida de serviço, estas são, na verdade, atividades que podem ser realizadas dentro da cadeia de valor de serviço.
+> Mesmo com termos como Desenho e Transição, Obter, Entrega e Suporte, e Planejamento, estas **não** devem ser interpretadas como etapas de um ciclo de vida.
+>
+> "Desenho e Transição" pode lembrar etapas que existiam no ciclo de vida de serviço da `ITIL V3 2011`. Na `ITIL 4`, porém, trata-se de atividades que podem ser realizadas dentro da cadeia de valor de serviço.
+>
 > Elas representam combinações de diferentes práticas que poderão, de alguma forma, agregar valor, dependendo do que você estiver fazendo dentro do seu serviço.
-> Professor Gabriel Pacheco vai ficando por
 
 ## Relacionado
 

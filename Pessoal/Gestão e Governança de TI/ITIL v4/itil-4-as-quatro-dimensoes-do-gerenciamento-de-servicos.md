@@ -33,12 +33,12 @@ conceitos: [Gerenciamento de Serviços, Quatro Dimensões do Gerenciamento de Se
 
 ## Mapa da aula
 
-| ⏱ | Assunto | Prova |
-|---|---|---|
-| `00:00` | Quatro dimensões e visão holística | ▪▪▪ |
-| `04:00` | Detalhes das quatro dimensões | ▪▪ |
-| `08:20` | Fatores para trabalhar com fornecedores | ▪▪ |
-| `12:00` | Benefícios da computação em nuvem | ▪▪▪ |
+| Assunto | Prova |
+|---|---|
+| Quatro dimensões e visão holística | ▪▪▪ |
+| Detalhes das quatro dimensões | ▪▪ |
+| Fatores para trabalhar com fornecedores | ▪▪ |
+| Benefícios da computação em nuvem | ▪▪▪ |
 
 > [!nota] `▪▪▪` a aula disse que cai · `▪▪` dá para cobrar · `▪` contexto
 
@@ -99,175 +99,193 @@ Dois fatores são o foco estratégico (terceirizar funções de suporte não ess
 
 ## Conteúdo
 
-`⏱ 00:00`
-
-Olá, concurseiros de plantão! Aqui quem fala é o professor Gabriel Pacheco. Vamos seguir.
-
 ### As Quatro Dimensões do Gerenciamento de Serviços
 
-Agora é hora de conhecer as quatro dimensões do gerenciamento de serviços.
+As **quatro dimensões do gerenciamento de serviços** são quatro perspectivas para olhar o sistema de valor de serviço. Elas servem para apoiar as organizações a trabalhar com uma abordagem **holística** do gerenciamento de serviços.
 
-Se temos o sistema de valor de serviço, podemos olhar para o gerenciamento de serviços sob quatro perspectivas diferentes. Elas não andam soltas, não andam estanques. Você consegue olhar para essas quatro perspectivas, gerando o valor específico no serviço que deseja. Essa é a ideia principal dessas quatro dimensões.
-
-As quatro dimensões do gerenciamento de serviço apoiam as organizações a trabalharem com uma abordagem **holística** do gerenciamento de serviços.
-
-> [!atenção] Dica para a prova
-> Tudo que você for trabalhar com a ITIL é aplicável a qualquer organização.
-> Você sempre terá uma abordagem focada em uma visão holística.
+As quatro perspectivas não são soltas nem estanques. A ideia principal é olhar para todas elas em conjunto, gerando o valor específico desejado no serviço.
 
 > [!definicao] Visão Holística
-> É conseguir olhar para a organização de uma forma completa.
-> É a visão 360, se quiser chamar assim.
-> Em frameworks, chamamos de visão holística, que é literalmente uma visão completa do ambiente onde você está trabalhando, do ambiente com o qual precisa trabalhar.
-> Essa é a ideia principal de uma visão holística.
+> É a capacidade de olhar para a organização de forma completa, uma "visão 360".
+> Em frameworks, o termo designa literalmente uma visão completa do ambiente onde você está trabalhando e com o qual precisa trabalhar.
 
-A visão holística se aplica a todos os serviços gerenciados, bem como ao seu sistema de valor de serviço em geral.
-Olhe para o sistema de valor de serviço em geral, com sua governança, seus princípios e sua cadeia de valor, e observe-o sob essas quatro perspectivas:
+> [!atenção] Dica para a prova
+> - Tudo o que se trabalha com a ITIL é aplicável a **qualquer organização**.
+> - A abordagem é sempre focada em uma **visão holística**.
 
--   Organizações e Pessoas
--   Informação e Tecnologia
--   Parceiros e Fornecedores
--   Fluxo de Valor e Processos
+#### Onde as dimensões se aplicam
 
-De uma forma muito interessante, vocês verão que essas perspectivas são influenciadas por fatores externos. Todas as dimensões da ITIL 4 são influenciadas por fatores externos.
+A visão holística se aplica a todos os serviços gerenciados e também ao **sistema de valor de serviço** em geral, com sua governança, seus princípios e sua cadeia de valor. É esse conjunto que deve ser observado sob as quatro perspectivas:
 
-Esses fatores são:
--   Políticos
--   Econômicos
--   Sociais
--   Tecnológicos
--   Legais
--   Ambientais
+```mermaid
+flowchart LR
+    F["Fatores externos"] --> A["Organizações e Pessoas"]
+    F --> B["Informação e Tecnologia"]
+    F --> C["Parceiros e Fornecedores"]
+    F --> D["Fluxo de Valor e Processos"]
+    A --> V["Geração de valor"]
+    B --> V
+    C --> V
+    D --> V
+```
 
-Você trabalha sobre essas dimensões de maneira que tenha um produto mais focado na geração de valor. Geração de valor é um segredo de sucesso.
+#### Fatores externos
+
+Os **fatores externos** são as influências que vêm de fora e atingem **todas** as dimensões da ITIL 4. São seis:
+
+- Políticos
+- Econômicos
+- Sociais
+- Tecnológicos
+- Legais
+- Ambientais
+
+Trabalha-se sobre as dimensões de maneira a obter um produto mais focado na geração de valor, que é um segredo de sucesso.
 
 ### Dicas para Questões de Prova
 
-> [!atenção] Nomes das Dimensões
-> Não existe nenhuma perspectiva ou dimensão chamada "Organizações e Processos".
-> Não existe nenhuma perspectiva chamada "Informação e Fornecedores".
-> >
-> Os nomes são clássicos, claros e taxativos:
-> - Organizações e Pessoas
-> - Informação e Tecnologia
-> - Parceiros e Fornecedores
-> - Fluxo de Valor e Processos
-> >
-> Não existe outro nome a ser colocado nelas, nem o cruzamento de nomes.
+Os nomes das dimensões são clássicos, claros e taxativos. Saber exatamente quais são ajuda a reconhecer as alternativas que cruzam um nome com outro.
 
-`⏱ 04:00`
+> [!atenção] Nomes das dimensões
+> Não existe outro nome para elas, nem cruzamento de nomes.
+>
+> | Existem | Não existem |
+> |---|---|
+> | Organizações e Pessoas | "Organizações e Processos" |
+> | Informação e Tecnologia | "Informação e Fornecedores" |
+> | Parceiros e Fornecedores | |
+> | Fluxo de Valor e Processos | |
 
-Mas, se entenderam, vamos abrir cada uma delas e, mais especificamente, a parte de Parceiros e Fornecedores. Vou dar uma esticadinha adicional, porque as bancas já estão cobrando de forma bem tensa algumas características adicionais de parceiros e fornecedores.
+A seguir, cada dimensão é aberta em separado. **Parceiros e Fornecedores** recebe um aprofundamento adicional, porque as bancas já cobram de forma bem tensa algumas de suas características.
 
-É extremamente cabível. Afinal, parceiros e fornecedores, em diversos momentos, acabam entrando na sua organização como provedores daquele serviço. É mais do que claro que eles façam esse tipo de abordagem nas suas questões.
+Essa cobrança é cabível: em diversos momentos, parceiros e fornecedores entram na organização como provedores do próprio serviço.
 
 ### Organização e Pessoas
 
-Essa dimensão trata das pessoas. As pessoas compõem a gente, o elemento essencial e fundamental desta dimensão, trazendo à tona questões sobre habilidades e referências, assim como estilos de liderança e gerenciamento.
-
-As pessoas, o formato que elas trabalham, o formato que elas fazem as coisas na minha organização, vão influenciar de forma substancial o que é a minha organização. Isso tem que ser considerado ao iniciar um serviço, ao definir inicialmente um serviço.
+Esta dimensão trata das pessoas e serve para considerar como elas influenciam a organização e seus serviços.
 
 > [!definicao] Organização e Pessoas
-> A dimensão que trata das pessoas, elemento essencial e fundamental, e que traz à tona questões sobre habilidades, referências e estilos de liderança e gerenciamento.
+> Dimensão que trata das pessoas, seu elemento essencial e fundamental, e que traz à tona questões sobre habilidades, referências e estilos de liderança e gerenciamento.
+
+O formato em que as pessoas trabalham e fazem as coisas influencia de forma substancial o que a organização é. Por isso, esse aspecto tem de ser considerado já no início de um serviço, na sua definição inicial.
 
 ### Informação e Tecnologia
 
-Esta dimensão inclui as informações e conhecimentos necessários para a gestão dos serviços, bem como as tecnologias necessárias e os relacionamentos entre diferentes componentes do seu sistema de valor de serviço.
-
-A utilização de tecnologia, de forma adequada, vai apoiar a minha geração de valor de serviço.
+Esta dimensão reúne o que é preciso saber e o que é preciso usar para gerir os serviços.
 
 > [!definicao] Informação e Tecnologia
-> Inclui as informações e conhecimentos necessários para a gestão dos serviços, bem como as tecnologias necessárias e os relacionamentos entre diferentes componentes do seu sistema de valor de serviço.
+> Inclui as informações e os conhecimentos necessários para a gestão dos serviços, bem como as tecnologias necessárias e os relacionamentos entre os diferentes componentes do sistema de valor de serviço.
+
+Utilizada de forma adequada, a tecnologia apoia a geração de valor de serviço.
 
 ### Parceiros e Fornecedores
 
-Trata do relacionamento entre organizações envolvidas no projeto, desenvolvimento, implantação, entrega, suporte e melhoria contínua dos serviços, incluindo os contratos e outros acordos entre eles.
+Esta dimensão trata das relações com as outras organizações que participam do serviço ao longo de todo o seu ciclo.
 
-> [!atenção] O enfoque em Parceiros e Fornecedores é muito grande, muito grande mesmo, nos dias atuais. Podem ficar ligados nisso.
+> [!definicao] Parceiros e Fornecedores
+> Trata do relacionamento entre as organizações envolvidas no projeto, desenvolvimento, implantação, entrega, suporte e melhoria contínua dos serviços, incluindo os contratos e outros acordos entre elas.
+
+> [!atenção] Dimensão em destaque
+> O enfoque em Parceiros e Fornecedores é muito grande nos dias atuais. Fique ligado nisso.
+
+Os fatores que influenciam a estratégia com fornecedores são detalhados mais adiante, depois da quarta dimensão.
 
 ### Fluxo de Valor e Processos
 
-O conceito de **Fluxo de Valor** e **Processos** define as atividades, fluxos de trabalho, controles e procedimentos necessários para o atingimento dos objetivos acordados. Basicamente, está definindo como o trabalho vai acontecer, qual é o *workflow* e como ele está configurado com o qual vou trabalhar na minha organização.
+Esta dimensão define **como o trabalho vai acontecer**: qual é o *workflow* da organização e como ele está configurado.
 
-**Fluxo de Valor:**
-É a série de etapas que uma organização acaba executando para criar e entregar produtos e serviços aos consumidores.
+> [!definicao] Fluxo de Valor e Processos
+> Define as atividades, os fluxos de trabalho, os controles e os procedimentos necessários para atingir os objetivos acordados.
 
-**Processos:**
-É o conjunto de atividades interrelacionadas, como qualquer processo que temos dentro da área de gestão e dentro da área de tecnologia da informação, ou que interagem e que transformam entradas em saídas.
+Os dois conceitos que dão nome à dimensão são distintos:
 
-Os processos definem então a sequência das ações e suas dependências.
+| Conceito | O que é | Para que serve |
+|---|---|---|
+| **Fluxo de Valor** | Série de etapas que uma organização executa | Criar e entregar produtos e serviços aos consumidores |
+| **Processos** | Conjunto de atividades inter-relacionadas ou que interagem | Transformar entradas em saídas |
+
+A definição de processo é a mesma de qualquer processo das áreas de gestão e de tecnologia da informação. Os processos definem, então, a **sequência das ações e suas dependências**.
+
+```mermaid
+flowchart LR
+    E["Entradas"] --> P["Atividades inter-relacionadas"] --> S["Saídas"]
+```
 
 ### Revisão das Dimensões
 
-Existe alguma outra dimensão? Não. Quando estão cobrando as dimensões, eles estão falando exatamente dessas características. Eles pegam a respectiva dimensão e trazem a definição.
+Não existe nenhuma outra dimensão além dessas quatro. Quando as bancas cobram o tema, pegam a respectiva dimensão e trazem a sua definição, com exatamente as características vistas acima.
 
-O que eles têm feito é algo que já era antigo. Quando trabalhavam com questões de I2V3, era trabalhar exatamente com a decomposição de uma forma mais adequada, inclusive dos nossos fornecedores e provedores.
+Há também uma prática antiga, que já aparecia nas questões de I2V3: a decomposição mais adequada do tema, inclusive dos fornecedores e provedores. Daí a atenção especial à dimensão de Parceiros e Fornecedores.
 
-Diversos fatores podem influenciar a estratégia, e por isso é importante dar atenção especial à dimensão de Parceiros e Fornecedores.
+### Fatores que Influenciam a Estratégia de Fornecedores
 
-`⏱ 08:20`
+Diversos fatores podem influenciar a estratégia de uma organização ao decidir **trabalhar ou não com fornecedores**. O quadro abaixo dá a visão geral; em seguida, cada um é explicado.
 
-Diversos fatores podem influenciar a estratégia de uma organização ao trabalhar ou não com fornecedores. Há muitas coisas que podem influenciar a estratégia ao trabalhar com um fornecedor.
+| Fator | Ideia central |
+|---|---|
+| Foco estratégico | Concentrar-se na competência principal e terceirizar o que não é essencial |
+| Cultura corporativa | A forma como a empresa atua ao longo dos anos pesa na decisão |
+| Escassez de recursos | Faltam conhecimento, recursos ou habilidades internamente |
+| Custos | A economia gerada pode justificar a contratação |
+| Conhecimentos específicos | Contratar quem já sabe é menos arriscado do que aprender do zero |
+| Restrições externas | Regulamentações, códigos de conduta e outras restrições afetam a estratégia |
+| Padrões de demanda | Demanda variável pode tornar o fornecedor mais interessante |
 
-### Foco Estratégico
+#### Foco Estratégico
 
-O primeiro ponto é o foco estratégico, ou seja, focar na competência principal e terceirizar funções de suporte não essenciais a terceiros. É preciso ter essa definição clara.
+**Foco estratégico** é concentrar-se na competência principal e terceirizar a terceiros as funções de suporte não essenciais. Para isso, é preciso ter clara a definição do que é principal e do que é suporte.
 
-### Cultura Corporativa
+#### Cultura Corporativa
 
-A cultura corporativa envolve a forma como a empresa atua no decorrer dos anos. A cultura da sua corporação, com a qual você está lidando, com certeza influenciará a estratégia.
+**Cultura corporativa** é a forma como a empresa atua no decorrer dos anos. A cultura da corporação com a qual se está lidando certamente influenciará a estratégia.
 
-### Escassez de Recursos
+#### Escassez de Recursos
 
-A falta de conhecimento, recursos ou habilidades por parte da organização pode levar à contratação de um fornecedor. Se não há ninguém internamente que possa realizar uma tarefa, é necessário buscar um fornecedor externo.
+**Escassez de recursos** é a falta de conhecimento, recursos ou habilidades por parte da organização, o que pode levar à contratação de um fornecedor. Se ninguém internamente pode realizar uma tarefa, é necessário buscar um fornecedor externo.
 
-### Custos
+#### Custos
 
-A economia gerada pode levar à contratação de um fornecedor.
+O fator **custos** diz respeito à economia gerada, que pode levar à contratação de um fornecedor. É comum pensar que contratar um fornecedor sempre implica gastar mais dinheiro, mas isso nem sempre é verdade.
 
-> [!exemplo] Contratação de fornecedor e custos
-> Há uma concepção comum de que contratar um fornecedor sempre implica em gastar mais dinheiro. No entanto, isso nem sempre é verdade.
+> [!exemplo] Serviço de limpeza e TI
+> Contratar um fornecedor de serviços gerais de limpeza geralmente é mais barato do que contratar dois, três ou quatro empregados para realizar o mesmo serviço. Isso se deve a fatores como os direitos trabalhistas e a necessidade de gerenciar materiais de limpeza.
 >
-> Por exemplo, ao contratar um fornecedor de serviços gerais de limpeza para uma organização, geralmente é mais barato do que contratar dois, três ou quatro empregados para realizar o mesmo serviço. Isso se deve a fatores como direitos trabalhistas e a necessidade de gerenciar materiais de limpeza.
->
-> Esse princípio também se aplica à área de Tecnologia da Informação. Em muitos momentos, contratar um fornecedor para um serviço ou produto que agregará valor pode sair mais barato do que desenvolver a capacidade internamente.
+> O mesmo princípio vale para a Tecnologia da Informação: em muitos momentos, contratar um fornecedor para um serviço ou produto que agregará valor pode sair mais barato do que desenvolver a capacidade internamente.
 
-### Conhecimentos Específicos
+#### Conhecimentos Específicos
 
-É menos arriscado contratar um fornecedor com conhecimento em uma determinada área do que tentar aprender uma nova competência internamente.
+O fator **conhecimentos específicos** trata do risco: é menos arriscado contratar um fornecedor com conhecimento em determinada área do que tentar aprender uma nova competência internamente.
 
 > [!exemplo] A experiência do consultor Pacheco
 > Muitos tentam aprender e desenvolver novas competências internamente, mas acabam falhando.
 >
-> O professor Pacheco, que presta serviços de consultoria e treinamento em gestão de projetos (especialmente na administração pública), relata que é comum ser chamado para consultoria externa apenas quando as organizações já tentaram de todas as formas aprender e resolver o problema por conta própria, sem sucesso.
+> O professor Gabriel Pacheco presta serviços de consultoria e treinamento em gestão de projetos, especialmente na administração pública. Ele relata que é comum ser chamado apenas quando as organizações já tentaram de todas as formas aprender e resolver o problema por conta própria, sem sucesso.
 >
-> Nesses casos, o desespero leva ao pedido de ajuda externa para resolver o que não deu certo, muitas vezes quando a situação já está crítica.
+> Nesses casos, é o desespero que leva ao pedido de ajuda externa para resolver o que não deu certo, muitas vezes quando a situação já está crítica.
 
-### Restrições Externas
+#### Restrições Externas
 
-Restrições externas, como regulamentação ou política governamental, código de conduta do setor, e restrições sociais, políticas ou legais, podem afetar a estratégia de fornecedores.
+**Restrições externas** são limites vindos de fora da organização que podem afetar a estratégia de fornecedores:
 
-Além disso, os padrões de demanda também influenciam. Em uma demanda variável, a contratação de um fornecedor pode ser oportuna, mesmo que gere um gasto grande durante um certo período, sendo mais interessante do que ter uma infraestrutura própria robusta.
+- regulamentação ou política governamental;
+- código de conduta do setor;
+- restrições sociais, políticas ou legais.
 
-> [!atenção] Armazenamento de dados interno vs. fornecedor
-> Há uma crença de que ter toda uma estrutura de fornecimento, como armazenamento de dados, internamente na organização é mais econômico. No entanto, isso não é verdade nos dias atuais.
+#### Padrões de Demanda
 
-`⏱ 12:00`
+Os **padrões de demanda** também influenciam a decisão. Em uma demanda variável, contratar um fornecedor pode ser oportuno: mesmo que gere um gasto grande durante certo período, pode ser mais interessante do que manter uma infraestrutura própria robusta.
+
+> [!atenção] Armazenamento de dados: interno ou fornecedor?
+> Há uma crença de que manter internamente toda uma estrutura de fornecimento, como a de armazenamento de dados, é mais econômico. Isso não é verdade nos dias atuais.
 
 ### Computação Distribuída em Nuvem
 
-Nos dias atuais, eu comprovo para vocês. [inaudível] Se algum dia eu tiver aqui alguma aula ou algum curso, mostrando por que a gente trabalha com bancos de dados distribuídos, como por exemplo em Big Data, e como isso acaba acontecendo, mostro para vocês claramente:
+A computação distribuída em nuvem ilustra o ponto anterior: é uma alternativa a manter o armazenamento dentro da própria organização.
 
-> [!atenção]
-> Não viaje! Computação distribuída em nuvem é muito mais barata e segura do que aquela computação que você vai garantir dentro da sua instituição, dentro da sua organização de armazenamento.
+> [!atenção] Não viaje!
+> A computação distribuída em nuvem é **muito mais barata e segura** do que a computação de armazenamento garantida dentro da própria instituição.
 
-### Encerramento
-
-Vou ficando por aqui. Espero que tenham entendido como funcionam, nesse exato momento, as nossas quatro dimensões.
-
-Espero que tenham notado, inclusive, todas as dicas que eu dei para vocês de resolução de questões.
-
-Daqui a pouco eu volto com mais um pouquinho de conteúdo. Aquele grande abraço e até já!
+Segundo o professor, isso pode ser demonstrado claramente em uma aula ou curso sobre por que se trabalha com bancos de dados distribuídos, como em Big Data, e como isso acontece.
 
 ## Relacionado
 

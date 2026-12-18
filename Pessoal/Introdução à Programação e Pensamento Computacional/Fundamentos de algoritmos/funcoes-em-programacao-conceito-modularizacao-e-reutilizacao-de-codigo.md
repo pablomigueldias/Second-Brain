@@ -33,15 +33,25 @@ conceitos: [Função, Modularização, Subprograma, Subalgoritmo, Subrotina, Ass
 
 ## Conteúdo
 
-`⏱ 00:00`
+### O que são funções
 
-Muito bem. Vamos falar sobre o que são funções.
+Uma **função** é um trecho de código separado em um espaço próprio, que pode ser reutilizado sempre que o programa precisar dele.
 
-As funções vêm da ideia da matemática. A computação, na verdade, é muito baseada na matemática. Os matemáticos tiveram uma grande contribuição. O pai da computação, Alan Turing, era matemático. Temos aí muitas analogias, mas vamos seguir o conceito.
+A ideia vem da matemática, na qual a computação é muito baseada. Os matemáticos deram uma grande contribuição à área: o próprio pai da computação, Alan Turing, era matemático. Daí as muitas analogias entre os dois campos.
 
-#### Conceitos e Sinônimos
+#### A origem matemática
 
-As funções também têm outros nomes. Elas são conhecidas como:
+De forma geral, uma função conecta um elemento de um conjunto A a um elemento de um conjunto B. Ou seja, a partir do argumento que recebe, ela retorna um valor associado a ele.
+
+```mermaid
+flowchart LR
+    A["Elemento de A (argumento)"] --> F["Função"]
+    F --> B["Elemento de B (valor retornado)"]
+```
+
+#### Sinônimos
+
+As funções também são conhecidas por outros nomes:
 
 - Subprograma
 - Subalgoritmo
@@ -49,67 +59,102 @@ As funções também têm outros nomes. Elas são conhecidas como:
 - Método
 - Bloco
 
-O termo "método" está muito dentro do conceito de Programação Orientada a Objeto, mas todos são sinônimos e querem trazer a mesma ideia: a ideia de função. Quando falamos da técnica modular em lógica, associamos o conceito à função.
+O termo "método" é muito ligado à Programação Orientada a Objeto, mas todos são sinônimos e trazem a mesma ideia: a de função. Da mesma forma, quando se fala da **técnica modular** em lógica, o conceito associado é o de função.
 
-De forma geral, uma função implica que um elemento A seja conectado a um elemento de um conjunto B. Ou seja, a partir de um argumento que ela recebe, ela vai retornar um valor realmente associado a esse conceito.
+### Definição formal
 
-#### Definição Formal de Funções
+A definição formal diz o que uma função é dentro do código e qual é o seu papel.
 
-As funções ou subrotinas são blocos de instruções que realizam tarefas específicas. São trechos de código com objetivos específicos que podem ser chamados dentro do seu código principal.
+> [!definicao] Função (ou subrotina)
+> Bloco de instruções que realiza uma tarefa específica. É um trecho de código com objetivo específico, identificado por nome e parâmetros, que pode ser chamado dentro do código principal.
 
-Isso vem da ideia de decomposição de algoritmos, de você modular o seu algoritmo e torná-lo mais legível. Além disso, permite utilizar o reaproveitamento de código.
+Essa definição vem da **decomposição de algoritmos**: modular o algoritmo para torná-lo mais legível e permitir o reaproveitamento de código.
 
-##### Por que modularizar?
+### Por que modularizar?
 
-Algumas pessoas pensam: "Não é mais fácil fazer tudo junto? Deixa tudo lá bonitinho, tudo no mesmo local?" Para quem está iniciando, pode ser um pouco complicado, mas com o tempo você pega o jeito.
+**Modularizar** é dividir o código em funções, para que ele fique mais claro e reutilizável.
 
-A modularização traz vários benefícios:
+Uma dúvida comum é: "Não é mais fácil fazer tudo junto, deixar tudo no mesmo local?" Para quem está iniciando, modularizar pode ser um pouco complicado, mas com o tempo se pega o jeito.
 
-- O código fica mais claro e mais conciso.
-- Fica mais limpo e mais legível.
-- Permite a reutilização de código.
+Os benefícios são vários:
 
-Imagine que você tem uma mesma operação utilizada em pontos diferentes dentro do seu programa. Em vez de você copiar e colar aquele trecho de código, você utiliza uma função. O trecho vai ficar exatamente ali, e se você precisar fazer alguma alteração dentro dessa função, você só precisa alterar em um ponto, e não em N pontos distintos dentro do seu programa principal.
+- o código fica mais claro e mais conciso;
+- fica mais limpo e mais legível;
+- permite a reutilização de código.
 
-#### Componentes e Assinatura da Função
+> [!exemplo] A mesma operação em vários pontos
+> Imagine uma mesma operação utilizada em pontos diferentes do programa. Em vez de copiar e colar o trecho de código, você utiliza uma função.
+>
+> O trecho fica em um único lugar. Se for preciso alterá-lo, a mudança é feita em um ponto só, e não em N pontos distintos do programa principal.
 
-Voltando à definição formal, são blocos de instruções, códigos, e eles são identificados por nomes e parâmetros.
+| Situação | Copiar e colar | Usar uma função |
+|---|---|---|
+| Onde fica o trecho | Repetido em cada ponto de uso | Em um único lugar |
+| Como alterar | Em N pontos distintos | Em um ponto só |
 
-A **assinatura da função** é determinada pelo nome da função e pelos parâmetros que ela possui.
+### Componentes e assinatura
 
-O que está atrelado a uma função é:
+Os componentes são as partes que formam uma função e permitem identificá-la e usá-la.
 
-1.  **A definição:** O objetivo que ela possui.
-2.  **O nome da função:** O identificador que será usado para invocá-la.
-3.  **Os parâmetros:** As variáveis que ela vai utilizar.
+| Componente | O que é |
+|---|---|
+| **Definição** | O objetivo que a função possui |
+| **Nome da função** | O identificador usado para invocá-la |
+| **Parâmetros** | As variáveis que ela vai utilizar |
 
-É importante notar que essas variáveis são utilizadas apenas dentro da função e são destruídas no momento em que a função retorna o resultado para o programa principal. Elas são desalocadas da memória.
+Dois desses componentes, o nome e os parâmetros, formam a assinatura.
 
-#### Fluxo de Execução
+> [!definicao] Assinatura da função
+> É determinada pelo nome da função e pelos parâmetros que ela possui.
 
-O fluxo é o seguinte:
+> [!atenção] As variáveis só existem dentro da função
+> Essas variáveis são utilizadas apenas dentro da função. Elas são destruídas no momento em que a função retorna o resultado para o programa principal, ou seja, são desalocadas da memória.
 
-1.  Os dados são enviados para a função.
-2.  A função executa o processamento.
-3.  A função retorna o resultado esperado pela operação proposta.
+### Fluxo de execução
+
+O fluxo de execução mostra o caminho dos dados, do envio à função até o retorno do resultado:
+
+1. Os dados são enviados para a função.
+2. A função executa o processamento.
+3. A função retorna o resultado esperado pela operação proposta.
+
+```mermaid
+flowchart LR
+    A["Dados enviados"] --> B["Função executa o processamento"]
+    B --> C["Resultado retornado"]
+```
 
 A função efetivamente altera o estado do programa.
 
-Para finalizar, vamos determinar a sintaxe através de uma função e ver qual o ganho que temos ao fazer essa modificação.
+### Exemplo prático: média escolar
 
-`⏱ 05:00`
+Este exemplo mostra a sintaxe de uma função e o ganho que ela traz ao algoritmo: nesse caso, a reutilização de código.
 
-Este é um exemplo para estarmos sempre treinando. Estou utilizando a parte de média escolar para que possamos perceber o que essas modificações acarretam de ganho no nosso algoritmo, nesse caso, a reutilização de código.
+A função `média_escolar` funciona assim:
 
-Eu tenho a função `média_escolar` e eu inicializei uma variável com o resultado igual a zero. O meu resultado será nota 1 mais nota 2 dividido por 2.
+1. Inicializa a variável de resultado com zero.
+2. Calcula o resultado: nota 1 mais nota 2, dividido por 2.
+3. Retorna o resultado.
 
-O retorno... Ao invés de eu escrever exatamente isso aqui três vezes, eu chamo a função para os alunos distintos. Olha o ganho: estamos reutilizando o código. E se por acaso a minha média mudar? Ao invés de eu mudar em três locais diferentes, eu vou estar modificando apenas dentro da função. Eu tenho um ganho muito grande em termos de manutenção e de escrita de código.
+Em pseudocódigo:
 
-### O Conceito de Função
+```text
+função média_escolar(nota1, nota2)
+    resultado = 0
+    resultado = (nota1 + nota2) / 2
+    retorne resultado
+```
 
-A função é pegar um trecho de código em que você vai utilizá-lo algumas vezes e colocar em um espaço específico, modulando o seu código de maneira que você possa reutilizá-lo dentro do seu programa. É só isso.
+Em vez de escrever esse cálculo três vezes, basta chamar a função para os alunos distintos.
 
-Como vimos, existem diversos ganhos atrelados. Bora para a próxima etapa?
+> [!exemplo] E se o cálculo da média mudar?
+> Sem a função, seria preciso mudar o código em três locais diferentes. Com ela, a modificação é feita apenas dentro da função.
+>
+> O ganho é muito grande, tanto em manutenção quanto em escrita de código.
+
+### O conceito em uma frase
+
+Criar uma função é pegar um trecho de código que será utilizado algumas vezes e colocá-lo em um espaço específico, modulando o código para poder reutilizá-lo dentro do programa. É só isso, e os ganhos atrelados são diversos.
 
 ## Relacionado
 

@@ -1,161 +1,207 @@
-
 Link do conteúdo: [Casos de uso](https://www.youtube.com/watch?v=ePX-S4Leq7Y&list=PLucm8g_ezqNqCRGHGHoacCo6N1bfN7hXZ&index=4)
 
 ## O que são Casos de Uso
 
-Sistemas não existem de forma isolada. Há a interação com humos ou máquinas.
+Casos de uso descrevem o que um sistema deve fazer do ponto de vista de quem interage com ele. Eles são necessários porque sistemas não existem de forma isolada: há sempre a interação com humanos ou máquinas.
 
-De acordo com o Booch, Rumbaugh e Jacobson:
+> [!definicao] Caso de Uso
+> De acordo com Booch, Rumbaugh e Jacobson:
+>
+> "Um **Caso de Uso** especifica o comportamento de um sistema (ou parte), e é uma descrição de um conjunto de sequência de ações para produzir um resultado observável do valor de um ator"
 
-"Um Caso de Uso especifica o comportamento de um sistema (ou parte), e é uma descrição de um conjunto de sequência de ações para produzir um resultado observável do valo de um ator"
+Usamos casos de uso para captar o comportamento **pretendido** de um sistema, sem especificar como esse comportamento é implementado.
 
-Usamos casos de uso para captar o comportamento pretendido de um sistema, sem especificar como esses comportamento é implementado.
+### Características
 
----
+Um caso de uso executa uma quantidade específica de trabalho e realiza algo que seja de valor para um ator.
 
-Um caso de uso executa uma quantidade específica de trabalho, realizando algo que seja de valor para um ator, como o cálculo de um resultado, por exemplo.
+> [!exemplo] Trabalho com valor para o ator
+> O cálculo de um resultado.
 
-Casos de uso pode ter variantes - casos de uso que são versões especializadas de outros casos, incluídos como parte de outro caso de uso ou ainda que estendam o comportamento de um caso base.
+Casos de uso representam aspectos do comportamento de uma classe e modelam **requisitos**.
 
-Representam aspectos do comportamento de uma classe e modelam Requisitos.
+Eles também podem ter **variantes**, isto é, casos de uso que:
+
+- são versões especializadas de outros casos;
+- são incluídos como parte de outro caso de uso;
+- estendem o comportamento de um caso base.
+
+Essas três formas reaparecem adiante, na seção sobre relacionamentos.
 
 ## Aplicações dos Casos de Uso
 
-No geral, empregamos casos de uso com duas finalidades:
+No geral, empregamos casos de uso com duas finalidades: delimitar o que o sistema faz e descobrir quem interage com ele.
 
-1) Definir Escopo - Visualizar e entender as funcionalidades presentes no sistema
-2) Identificar Papéis - Identificar quem interage com o sistema e com quais funcionalidades essa interação ocorre
-3) Os casos de uso NÃO são empregados para:
-	- Detalhar a implementação de funcionalidades
+| Finalidade | O que permite |
+|---|---|
+| **Definir Escopo** | Visualizar e entender as funcionalidades presentes no sistema |
+| **Identificar Papéis** | Identificar quem interage com o sistema e com quais funcionalidades essa interação ocorre |
+
+> [!atenção] Para que NÃO servem
+> Os casos de uso NÃO são empregados para detalhar a implementação de funcionalidades.
 
 ## A Importância dos Casos de Uso
 
-- Permite que os especialistas do domínio especifiquem sua visão externa de modo que desenvolvedores possam construir a visão interna.
-- Permitem que os desenvolvedores abordem um elemento e o compreendam - como ele deve ser utilizado
-- Servem como base para testar cada elemento.
---- 
-## Casos de Uso: Assunto
+Casos de uso aproximam quem conhece o domínio de quem constrói o sistema, e ainda apoiam os testes:
 
-Um Assunto é uma classe descrita por um conjunto de casos de uso.
+- **Especialistas do domínio:** podem especificar sua visão externa, de modo que os desenvolvedores possam construir a visão interna.
+- **Desenvolvedores:** podem abordar um elemento e compreendê-lo, entendendo como ele deve ser utilizado.
+- **Testes:** os casos de uso servem como base para testar cada elemento.
 
-No geral, representa um sistema ou um subsistema
+## Assunto
 
-Cada caso de uso modela um comportamento dessa classe, e em conjunto, eles descrevem o comportamento completo do assunto.
+O assunto é aquilo que os casos de uso descrevem. No geral, representa um sistema ou um subsistema.
 
----
-## Casos de Uso: Nomes
+> [!definicao] Assunto
+> Um **Assunto** é uma classe descrita por um conjunto de casos de uso.
 
-Todo caso de uso possui um nome que o identifica e diferencia dos demais casos de uso do sistema.
+Cada caso de uso modela um comportamento dessa classe. Em conjunto, eles descrevem o comportamento completo do assunto.
 
-O nome é uma sequência de caracteres de texto, e deve ser único no pacote que o contém.
+## Nomes
 
-No geral, os nomes são expressões verbais ativas, que nomeiam um comportamento específico do sistema.
+Todo caso de uso possui um nome, que o identifica e o diferencia dos demais casos de uso do sistema.
 
-Exemplos de nomes de caso de uso:
+O nome é uma sequência de caracteres de texto e deve ser único no pacote que o contém. No geral, os nomes são **expressões verbais ativas**, que nomeiam um comportamento específico do sistema.
 
-- Fazer pedido
-- Pagar Fatura
-- Ler Sensor
+> [!exemplo] Nomes de casos de uso
+> - Fazer pedido
+> - Pagar Fatura
+> - Ler Sensor
 
----
-## O que são Atores
+## Atores
 
-Um caso de uso representa um requisito funcional do sistema, como um todo.
+Um caso de uso representa um requisito funcional do sistema como um todo e envolve a interação de atores com o sistema.
 
-Envolve a interação de atores com o sistema. Um Ator representa um conjunto de papéis que os usuários dos casos de uso desempenham ao interagir com eles.
+> [!definicao] Ator
+> Um **Ator** representa um conjunto de papéis que os usuários dos casos de uso desempenham ao interagir com eles.
 
-Atores podem ser humanos, organizações ou ainda sistemas automatizados(equipamentos, outros sistemas, etc.) e são elementos externos ao sistema.
+Atores são elementos **externos ao sistema** e podem ser:
+
+- humanos;
+- organizações;
+- sistemas automatizados (equipamentos, outros sistemas, etc.).
 
 ![[Pasted image 20260102101032.png]]
 
-## Atores e Casos de Uso
+### Atores e Casos de Uso
 
-Atores se conectam a casos de uso por relação de associação, indicando que o ator e o caso de uso se comunicam entre si, com a possibilidade de enviarem e receberem mensagens.
+Atores se conectam a casos de uso por uma relação de **associação**. Ela indica que o ator e o caso de uso se comunicam entre si, com a possibilidade de enviarem e receberem mensagens.
 
-Por exemplo, para um caso de uso "Fazer um Pedido" pode haver um ator "Cliente" que se comunica com o caso de uso por uma associação
+> [!exemplo] Cliente e "Fazer um Pedido"
+> Para um caso de uso "Fazer um Pedido", pode haver um ator "Cliente" que se comunica com o caso de uso por uma associação.
 
-O nome de um ator deve sempre informar seu papel, e não quem é representado.
+> [!atenção] Nome do ator
+> O nome de um ator deve sempre informar seu papel, e não quem é representado.
 
 ![[Pasted image 20260102101437.png]]
 
----
-## Como identificar atores
+### Como identificar atores
 
-Podemos identificar os atores que farão parte de um caso de uso fazendo perguntas com:
+Podemos identificar os atores que farão parte de um caso de uso fazendo perguntas como:
 
-- Que organizações, pessoas ou entidades vão usar o sistema ou são importantes para realização de funções?
+- Que organizações, pessoas ou entidades vão usar o sistema ou são importantes para a realização de funções?
 - Quais sistemas se comunicam com o sistema desenvolvido?
 - Quem pode se interessar por algum requisito funcional do sistema?
-- Quem deve receber informações sobre ocorrências do sistema? 
+- Quem deve receber informações sobre ocorrências do sistema?
 
-Atores semelhantes devem ser organizados em uma hierarquia de generalização / especialização
+Atores semelhantes devem ser organizados em uma hierarquia de **generalização / especialização**.
 
----
-# Como identificar os Casos de Uso
+## Como identificar os Casos de Uso
 
-Para identificar casos de uso, podemos fazer perguntas como:
+Conhecidos os atores, o passo seguinte é descobrir o que eles precisam do sistema. Para isso, podemos fazer perguntas como:
+
 - Quais as funcionalidades pretendidas para o sistema?
-- Elencar as necessidades e os objetivos de cada ator em relação ao sistema
 - Quais informações o sistema precisa retornar?
 - O sistema precisa realizar ações que se repetem no tempo?
-- Considerando os requisitos funcionais, determinar um ou mais casos de uso que os implementem.
 
----
+Além das perguntas, convém:
+
+- elencar as necessidades e os objetivos de cada ator em relação ao sistema;
+- considerando os requisitos funcionais, determinar um ou mais casos de uso que os implementem.
+
 ## Relacionamentos
 
-Entre casos de uso e atores: Associação.
+Os relacionamentos mostram como atores e casos de uso se ligam. O tipo disponível depende de quais elementos estão sendo conectados:
 
-Entre casos de uso:
-- Generalização
-- Extensão / Estendido (extends)
-- Inclusão (includes)
-
-Já entre os atores podemos ter o relacionamento de Generalização
+| Entre | Relacionamentos possíveis |
+|---|---|
+| Casos de uso e atores | Associação |
+| Casos de uso | Generalização |
+| Casos de uso | Extensão / Estendido (extends) |
+| Casos de uso | Inclusão (includes) |
+| Atores | Generalização |
 
 ![[Pasted image 20260102103835.png]]
 
----
-### Fluxo de Eventos
+## Fluxo de Eventos
 
-Especificamos o comportamento de um caso de uso com um Fluxo de Eventos. Nele incluiremos:
+O fluxo de eventos é a forma de especificar o comportamento de um caso de uso.
 
-- Quando e como o caso de uso se inicia e termina
-- Quando ele interage com os atores
-- Os objetos transferidos
-- Fluxo básico e fluxos alternativos do comportamento.
+> [!definicao] Fluxo de Eventos
+> O **Fluxo de Eventos** especifica o comportamento de um caso de uso. Nele incluímos:
+> - quando e como o caso de uso se inicia e termina;
+> - quando ele interage com os atores;
+> - os objetos transferidos;
+> - o fluxo básico e os fluxos alternativos do comportamento.
 
-Obs.: Os fluxos de eventos podem ser especificados de vária maneiras, como:
+### Formas de especificar
 
-- Texto informal(nosso exemplo)
-- Tabela com pré-e pós condições
-- Maquinas de estados
+Os fluxos de eventos podem ser especificados de várias maneiras, como:
+
+- Texto informal (usado no exemplo a seguir)
+- Tabela com pré e pós-condições
+- Máquinas de estados
 - Diagramas de atividades
-- Pseudocódigo.
----
+- Pseudocódigo
+
+### Tipos de fluxo
+
+| Fluxo | O que descreve |
+|---|---|
+| **Fluxo Principal** | O fluxo básico do comportamento |
+| **Fluxo Alternativo** | Os caminhos alternativos do comportamento |
+| **Fluxo de Exceção** | Possíveis restrições do sistema |
 
 ## Exemplo de Fluxo de Eventos: Validar Usuário
 
-Fluxo Principal:
+O caso de uso "Validar Usuário" mostra, em texto informal, como esses fluxos se combinam.
 
-- Sistema solicita ao cliente seu numero de identificação (ID) e uma senha de acesso.
-- Cliente digita seu ID e senha em um teclado numérico
-- Cliente confirma as entradas, pressionando Enter.
-- Sistema verifica ID e senhas fornecidos.
-- Se ID for válido e senha corresponder, sistema reconhece usuário, permitindo sua entrada, finalizando caso de uso.
+### Fluxo Principal
 
-Fluxo Alternativo:
+1. O sistema solicita ao cliente seu número de identificação (ID) e uma senha de acesso.
+2. O cliente digita seu ID e senha em um teclado numérico.
+3. O cliente confirma as entradas, pressionando Enter.
+4. O sistema verifica o ID e a senha fornecidos.
+5. Se o ID for válido e a senha corresponder, o sistema reconhece o usuário e permite sua entrada, finalizando o caso de uso.
 
-- Cliente fornece um ID ou senha inválidos.
-- Neste caso, sistema reinicia o caso de uso.
-- Se cliente fornecer credenciais erradas três vezes em sequência, sistema cancela transação, e bloqueia acesso do usuário por uma hora
-- Sistema registra tentativa de acesso em log.
+### Fluxo Alternativo: credenciais inválidas
 
-Outro fluxo alternativo:
+1. O cliente fornece um ID ou senha inválidos.
+2. Neste caso, o sistema reinicia o caso de uso.
+3. Se o cliente fornecer credenciais erradas três vezes em sequência, o sistema cancela a transação e bloqueia o acesso do usuário por uma hora.
+4. O sistema registra a tentativa de acesso em log.
 
-- Cliente cancela a transação a qualquer momento, pressionando um botão Cancelar, exibido na tela.
-- Não são realizadas alterações na conta do cliente
-- Caso de uso é finalizado
+O diagrama reúne o fluxo principal e este fluxo alternativo:
 
-Também existe o Fluxo de Exceção, empregado pra descrever possíveis restrições do sistema, como por exemplo não aceitar cartão com validade vencida.
+```mermaid
+flowchart LR
+    A["Sistema solicita ID e senha"] --> B["Cliente digita e pressiona Enter"]
+    B --> C{"ID e senha válidos?"}
+    C -->|"Sim"| D["Entrada permitida"]
+    C -->|"Não"| E{"Três erros em sequência?"}
+    E -->|"Não"| A
+    E -->|"Sim"| F["Transação cancelada e acesso bloqueado por uma hora"]
+```
 
----
+### Fluxo Alternativo: cancelamento pelo cliente
+
+1. O cliente cancela a transação a qualquer momento, pressionando um botão Cancelar, exibido na tela.
+2. Não são realizadas alterações na conta do cliente.
+3. O caso de uso é finalizado.
+
+### Fluxo de Exceção
+
+Também existe o Fluxo de Exceção, empregado para descrever possíveis restrições do sistema.
+
+> [!exemplo] Restrição do sistema
+> Não aceitar cartão com validade vencida.

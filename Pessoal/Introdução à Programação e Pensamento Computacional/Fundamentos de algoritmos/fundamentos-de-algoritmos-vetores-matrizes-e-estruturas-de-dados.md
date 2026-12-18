@@ -33,95 +33,142 @@ conceitos: [Vetor, Matriz, Estruturas de Dados, Container, Índices, Memória Co
 
 ## Conteúdo
 
-`⏱ 00:00`
-
 ### Fundamentos de Algoritmo: Vetores e Matrizes
 
-Um vetor é caracterizado por uma variável dimensionada com tamanho prefixado. Ou seja, um vetor é uma variável que possui uma sequência e um tamanho prefixado que irá receber $N$ valores.
+Vetores e matrizes servem para guardar vários valores relacionados sob um único nome, em vez de espalhá-los por muitas variáveis separadas. Começamos pelo vetor, que é a base para entender a matriz.
 
-Um vetor também pode ser encarado como um *container* ou visto como uma matriz unidimensional.
+#### O que é um vetor
+
+> [!definicao] Vetor
+> Um **vetor** é uma variável dimensionada, com uma sequência e um tamanho prefixado, que irá receber $N$ valores.
+
+Um vetor também pode ser encarado de duas outras formas:
+
+- como um ***container***, isto é, um recipiente de valores;
+- como uma **matriz unidimensional**.
 
 ### Matrizes
 
-Uma matriz é uma tabela organizada em linhas e colunas no formato $M$ por $N$, onde $M$ representa o número de linhas (vertical) e $N$ o número de colunas (horizontal).
+Uma matriz organiza valores em duas direções, linhas e colunas, e serve para representar dados em forma de tabela.
 
-*Nota: A descrição de $M$ e $N$ foi invertida na fala, mas o conceito de $M$ linhas e $N$ colunas deve ser mantido.*
+> [!definicao] Matriz
+> Uma **matriz** é uma tabela organizada em linhas e colunas no formato $M$ por $N$, onde:
+> - $M$ representa o número de linhas (vertical);
+> - $N$ representa o número de colunas (horizontal).
 
-As matrizes são uma coleção de variáveis, uma coleção de vetores. Podemos enxergar cada linha aqui como um vetor, ou seja, uma variável com tamanho prefixado unidimensional.
+> [!atenção] Ordem de $M$ e $N$
+> A descrição de $M$ e $N$ foi invertida na fala, mas o conceito a guardar é: $M$ linhas e $N$ colunas.
 
-Para navegar por essa coleção de variáveis — essa coleção de vetores — precisamos dos índices, que vão determinar a linha e a coluna onde está cada elemento. Por isso, elas são contíguas em memória, ou seja, estão armazenadas juntamente dentro da memória do computador. É por isso que utilizamos os índices para que possamos pesquisar e puxar as informações dentro dessa matriz.
+#### Matriz como coleção de vetores
+
+As matrizes são uma coleção de variáveis ou, mais precisamente, uma coleção de vetores. Cada linha pode ser vista como um vetor: uma variável unidimensional com tamanho prefixado.
+
+#### Índices e memória
+
+Para navegar por essa coleção de vetores, precisamos dos **índices**, que determinam a linha e a coluna onde está cada elemento.
+
+As matrizes são **contíguas em memória**, ou seja, seus elementos estão armazenados juntos dentro da memória do computador. É por isso que utilizamos os índices para pesquisar e puxar as informações dentro da matriz.
+
+```mermaid
+flowchart LR
+    A["Índice da linha"] --> C["Posição na matriz"]
+    B["Índice da coluna"] --> C
+    C --> D["Elemento"]
+```
 
 ### Exemplo Prático: Notas Escolares
 
-Para exemplificar, podemos colocar as notas dentro de um vetor de duas posições. Não estou dizendo que esta é a melhor maneira de fazer, é apenas para que vocês possam exemplificar e visualizar como seria um vetor.
+As notas de uma turma mostram bem a passagem de variáveis soltas para vetores e, depois, para matrizes.
 
-Suponhamos que temos as notas:
-*   Nota 1 do aluno 1: 10
-*   Nota 2 do aluno 1: 5
-*   Nota 1 do aluno 2: 12
-*   Nota 2 do aluno 2: 2
+#### Um vetor por aluno
 
-Nós teríamos:
-*   Notas do aluno 1: 10 e 5.
-*   Notas do aluno 2: 12 e 2.
+A primeira ideia é colocar as notas de cada aluno dentro de um vetor de duas posições.
 
-Os valores que anteriormente eram colocados em quatro variáveis distintas, nós estamos, então, aqui atribuindo a vetores.
+> [!exemplo] Notas de dois alunos
+> | Aluno | Nota 1 | Nota 2 | Vetor de notas |
+> |---|---|---|---|
+> | Aluno 1 | 10 | 5 | 10 e 5 |
+> | Aluno 2 | 12 | 2 | 12 e 2 |
+>
+> Os valores que antes ficavam em quatro variáveis distintas agora são atribuídos a vetores.
 
-**Comparação de Eficiência:**
+> [!atenção] Exemplo apenas ilustrativo
+> Esta não é necessariamente a melhor maneira de fazer. O objetivo é só visualizar como seria um vetor.
 
-Imagine se tivéssemos mais uma nota, vamos supor a P.F. Então, teríamos três variáveis para cada aluno, totalizando seis variáveis.
+#### Comparação de eficiência
 
-1.  **Usando variáveis separadas:** Seriam seis variáveis distintas.
-2.  **Usando vetores:** Estaríamos utilizando apenas dois vetores de três posições.
+Imagine agora mais uma nota, por exemplo a P.F. Teríamos três variáveis para cada aluno, totalizando seis variáveis.
 
-Ao utilizar vetores, você economiza em código e em alocação de memória, e elas estão contíguas em memória, o que é muito interessante.
+| Abordagem | O que é necessário |
+|---|---|
+| Variáveis separadas | Seis variáveis distintas |
+| Vetores | Apenas dois vetores de três posições |
 
-**Definindo o Vetor de Outra Forma:**
+Ao utilizar vetores, você economiza em código e em alocação de memória. Além disso, as notas ficam contíguas em memória, o que é muito interessante.
 
-Outra forma de definir seria colocar as notas de todos os alunos dentro de um mesmo vetor. Novamente, não estou dizendo que é a melhor maneira de se fazer isso, estou apenas exemplificando.
+#### Definindo o vetor de outra forma
 
-Neste caso, o que teríamos é que a cada duas posições, eu teria as notas de um aluno. Poderíamos estar definindo um vetor igual a um conjunto, por exemplo, de 1 a 8.
+Outra opção é colocar as notas de todos os alunos dentro de um mesmo vetor. Neste caso, a cada duas posições temos as notas de um aluno. Novamente, não é necessariamente a melhor maneira, apenas mais um exemplo.
 
-`⏱ 05:40`
+Há diferentes formas de representar um vetor:
 
-Dentro de um intervalo, um `range` de 1 a 8, 8 posições, de inteiros. Ou então, um vetor entre parênteses `(15)` ou vetor igual a... colchetes? Colchetes. Sem nada. Cada um quer dizer a mesma coisa. Tudo bem que aqui são 15 e aqui são 8, mas todos são vetores, são representações de um vetor. O último ali, no caso, seria uma representação em `C`, por exemplo.
+| Representação | Significado |
+|---|---|
+| Conjunto de 1 a 8 | Um intervalo (`range`) de 1 a 8: 8 posições, de inteiros |
+| `(15)` | Vetor com o tamanho entre parênteses: 15 |
+| `[]` | Colchetes sem nada dentro; uma representação em `C`, por exemplo |
 
-A gente poderia colocar os dados dos alunos em matrizes. Olhando essa tabela aqui, nós poderíamos extrapolar isso para uma matriz, onde:
+Cada uma quer dizer a mesma coisa: embora os tamanhos sejam diferentes (15 em uma, 8 em outra), todas são representações de um vetor.
 
-*   A primeira coluna está relacionada ao `ID` do aluno.
-*   A segunda coluna é a nota 1.
-*   A terceira coluna é a nota 2.
-*   A quarta coluna é a nota 3.
-*   A quinta coluna é a nota 4.
-*   A sexta coluna é a média do aluno.
+#### Das notas para uma matriz
 
-Cada linha dessa matriz seria como se fosse uma instância de todas as notas relacionadas a um determinado aluno, o aluno que está representado pela primeira coluna.
+Os dados dos alunos também podem ser colocados em uma matriz, extrapolando a ideia da tabela. Cada coluna passa a ter um papel fixo:
 
-Agora, você imagina colocar isso em variáveis distintas. A quantidade vai ser utilizada. Essas estruturas mais complexas acabam facilitando nosso entendimento do código e a manutenção do código. Consequentemente, isso também é escrito no código.
+| Coluna | Conteúdo |
+|---|---|
+| 1ª | `ID` do aluno |
+| 2ª | Nota 1 |
+| 3ª | Nota 2 |
+| 4ª | Nota 3 |
+| 5ª | Nota 4 |
+| 6ª | Média do aluno |
 
-Por exemplo, se eu quiser saber a média do quinto aluno, eu vou na coluna 1, aí é quinta posição, e eu sei que vou na 2, 3, 4, 5, 6, na sexta coluna, `M` igual a. No caso, a sexta coluna seria `N`. Então, seria 5 e 6, `5x6`, é exatamente o índice correspondente à média do aluno, do quinto aluno.
+Cada linha funciona como uma **instância** de todas as notas relacionadas a um determinado aluno, aquele representado pela primeira coluna.
 
-Com isso, o que conseguimos?
+> [!exemplo] Como achar a média do quinto aluno
+> 1. Na coluna 1, vá até a quinta posição: essa é a linha do aluno, $M = 5$.
+> 2. Siga pelas colunas 2, 3, 4, 5 e 6 até a sexta, que guarda a média: $N = 6$.
+> 3. O índice `5x6` corresponde exatamente à média do quinto aluno.
 
-*   Uma menor quantidade de linhas.
-*   Otimização.
-*   Melhor legibilidade.
-*   Uma série de vantagens.
+#### O que ganhamos com isso
+
+Imagine colocar todos esses dados em variáveis distintas: a quantidade utilizada seria muito maior. Estruturas mais complexas, como a matriz, acabam facilitando o entendimento e a manutenção do código, e isso se reflete na forma como ele é escrito.
+
+Com isso, conseguimos uma série de vantagens, entre elas:
+
+- uma menor quantidade de linhas;
+- otimização;
+- melhor legibilidade.
 
 ### Estruturas de Dados
 
-Essa é uma das estruturas existentes. Se a gente começar a entrar mais em estruturas de dados, estruturas, por exemplo, estruturas abstratas. Na verdade, é tipo de abstrato de dados. A gente começa a extrapolar para:
+Estruturas de dados são formas de organizar informações para resolver problemas de maneira eficiente. A que vimos até aqui é apenas uma das existentes.
 
-*   Pilha
-*   Lista
-*   Árvore
-*   Grafo
-*   Lista Encaixada
-*   Lista Circular
+Ao avançar no assunto, chegamos aos **tipos abstratos de dados** e extrapolamos para outras estruturas:
 
-Tem uma série aí de outras estruturas que podem ser utilizadas para outros fins. Cada cenário vai demandar uma estrutura diferente, que possa resolver o seu problema, a sua particularidade de uma maneira mais eficiente.
+- Pilha
+- Lista
+- Árvore
+- Grafo
+- Lista Encaixada
+- Lista Circular
 
-A próxima etapa vai estar falando sobre o que é uma função.
+Há ainda uma série de outras estruturas, que podem ser utilizadas para outros fins.
+
+> [!atenção] A escolha depende do cenário
+> Cada cenário vai demandar uma estrutura diferente, que possa resolver o seu problema, com a sua particularidade, de uma maneira mais eficiente.
+
+A próxima etapa trata do que é uma função.
 
 ## Relacionado
 

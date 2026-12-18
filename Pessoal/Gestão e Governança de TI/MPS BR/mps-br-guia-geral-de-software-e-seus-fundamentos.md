@@ -33,15 +33,15 @@ conceitos: [MPS-BR, Guia Geral de Software, CMMI, Softex, Níveis de maturidade,
 
 ## Mapa da aula
 
-| ⏱ | Assunto | Prova |
-|---|---|---|
-| `00:00` | Introdução ao MPS-BR e foco | ▪ |
-| `04:00` | Criação do MPS-BR e CMMI | ▪▪ |
-| `07:40` | Capacidade de processo e alterações 2020 | ▪▪ |
-| `12:00` | Mudanças 2021 e gestão serviços | ▪▪ |
-| `15:40` | Metas e modelos MPS | ▪▪ |
-| `20:00` | Padrões que embasam o MPS | ▪▪ |
-| `24:20` | Estrutura das referências MPS | ▪▪▪ |
+| Assunto | Prova |
+|---|---|
+| Introdução ao MPS-BR e foco | ▪ |
+| Criação do MPS-BR e CMMI | ▪▪ |
+| Capacidade de processo e alterações 2020 | ▪▪ |
+| Mudanças 2021 e gestão serviços | ▪▪ |
+| Metas e modelos MPS | ▪▪ |
+| Padrões que embasam o MPS | ▪▪ |
+| Estrutura das referências MPS | ▪▪▪ |
 
 > [!nota] `▪▪▪` a aula disse que cai · `▪▪` dá para cobrar · `▪` contexto
 
@@ -104,265 +104,316 @@ O Guia de 2021 incorporou experiências de implementações e compatibilizou o m
 
 ## Conteúdo
 
-`⏱ 00:00`
+### Apresentação do curso
 
-Olá, concurseiros de plantão! Aqui quem vos fala é o professor Gabriel Pacheco. Sejam muito bem-vindos ao nosso curso de **MPSBR** 2021. Especificamente, vamos trabalhar em nossas aulas com o guia geral de software. É um curso super completo, com teoria aplicada, que estou trabalhando com vocês aqui no TecConcursos. Eu, professor Gabriel Pacheco, serei o seu guia para que possam entender o guia geral de software do MPSBR.
+Este é o curso de **MPSBR** 2021 do professor Gabriel Pacheco, no TecConcursos. Ele combina teoria e aplicação e tem como foco o **Guia Geral de Software**.
 
-Tenho uma informação muito legal, pois tive a honra de me certificar como C1P1 nas primeiras provas de certificação MPS-IBR, lá em 2000/2001. Todas as vezes que trabalho com esse conteúdo de MPS-IBR, me sinto muito feliz. É um conteúdo que acompanhei desde o começo, desde os primórdios, desde o início mesmo. Acompanhei e tive, na minha graduação, pessoas que fizeram parte da idealização do MPS-BR.
+O professor acompanha o MPS-BR desde os primórdios. Certificou-se como C1P1 nas primeiras provas de certificação MPS-IBR, em 2000/2001, e conviveu, na graduação, com pessoas que participaram da idealização do modelo. O gosto pelo assunto vem desde que começou a se interessar pela área de gestão dentro da Tecnologia da Informação.
 
-Você pode perguntar: "Pacheco, você gosta do assunto?". Sim, gosto muito do assunto, desde quando comecei a ter interesse em falar sobre a área de gestão dentro da Tecnologia da Informação.
+### Por que focar no Guia Geral de Software
 
-### Foco no Guia Geral de Software
+O Guia Geral de Software é o documento que concentra quase tudo o que cai em prova sobre MPS-BR. Quem já estudou o tema pode estranhar esse recorte, já que existem outros guias que implementam os diversos modelos do MPS-BR.
 
-Quem já estudou, pensou ou olhou para o MPS-BR, com certeza vai estranhar eu ter colocado somente "Guia Geral de Software". Isso ocorre porque temos outros guias que implementam os diversos modelos dentro do MPS-BR.
+A razão está na distribuição das questões:
 
-No entanto, aproximadamente 95% a 98% (dependendo do ano) das questões sobre MPS-BR trabalham exclusivamente com o guia geral de software. Por isso, vou dar um enfoque muito maior naquilo que realmente cai na sua prova.
+| Guia | Presença nas questões |
+|---|---|
+| Guia Geral de Software | Aproximadamente 95% a 98%, dependendo do ano |
+| Guias de implementação e de avaliação | Cerca de 2%, historicamente |
 
-Não vou dar um curso de duas horas falando sobre algo que vai cair em 2% das questões, sendo que isso pode ser resolvido com uma rápida leitura do comentário da questão.
+Não compensa dedicar duas horas de curso a algo que aparece em 2% das questões e que se resolve com uma rápida leitura do comentário da questão.
 
-> [!atenção] Guias de Implementação e Avaliação
-> Os guias de implementação e de avaliação representam apenas 2% das questões, e isso historicamente. Em 2021, pelo menos até agora, gravando essas aulas, ainda não vi esse esquema sendo cobrado.
+> [!atenção] Guias de implementação e avaliação
+> Eles representam apenas 2% das questões, e isso historicamente. Em 2021, pelo menos até a gravação das aulas, o professor ainda não tinha visto esse conteúdo ser cobrado.
 
-### O que é o MPSBR?
+### O que é o MPS-BR e para que serve
 
-O que é o MPSBR, afinal de contas? Gosto muito de chamá-lo de **CMMI** Tupiniquim.
+O MPS-BR é um modelo brasileiro de maturidade que ajuda as empresas a melhorar seus processos de software. O professor gosta de chamá-lo de "**CMMI** Tupiniquim".
+
+> [!atenção] O que cai na prova
+> A parte conceitual é cobrada logo de início: **o que é** o MPS-BR e **para que** ele serve.
+
+#### O problema: o CMMI não se encaixava no Brasil
+
+O CMMI foi 100% criado para lidar com o mercado norte-americano. Na época, os EUA estavam anos-luz à frente do mercado brasileiro em desenvolvimento de software.
+
+Quando o CMMI chegou ao Brasil, as dificuldades apareceram já na tentativa de implementar o nível 1. A própria Softex começou a enfrentar problemas e não conseguia implementá-lo.
 
 > [!exemplo] CMMI Tupiniquim
-> O MPSBR foi criado em seus primórdios justamente para apoiar as empresas que não conseguiam chegar aos níveis mínimos de maturidade do CMMI, como o nível 1. Isso ocorria por pura falta de experiência no desenvolvimento de software nas organizações.
-> >
-> O CMMI foi 100% criado para lidar com o mercado norte-americano. Na época, os EUA estavam anos-luz à frente do mercado brasileiro em relação ao desenvolvimento de software. Quando o CMMI chegou ao Brasil, tentando implementar pelo menos o CMMI nível 1, ele já...
+> O MPS-BR foi criado justamente para apoiar as empresas que não conseguiam chegar aos níveis mínimos de maturidade do CMMI, como o nível 1. Isso ocorria por pura falta de experiência das organizações no desenvolvimento de software.
 
-`⏱ 04:00`
+#### A solução: a criação do MPS-BR
 
-O CMMI já começou a ter dificuldades. A Softex, por sua vez, começou a enfrentar problemas, não conseguindo [implementar o CMMI].
+No final da década de 90 e início dos anos 2000, a Softex, juntamente com alguns professores, lançou o **MPS-BR** para apoiar empresas de pequeno e médio porte a atingir níveis mínimos de maturidade.
 
-### Criação do MPS-BR
+A ideia inicial foi pegar o CMMI, pelo menos o nível 1, e facilitar sua implementação. Assim, as organizações se motivariam a trabalhar minimamente com dois pontos:
 
-Então, a Softex, juntamente com alguns professores, no final da década de 90 e início dos anos 2000, lançou o **MPS-BR** para apoiar empresas de pequeno e médio porte. Embora não seja exclusivo, o foco principal era auxiliar essas empresas a atingirem níveis mínimos de maturidade.
+- gestão de projetos;
+- engenharia de requisitos.
 
-Será feito um comparativo entre os níveis de maturidade do CMMI 1.3 (ainda cobrado em prova, mesmo com a existência do 2.0) e os níveis de maturidade do MPS-BR. O objetivo era preparar as empresas para alcançar outros níveis de maturidade do CMMI.
+Esses são os pontos trabalhados nos primeiros níveis de maturidade do MPS-BR. Eles motivam a organização a iniciar o trabalho e a buscar uma melhor qualidade, preparando-a para alcançar outros níveis de maturidade do CMMI.
 
-O foco inicial foi pegar o CMMI, pelo menos o nível 1, e facilitar sua implementação, motivando as organizações. Isso permitiria que elas trabalhassem minimamente com gestão de projetos e engenharia de requisitos. Esses são os pontos trabalhados nos primeiros níveis de maturidade do MPS-BR, o que motiva a organização a iniciar o trabalho e buscar uma melhor qualidade.
+```mermaid
+flowchart LR
+    A["Empresa com pouca experiência"] --> B["Primeiros níveis do MPS-BR"]
+    B --> C["Níveis mínimos de maturidade"]
+    C --> D["CMMI, se desejar"]
+```
 
-### Versões do MPS-BR e Relevância para Provas
+Mais adiante será feito um comparativo entre os níveis de maturidade do MPS-BR e os do CMMI 1.3, versão ainda cobrada em prova, mesmo com a existência do 2.0.
 
-Diversas versões do MPS-BR foram lançadas. Para provas de concursos públicos, as questões geralmente abordam as versões de:
+> [!atenção] Não é um modelo exclusivo para pequenas empresas
+> O MPS-BR serve para empresas de **qualquer tamanho e tipo**. O que existiu foi um foco inicial: incentivar e motivar microempresas e empresas de pequeno porte a trabalhar com níveis mínimos de maturidade.
 
--   2009
--   2012
--   2015
--   2016
--   2017
--   2020
--   2021
+### Versões do MPS-BR e relevância para provas
 
-> [!atenção] Cuidado com as versões 2020 e 2021 do MPS-BR
-> Seu edital pode especificar uma ou outra, mesmo que a versão 2020 já esteja desatualizada.
-> Há diferenças significativas, especialmente na abordagem da capacidade dos processos. O foco desta aula é a versão 2021.
+O MPS-BR teve diversas versões, e saber qual delas o edital cobra é decisivo. As questões de concursos públicos geralmente abordam estas:
 
-> [!atenção] Não confunda os guias do MPS-BR
-> Muitos baixam o guia de serviços por engano no site da Softex.
-> O correto para esta aula é o guia geral de software. Evite baixar o guia de serviços e tentar fazer comparações equivocadas.
+| 2009 | 2012 | 2015 | 2016 | 2017 | 2020 | 2021 |
+|---|---|---|---|---|---|---|
 
-### O Guia Geral de Software
+> [!atenção] Cuidado com as versões 2020 e 2021
+> O edital pode especificar uma ou outra, mesmo que a versão 2020 já esteja desatualizada. Há diferenças significativas, especialmente na abordagem da capacidade dos processos. O foco desta aula é a versão **2021**.
+
+> [!atenção] Não confunda os guias
+> Muitos baixam por engano o guia de **serviços** no site da Softex. O correto para esta aula é o guia geral de **software**. Evite baixar o guia de serviços e tentar fazer comparações equivocadas.
+
+### O Guia Geral de Software e sua evolução
 
 > [!definicao] Guia Geral de Software do MPS-BR
 > É o documento que dá origem a todos os demais guias do MPS-BR.
 
-Por que isso é importante? O **Guia Geral de Software do MPS-BR** dá origem a todos os demais guias. Por exemplo, ao comparar o guia de 2017 com o de 2020, percebe-se que no guia de 2020...
+Por ser a origem dos demais, as mudanças nele merecem atenção. Veja o que mudou de 2017 para 2020 e, depois, em 2021.
 
-`⏱ 07:40`
+#### O que mudou no guia de 2020
 
-O guia de 2020 incorporou as experiências de implementações realizadas e inseriu a capacidade de processo, retirando o conceito de atributo de processos.
+O guia de 2020 incorporou as experiências de implementações realizadas. Sua principal novidade em relação ao de 2017 foi inserir a capacidade de processo e retirar o conceito de atributo de processos.
 
-> [!definicao] Capacidade de Processo
-> Para quem já estudou o guia de 2017 e anteriores, a partir do guia de 2020, o conceito de **capacidade de processo** substitui o conceito de atributo de processos. Refere-se à capacidade que um processo tem de trabalhar dentro da organização.
+> [!definicao] Capacidade de processo
+> É a capacidade que um processo tem de trabalhar dentro da organização. A partir do guia de 2020, esse conceito substitui o de atributo de processos, usado no guia de 2017 e nos anteriores.
 
-O guia de 2020 incluiu resultados de processos referentes aos níveis A e B, e mudou o conjunto de processos organizacionais, incluindo o processo de gerência de configuração. Também incluiu no processo de gerência de processos a gestão de riscos e diversas alterações pontuais nos processos de gerência de projetos, aquisição, medição, gerência de recursos humanos, gerência de processos e gerência organizacional.
+As demais mudanças foram:
 
-### Guia de 2021
+- inclusão de resultados de processos referentes aos níveis A e B;
+- mudança no conjunto de processos organizacionais, incluindo o processo de gerência de configuração;
+- inclusão da gestão de riscos no processo de gerência de processos;
+- diversas alterações pontuais nos processos de:
+  - gerência de projetos;
+  - aquisição;
+  - medição;
+  - gerência de recursos humanos;
+  - gerência de processos;
+  - gerência organizacional.
 
-O guia de 2021 apresenta uma grande diferença em relação às versões anteriores.
+#### O que mudou no guia de 2021
+
+O guia de 2021 apresenta uma grande diferença em relação às versões anteriores. Ele também incorporou as experiências de implementações realizadas e, além disso, compatibilizou o modelo com:
+
+- a norma `NBR ISO 20000` de 2020, que trata da gestão de serviços;
+- a série de normas `ISO 33000` e `ISO 12207`, de gestão de processos de uma forma geral;
+- o `MRNPS` de software de 2020.
+
+As alterações específicas estão agrupadas abaixo pelo tipo de mudança.
+
+**Processos incorporados ou integrados a outros**
+
+| Processo de origem | Destino |
+|---|---|
+| Gerência de problemas, gerência de incidentes e solicitações | Atendimento e solução |
+| Gerência de mudança e liberação | Gerência do ciclo de vida de serviços |
+| Orçamento e contabilização de serviços; gerência de capacidade | Oferta e demanda |
+| Gerência da capacidade, continuidade e disponibilidade; segurança da informação | Continuidade e disponibilidade e segurança |
+| `FP` e `AMP` | Gerência de processos |
+
+**Processos renomeados**
+
+| Nome anterior | Novo nome | Observação |
+|---|---|---|
+| Aquisição | Gerência de fornecedores | — |
+| Gestão de RH | Gerência de capacitação | Foram excluídos resultados relativos à gerência do conhecimento |
+
+**Processos excluídos**
+
+| Processo excluído | O que aconteceu com os resultados |
+|---|---|
+| Gerência de portfólio de serviços | Incorporados ao processo de gerência organizacional de serviços |
+| `GQA` (que é de aquisição) | O processo de `GQA` e alguns resultados do processo de `FP` foram incluídos nos atributos de processo |
+| Gerência de risco | Alguns resultados foram incorporados aos processos de gerência de operações e gerência de processos |
+
+**Processo criado e processos modificados**
+
+- Foi **criado** o processo de gerência organizacional, que abrange parte da gerência de RH e do `GPP`.
+- Os processos de gerência de nível de serviços e de gerência de operação sofreram **modificações em seus resultados**.
+
+#### Por que mudou tanto de um ano para o outro
+
+Foi uma incorporação enorme. Em 2020, era necessário atualizar o que havia sido estabelecido em 2017, pois se percebeu que algo não estava adequado, e incorporar novas diretrizes em 2020 e 2021.
+
+Na visão do professor, isso se deveu à incorporação da gestão de serviços e à importância que ela ganhou, principalmente na administração pública.
 
 > [!atenção] Cuidado com materiais desatualizados
-> Se você pegar questões ou cursos do MPS-BR anteriores a 2021 que não foram adaptados, você pode se dar mal nos estudos. Professores do TEC adaptam questões e indicam as mudanças entre as versões (ex: "na de 2020 era isso, 2021 é isso") para manter os alunos atualizados. Não utilize cursos do MPS-BR para 2021 que sejam anteriores a 2021. Se você tiver material antigo, atualize-o logo de início, pois, caso contrário, não acertará as questões adequadamente.
-
-As alterações no guia de 2021 incorporaram as experiências de implementações realizadas e compatibilizaram o modelo com:
-- A norma `NBR ISO 20000` de 2020, que diz respeito a serviços e trabalha com gestão de serviços.
-- A série de normas `ISO 33000` e `ISO 12207` de gestão de processos de uma forma geral.
-- O `MRNPS` de software de 2020.
-
-As seguintes alterações específicas foram realizadas:
-- Os processos de gerência de problemas, gerência de incidentes e solicitações foram incorporados ao processo de atendimento e solução.
-- Os processos de gerência de nível de serviços e gerência de operação sofreram modificações em seus resultados.
-- O processo de aquisição foi renomeado para gerência de fornecedores.
-- O processo de gerência de portfólio de serviços foi excluído, e seus resultados incorporados ao processo de gerência organizacional de serviços.
-- Os processos de gerência de mudança e liberação foram incorporados ao processo de gerência do ciclo de vida de serviços.
-- Os processos de orçamento e contabilização de serviços e o processo de gerência de capacidade foram incorporados ao processo de oferta e demanda.
-- Os processos de gerência da capacidade, continuidade e disponibilidade, e segurança da informação foram incorporados ao processo de continuidade e disponibilidade e segurança.
-- O processo de gestão de RH foi renomeado para gerência de capacitação, e foram excluídos resultados relativos à gerência do conhecimento.
-- Foi criado o processo de gerência organizacional, que abrange parte da gerência de RH e do `GPP`.
-- Os processos de `FP` e `AMP` foram integrados à gerência de processos.
-- Alguns resultados do processo de `FP` e o processo de `GQA` (que é de aquisição) foram incluídos nos atributos de processo, e o processo de `GQA` foi excluído.
-- O processo de gerência de risco foi excluído, e alguns resultados foram incorporados.
-
-`⏱ 12:00`
-
-Alguns resultados foram incorporados ao processo de gerência de operações e gerência de processos. Essa foi uma modificação de incorporação enorme, gigantesca e diferenciada de um ano para o outro.
-
-Por que essa mudança? Em 2020, era necessário atualizar o que havia sido estabelecido em 2017, percebendo que algo não estava adequado, e incorporar novas diretrizes em 2020 e 2021. Na minha visão, isso se deveu à incorporação da gestão de serviços e à importância que a gestão de serviços ganhou, principalmente na administração pública.
-
-### O que é o MPS-BR?
-
-> [!atenção] O que cai na prova
-> O que é o **MPS-BR** e para que ele serve são pontos que caem na prova.
-
-O que já cai na prova? Isso pode parecer um simples sachê. Mas para crianças que enfrentam fome e desnutrição, o que cai, para vocês terem noção, é o que é o **MPS-BR**. Cai, logo de início, a parte conceitual de para que ele serve.
-
-Vocês vão ver que o **MPS-BR** não é um guia específico somente para pequenas empresas ou empresas de pequeno porte. Ele é um guia específico para qualquer tamanho e tipo de empresa.
-
-Mas para que ele foi criado inicialmente? Para dar um gás, incentivar e motivar essas empresas de pequeno porte e microempresas a conseguirem trabalhar com o respectivo conteúdo em níveis de maturidade mínimos.
+> Não estude o MPS-BR 2021 por cursos anteriores a 2021, nem por questões antigas que não foram adaptadas: você não acertará as questões adequadamente. Se tiver material antigo, atualize-o logo de início.
+>
+> Os professores do TEC adaptam as questões e indicam as mudanças entre as versões (ex.: "na de 2020 era isso, 2021 é isso").
 
 ### O Programa MPS-BR
 
+O programa é a iniciativa que envolve tudo o que se trabalha no MPS-BR e reúne as entidades que o sustentam.
+
 > [!definicao] Programa MPS-BR
-> O programa **MPS-BR** envolve tudo o que você for trabalhar.
-> É um programa mobilizador de longo prazo, criado em 2003.
-> É coordenado pela Associação para a Promoção de Excelência do Software Brasileiro (Softex), com apoio de:
-> - Ministério da Ciência, Tecnologia e Inovação
-> - Financiadora de Estudos e Projetos (FINEP)
-> - Serviço Brasileiro de Apoio à Micro e Pequenas Empresas (Sebrae)
-> - Banco Interamericano de Desenvolvimento (BID)
-> - Fumin
+> É um programa mobilizador de longo prazo, criado em 2003 e coordenado pela Associação para a Promoção de Excelência do Software Brasileiro (**Softex**), com apoio de:
+> - Ministério da Ciência, Tecnologia e Inovação;
+> - Financiadora de Estudos e Projetos (FINEP);
+> - Serviço Brasileiro de Apoio à Micro e Pequenas Empresas (Sebrae);
+> - Banco Interamericano de Desenvolvimento (BID);
+> - Fumin.
 
-Por que essa união de entidades? O que se via naquele momento era que as empresas estavam tentando evoluir, mas não estavam conseguindo com as características do `CMMI`.
+Essa união de entidades se explica pelo cenário da época: as empresas tentavam evoluir, mas não conseguiam com as características do `CMMI`.
 
-O MPS-BR facilita os primeiros níveis de maturidade, trazendo uma linguagem e características que facilitam financeiramente. Isso permite que as empresas atinjam níveis mínimos de maturidade e, posteriormente, se desejarem, possam trabalhar com o `CMMI`.
+O MPS-BR facilita os primeiros níveis de maturidade, com uma linguagem mais acessível e características que ajudam financeiramente. As empresas atingem os níveis mínimos e, posteriormente, se desejarem, podem trabalhar com o `CMMI`.
 
-### CMMI e Licitações (Contexto Histórico)
+#### Contexto histórico: CMMI e licitações
 
-Naquela época, era muito peculiar, pois existiam processos licitatórios que cobravam das empresas que elas tivessem níveis mínimos do `CMMI`.
+Havia ainda uma pressão de mercado. Naquela época, existiam processos licitatórios que cobravam das empresas níveis mínimos do `CMMI`. Quem não tivesse o `CMMI` não participava da licitação.
 
-> [!atenção] Cuidado com CMMI em licitações
-> É muito importante refletir sobre essa época. Hoje em dia, a partir de 2020, isso nem sequer pode ser exigido em licitação. Está comprovado que o órgão não usa o que está cobrando da empresa.
-> No entanto, na época, se a empresa não tivesse o `CMMI`, ela não participava do processo licitatório.
+> [!atenção] CMMI em licitações
+> Hoje, a partir de 2020, isso nem sequer pode ser exigido em licitação. Está comprovado que o órgão não usa o que está cobrando da empresa.
 
-### Metas do MPS-BR
+#### Metas do MPS-BR
 
-Questão de prova: O MPS-BR tem duas metas a serem alcançadas a médio e longo prazos:
+As metas dizem o que o programa pretende alcançar a médio e longo prazos. São duas, e são **questão de prova**:
 
--   **Meta técnica:** Visa o aprimoramento do programa.
--   **Meta de negócio:** Visa a disseminação e viabilização do programa.
-
-`⏱ 15:40`
-
-e a meta de negócio, que visa a disseminação e viabilização na adoção dos modelos de maturidade do MPS, o Modelo de Processo de Software Brasileiro, para a melhoria de competitividade das empresas. Nós temos, então, os nossos modelos do MPS. Se são modelos, são algo a ser seguido, e estão descritos em guias.
+| Meta | O que visa |
+|---|---|
+| **Meta técnica** | O aprimoramento do programa |
+| **Meta de negócio** | A disseminação e viabilização na adoção dos modelos de maturidade do MPS, o Modelo de Processo de Software Brasileiro, para a melhoria de competitividade das empresas |
 
 ### Guias do MPS
 
-Quais são esses nossos guias?
+Os guias são os documentos que descrevem os modelos do MPS. Se são modelos, são algo a ser seguido, e é nos guias que se encontra como.
+
+Os três guias gerais têm uma definição quase idêntica: cada um contém a descrição da estrutura dos modelos MPS e detalha um modelo de referência, com seus componentes e as definições comuns necessárias para seu entendimento e aplicação. O que muda é o modelo detalhado.
 
 | Guia | Conteúdo |
 |---|---|
-| **Guia Geral MPS de Software** | Contém a descrição da estrutura dos modelos MPS e detalha o modelo de referência para software, seus componentes e as definições comuns necessárias para seu entendimento e aplicação. É muito comum nas primeiras páginas dos próprios modelos, na descrição dos guias, ter a descrição do guia geral. |
-| **Guia Geral MPS de Serviços** | Contém a descrição da estrutura dos modelos MPS e detalha o modelo de referência MPS para serviços, seus componentes e as definições comuns necessárias para seu entendimento e aplicação. |
-| **Guia Geral MPS de Gestão de Pessoas** | Contém a descrição da estrutura dos modelos MPS e detalha o modelo de referência MPS para a gestão de pessoas, seus componentes e as definições comuns necessárias para seu entendimento e aplicação. |
-| **Guia de Avaliação** | Descreve o processo e o método de avaliação `MA-MPS`, os requisitos para avaliadores líderes, avaliadores adjuntos e instituições avaliadoras. |
+| **Guia Geral MPS de Software** | Descreve a estrutura dos modelos MPS e detalha o modelo de referência para **software**, seus componentes e as definições comuns necessárias para seu entendimento e aplicação |
+| **Guia Geral MPS de Serviços** | Descreve a estrutura dos modelos MPS e detalha o modelo de referência MPS para **serviços**, seus componentes e as definições comuns necessárias para seu entendimento e aplicação |
+| **Guia Geral MPS de Gestão de Pessoas** | Descreve a estrutura dos modelos MPS e detalha o modelo de referência MPS para a **gestão de pessoas**, seus componentes e as definições comuns necessárias para seu entendimento e aplicação |
+| **Guia de Avaliação** | Descreve o processo e o método de avaliação `MA-MPS` e os requisitos para avaliadores líderes, avaliadores adjuntos e instituições avaliadoras |
 
-> [!atenção] Cuidado ao baixar os guias!
-> Não confunda o Guia Geral MPS de Software com o Guia Geral MPS de Serviços. É muito comum as pessoas baixarem o de serviços ao invés do de software no site da Softex. Tome cuidado para não baixar um em detrimento ao outro.
+É muito comum encontrar a descrição do guia geral nas primeiras páginas dos próprios modelos, na parte de descrição dos guias.
 
-Tudo isso cai em prova, a definição de cada um deles, inclusive.
+> [!atenção] Cai em prova
+> A definição de cada um dos guias é cobrada. E, ao baixar o material no site da Softex, confira se é o Guia Geral MPS de **Software**, e não o de **Serviços**: a troca é muito comum.
 
-> [!atenção] Estratégia de Estudo para Provas
-> Espere as aulas acabarem. Depois que as aulas terminarem, aí sim você deve tentar resolver questões. Há muitas questões do MPS que misturam conceitos do que é o MPS-BR com características de processos, que são coisas que veremos no final das nossas aulas.
+> [!atenção] Estratégia de estudo para provas
+> Espere as aulas acabarem para só então resolver questões. Muitas questões do MPS misturam conceitos do que é o MPS-BR com características de processos, vistas apenas no final das aulas.
 
-### Base Técnica do MPS
+### Base técnica do MPS
 
-O MPS é a junção de alguns padrões internacionais. Qual é essa base técnica que foi utilizada para a definição dos modelos, já no modelo de 2021?
+A base técnica é o conjunto de padrões, em sua maioria internacionais, usado para definir os modelos do MPS. Na versão de 2021, ela reúne as referências a seguir.
 
-Inicialmente, eles utilizaram a nossa **ISO 12207** de 2017. É uma norma ISO que tem como objetivo estabelecer uma estrutura comum para os processos de ciclo de vida de software e uma terminologia bem definida, que pode ser referenciada pela indústria de software. Ela, por curiosidade, parou um pouco de ser cobrada em provas de concursos públicos porque está sendo cobrada muito mais a abordagem ágil. A abordagem ágil não vai ficar trabalhando com um ciclo de vida de software próprio e tudo mais, mas sim com a abordagem ágil no desenvolvimento de software. Mas ela foi usada como base.
+#### ISO 12207
 
-Tivemos também o uso da **ISO 20000**.
+> [!definicao] ISO 12207
+> Norma ISO, usada na versão de 2017, que tem como objetivo estabelecer uma estrutura comum para os processos de ciclo de vida de software, com uma terminologia bem definida, que pode ser referenciada pela indústria de software.
 
-`⏱ 20:00`
+Por curiosidade, ela passou a ser menos cobrada em concursos, porque as provas têm dado muito mais espaço à abordagem ágil no desenvolvimento de software, que não trabalha com um ciclo de vida de software próprio como o da norma. Ainda assim, ela foi usada como base do MPS.
 
-A **ISO 20000** tem como objetivo fornecer um padrão de referência comum para qualquer empresa oferecer serviços para clientes com qualidade. Por curiosidade, a ISO 20000 embasa em diversos momentos o nosso ITIL, para quem estuda ITIL.
+#### ISO 20000
 
-Também tivemos a família `ISO/IEC 330XX`, que substitui e amplia algumas partes da `ISO 15504`. A `ISO 15504` estabelece um framework para a realização de avaliações de processos. Se vocês vão lembrar, a `ISO 15504` já aparecia como referência em alguns momentos, inclusive na família `ISO/IEC COBIT-5`. Quem já estudou `COBIT-5`?
+> [!definicao] ISO 20000
+> Norma que tem como objetivo fornecer um padrão de referência comum para qualquer empresa oferecer serviços a clientes com qualidade.
+
+Para quem estuda ITIL, uma curiosidade: a ISO 20000 o embasa em diversos momentos.
+
+#### Família ISO/IEC 330XX
 
 > [!definicao] Família ISO/IEC 330XX
-> É um conjunto de normas que fornece um framework consistente e coerente para a avaliação de características, qualidades e processos.
-> Fornece um conjunto claro de requisitos para o processo de avaliação e os recursos necessários para implementá-lo efetivamente.
+> Conjunto de normas que fornece um framework consistente e coerente para a avaliação de características, qualidades e processos. Fornece também um conjunto claro de requisitos para o processo de avaliação e os recursos necessários para implementá-lo efetivamente.
 
-### CMMI
+Essa família substitui e amplia algumas partes da `ISO 15504`, que estabelece um framework para a realização de avaliações de processos. Quem já estudou `COBIT-5` deve se lembrar dela: a `ISO 15504` já aparecia como referência em alguns momentos, inclusive na família `ISO/IEC COBIT-5`.
 
-Tivemos o nosso **CMMI** (Capability Maturity Model Integration), também como referência, já na versão 2.0. É um conjunto integrado de melhores práticas que busca apoiar as organizações na melhoria do desempenho de seus processos-chave.
+#### CMMI
+
+> [!definicao] CMMI (Capability Maturity Model Integration)
+> Conjunto integrado de melhores práticas que busca apoiar as organizações na melhoria do desempenho de seus processos-chave. No MPS, é usado como referência já na versão 2.0.
+
+É comum que editais de concursos citem tanto o `CMMI 1.3` quanto o `2.0`, e também o `NPS-BR 2021`. A permanência da versão antiga tem uma explicação financeira.
 
 > [!exemplo] Problema negocial do CMMI 2.0
-> É comum que editais de concursos citem tanto o `CMMI 1.3` quanto o `2.0`, e também o `NPS-BR 2021`.
-> A versão `1.3` ainda é citada porque o `CMMI 2.0` apresenta um problema negocial, relacionado à parte financeira.
-> A licença do `CMMI 2.0` é disponibilizada somente online e é muito cara. Uma licença para acesso online custava cerca de R$ 800,00.
-> Não é possível sequer baixar o material para estudar offline ou produzir conteúdo.
-> Por isso, acredita-se que organizações e bancas examinadoras possuem esse mesmo problema.
+> A licença do `CMMI 2.0` é disponibilizada somente online e é muito cara: o acesso custava cerca de R$ 800,00. Não é possível sequer baixar o material para estudar offline ou produzir conteúdo.
+>
+> Acredita-se que organizações e bancas examinadoras enfrentem esse mesmo problema e, por isso, a versão `1.3` ainda seja citada.
 
-### NBR ISO 9001
+#### NBR ISO 9001
 
-A `NBR ISO 9001` é amplamente conhecida. Quando uma empresa afirma ser `ISO 9001`, significa que ela trabalha com um sistema de gestão da qualidade baseado nos requisitos da ABNT 2015, que faz parte da família de normas `ISO 9000`.
+Quando uma empresa afirma ser `ISO 9001`, significa que ela trabalha com um sistema de gestão da qualidade baseado nos requisitos da ABNT 2015, que faz parte da família de normas `ISO 9000`.
 
 > [!definicao] NBR ISO 9001
-> É uma norma que estabelece requisitos que auxiliam:
+> Norma que estabelece requisitos que auxiliam:
 > - a melhoria dos processos internos;
 > - a maior capacitação dos colaboradores;
 > - o monitoramento do ambiente de trabalho;
 > - a verificação da satisfação dos clientes e fornecedores.
-> >
-> Promove um processo contínuo de melhoria do sistema de gestão da qualidade e a visão da abordagem de risco no planejamento, implementação e mudanças da gestão de qualidade, como forma estruturada do pensamento preventivo.
+>
+> Promove um processo contínuo de melhoria do sistema de gestão da qualidade. Promove também a visão da abordagem de risco no planejamento, implementação e mudanças da gestão de qualidade, como forma estruturada do pensamento preventivo.
 
-### PNQ (Prêmio Nacional da Qualidade)
+#### PNQ (Prêmio Nacional da Qualidade)
 
-Temos o nosso **PNQ** (Prêmio Nacional da Qualidade), que reconhece empresas de nível classe mundial. Ele ocupa uma posição central na missão da FNQ (Fundação Nacional da Qualidade) de estimular e apoiar as organizações para o desenvolvimento e evolução de sua gestão.
+> [!definicao] PNQ
+> Prêmio que reconhece empresas de nível classe mundial. Ocupa uma posição central na missão da FNQ (Fundação Nacional da Qualidade) de estimular e apoiar as organizações para o desenvolvimento e evolução de sua gestão.
 
 Isso é feito por meio da disseminação dos fundamentos e critérios de excelência, para que as organizações se tornem sustentáveis, cooperativas e gerem valor para a sociedade.
 
-### Mopersoft
+#### Mopersoft
 
-Tivemos também a utilização do **Mopersoft**, que estabelece os requisitos para o método de verificação do modelo de processos no ProSoft.
+> [!definicao] Mopersoft
+> Modelo que estabelece os requisitos para o método de verificação do modelo de processos no ProSoft. Foi desenvolvido como parte do programa ProSoft, da Secretaria de Economia, para a indústria de software do México.
 
-O Mopersoft foi desenvolvido como parte do programa ProSoft da Secretaria de Economia para a indústria de software do México. Eles utilizaram isso aqui como referência. Mas como que essa...
+### Como cada referência influencia os modelos
 
-`⏱ 24:20`
+Conhecidas as referências, falta ligá-las aos modelos: cada uma serve de base para uma parte específica do MPS.
 
-mas como que essa **referência** foi estruturada, como que essa referência foi criada, afinal de contas? Foi justamente nesse formato aqui, ó. Se você pegar, inclusive, a sua `ISO/IEC 12207` — vou percorrer com vocês com um zoom para ficar bem visível mesmo o que a gente está falando.
+```mermaid
+flowchart LR
+    A["ISO/IEC 12207"] --> B["MPS para software"]
+    C["ISO 20000"] --> D["MPS para serviços"]
+    E["PNQ, Mopersoft e ISO 9001"] --> F["MPS para gestão de pessoas"]
+```
 
-A `ISO/IEC 12207` não trabalha com requisitos específicos para o ciclo de desenvolvimento do software. Basicamente, ela vai influenciar o nosso **modelo de referência do MPS para software**, documentado no seu `Guia Geral MPS de Software`.
+| Referência | O que influencia | Por quê |
+|---|---|---|
+| `ISO/IEC 12207` | **Modelo de referência do MPS para software**, documentado no `Guia Geral MPS de Software` | Trata do ciclo de vida de software, sem trabalhar com requisitos específicos para o ciclo de desenvolvimento do software |
+| `ISO 20000` | **Modelo de referência MPS para serviços**, documentado no `Guia Geral MPS de Serviços` | Apoia a gestão de serviços |
+| Família `ISO 330XX` | Os quatro primeiros modelos, mas **não** o modelo de negócio | Permite avaliar como os processos são trabalhados na organização |
+| `PNQ`, `Mopersoft` (México) e `ISO 9001` | **Modelo de referência MPS para a gestão de pessoas** | — |
 
-> [!atenção]
-> Isso cai em prova com certeza absoluta.
+> [!atenção] Cai em prova com certeza absoluta
+> A `ISO/IEC 12207` influencia o modelo de referência do MPS para **software**, documentado no `Guia Geral MPS de Software`.
 
-Se você pega a `ISO 20000`, ela é uma norma que vai te apoiar na gestão de serviços. Entende-se que se deve utilizar a sua `ISO 20000` para poder lidar com a criação e estruturação do seu **modelo de referência MPS para serviços**, o `Guia Geral MPS de Serviços`.
-
-A família `ISO 330XX` trabalha com a estruturação para você poder avaliar seus processos, como estão sendo trabalhados na sua organização. Automaticamente, ela vai servir como referência para os quatro primeiros modelos, mas não para o seu modelo de negócio.
+Há ainda o papel do próprio MPS dentro dessa estrutura.
 
 > [!definicao] MPS (Modelo de Processo de Software)
-> O MPS é o próprio modelo de processo de software. Ele é fundamental e, não à toa, ocupa os primeiros capítulos na estrutura do framework, na parte de definição.
-> Ele vai também servir como modelo tanto para o seu modelo de negócio quanto para o seu próprio modelo de referência MPS de software.
+> É o próprio modelo de processo de software. É fundamental e, não à toa, ocupa os primeiros capítulos na estrutura do framework, na parte de definição. Serve como modelo tanto para o modelo de negócio quanto para o próprio modelo de referência MPS de software.
 
-Essa foi a estruturação. Dali em diante, você entra com o `PNQ`, o `Mopersoft` do México, e a `ISO 9001`, influenciando seu **modelo de referência MPS para a gestão de pessoas**.
+### Como estudar um framework
 
-### Como Estudar um Framework
+Um roteiro de três passos ajuda a estudar qualquer framework, e não só o MPS:
 
-Como é que eu estudo, afinal de contas, um framework? Quem já trabalhou comigo sabe como:
+```mermaid
+flowchart LR
+    A["1. Propósito"] --> B["2. Definições básicas"]
+    B --> C["3. Estrutura"]
+```
 
-- Primeiro: o propósito daquele framework.
-- Segundo: definições básicas.
-- Terceiro: a sua estrutura.
+1. **Propósito**: para que o framework existe.
+2. **Definições básicas**: os conceitos que ele usa.
+3. **Estrutura**: como ele se organiza.
 
-Agora você já entendeu qual é a estrutura do MPS. Onde entra, inclusive, o nosso objeto de estudos aqui, que é o nosso **modelo de referência MPS para software**.
+Com esta aula, a estrutura do MPS já ficou clara, assim como o lugar que nela ocupa o objeto de estudo do curso: o **modelo de referência MPS para software**.
 
-Na próxima aula, a gente começa a estudar o próprio `Guia Geral de Software`.
-
-Professor Gabriel Pacheco vai ficando por aqui. Muito obrigado a todos vocês e até já!
+Na próxima aula, começa o estudo do próprio `Guia Geral de Software`.
 
 ## Relacionado
 
